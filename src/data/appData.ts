@@ -667,6 +667,43 @@ export const allApps: App[] = [
     keywords: "football quiz game, soccer trivia app, guess the footballer, football knowledge quiz, soccer quiz app"
   },
   {
+    id: 49,
+    title: "Star Seekers 3: Hollowfall",
+    description: "A top-down twin-stick shooter: one soldier, ten hand-painted alien worlds, 100 levels, a mini-boss and a giant planet boss on every world. The first 20 levels are free. No ads, plays offline.",
+    image: "/hollowfalllogo.png",
+    platforms: ["iOS App"],
+    category: 'ios',
+    url: "https://apps.apple.com/app/id6819059160",
+    websiteUrl: "https://www.starseekersapp.com/",
+    slug: "star-seekers-3-hollowfall",
+    appCategory: "GameApplication",
+    tagline: "One soldier. Ten worlds. Take them back.",
+    metaTitle: "Star Seekers 3: Hollowfall — Twin-Stick Shooter for iPhone",
+    metaDescription: "A top-down twin-stick shooter with 100 levels across 10 alien worlds, planet bosses, lantern mazes and seeker missiles. First 20 levels free, no ads, offline.",
+    longDescription: [
+      "The Hollow Sovereign is dead. Its seeds are not. They fell on every world of the Shroud Reaches, from deserts and jungles to ice mines, cyborg cities and burning homeworlds, and orbit can't burn them out. Someone has to walk the ground. In Star Seekers 3: Hollowfall you are a Concord Warden: one soldier, one world at a time.",
+      "Hollowfall is a top-down twin-stick shooter. Move with one thumb, aim and fire with the other, and take back ten planets across 100 levels. Every world has a mini-boss and a giant planet boss, and the missions change shape as you go: hold the line, purge a nest, or find your way out of a dark lantern maze with one light and a labyrinth built from the planet's own terrain.",
+      "The arsenal is the fun part. Seeker missiles hunt enemies around walls and through mazes, and there's a railgun, minigun, double and tri-laser, scattergun and launcher. Almost everything on the map can blow up, so barrels, fuel tanks and crates chain into explosions. Allied turrets, timed power-ups, grenades and a combat roll keep you alive, and you pick one of three troopers before you deploy.",
+      "It's the third game in the Star Seekers saga, set after Shard War and Star Seekers 2, with lore relics hidden in every level for players who want the story. You don't need the earlier games to play. The first 20 levels are free, and one purchase, Full Invasion, unlocks all 100 levels forever. There are no ads, no energy timers, and it plays offline."
+    ],
+    features: [
+      { title: "100 levels, 10 alien worlds", text: "Hand-painted deserts, jungles, beaches, ice mines, cyborg cities and burning homeworlds, with a mini-boss and a giant planet boss on every world." },
+      { title: "Twin-stick control", text: "Move with one thumb, aim and fire with the other. Smooth on every iPhone, up to 120 Hz on ProMotion screens." },
+      { title: "Seeker missiles and real firepower", text: "Missiles that hunt around walls, plus railgun, minigun, double and tri-laser, scattergun and launcher." },
+      { title: "Lost in the dark", text: "Lantern mazes give you one light and a living labyrinth built from each planet's own terrain. Clear it and find the way out." },
+      { title: "Blow up everything", text: "Barrels, fuel tanks, crates and scenery chain-explode. Allied turrets, grenades and a combat roll help you survive." },
+      { title: "Fair by design", text: "The first 20 levels are free and one purchase unlocks all 100 forever. No ads, no energy timers, plays offline." }
+    ],
+    faqs: [
+      { q: "Is Star Seekers 3: Hollowfall free?", a: "The first 20 levels are free to play. One purchase, Full Invasion, unlocks all 100 levels forever. Optional extras are available but never required, and there are no ads." },
+      { q: "Does it need an internet connection?", a: "No. Hollowfall plays offline, so it works on a plane, a train or anywhere with no signal." },
+      { q: "How many levels are there?", a: "100 levels across 10 alien worlds, with a mini-boss and a giant planet boss on every world." },
+      { q: "Do I need to play Shard War or Star Seekers 2 first?", a: "No. Hollowfall stands on its own. It continues the story after Shard War and Star Seekers 2, and lore relics in every level fill in the saga. The full story is at starseekersapp.com." },
+      { q: "What kind of game is it?", a: "A top-down twin-stick shooter: you move with one thumb and aim and fire with the other, on foot as a single soldier rather than in a ship." }
+    ],
+    keywords: "twin stick shooter iphone, top down shooter game, offline shooter no ads, sci fi shooter ios, alien invasion game, boss fight game, star seekers 3, hollowfall"
+  },
+  {
     id: 43,
     title: "Star Seekers 2: Space Shooter",
     description: "A top-down arcade space shooter with 100 levels and a boss at the end of every one. Unlock starfighters, upgrade your firepower, and hold the line against the alien swarm. No ads, plays offline.",

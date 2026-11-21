@@ -8,6 +8,7 @@ excerpt: >-
   to beat a boss you keep losing to.
 author: PG App Studios
 date: '2026-10-31'
+updatedDate: '2026-11-21'
 readTime: 7
 category: Games
 tags:
@@ -76,7 +77,7 @@ Your worst level is your best teacher. Run it again with one goal: survive the p
 
 ## Put it into practice
 
-Two of our games are built around exactly these skills.
+Our three Star Seekers games are built around exactly these skills.
 
 ### Star Seekers: Shard War
 
@@ -91,6 +92,12 @@ There are five acts, ten boss battles, 50 hand-made challenge levels and a Daily
 **[Star Seekers 2](/apps/star-seekers-2)** is a classic arcade shooter: 100 levels with a giant boss at the end of every single one, so tip 8 gets a lot of practice. You unlock and fly 12 ships across three factions and stack lasers, homing missiles and shields before each mission (tip 9). Every ship can be unlocked through play, and there are no ads and no energy timers.
 
 **[Get Star Seekers 2 on the App Store →](https://apps.apple.com/app/id6759613787)**
+
+### Star Seekers 3: Hollowfall
+
+**[Star Seekers 3: Hollowfall](/apps/star-seekers-3-hollowfall)** takes the fight to the ground. It's a twin-stick shooter: one thumb moves your soldier, the other aims and fires, so tips 2 and 4 become about footwork rather than flying. There are 100 levels across 10 alien worlds, each with a mini-boss and a giant planet boss (tip 8 again), and lantern mazes where one light and a living labyrinth reward calm, small moves. Seeker missiles hunt enemies around walls, and almost everything on the map chain-explodes, which is tip 5 at its loudest. The first 20 levels are free, one purchase unlocks all 100, and there are no ads and no energy timers.
+
+**[Get Star Seekers 3: Hollowfall on the App Store →](https://apps.apple.com/app/id6819059160)**
 
 ## FAQ
 
