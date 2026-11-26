@@ -667,6 +667,43 @@ export const allApps: App[] = [
     keywords: "football quiz game, soccer trivia app, guess the footballer, football knowledge quiz, soccer quiz app"
   },
   {
+    id: 50,
+    title: "Star Seekers 4: Scar Road",
+    description: "A fast top-down vehicle shooter: one jeep, one gun and one road through 50 levels, 10 hand-painted lands and 10 giant boss rigs. The first 10 levels are free. No ads, plays offline.",
+    image: "/scarroadlogo.png",
+    platforms: ["iOS App"],
+    category: 'ios',
+    url: "https://apps.apple.com/app/id6838506128",
+    websiteUrl: "https://www.starseekersapp.com/",
+    slug: "star-seekers-4-scar-road",
+    appCategory: "GameApplication",
+    tagline: "One jeep. One gun. One road.",
+    metaTitle: "Star Seekers 4: Scar Road — Vehicle Shooter for iPhone",
+    metaDescription: "A top-down vehicle shooter with 50 levels across 10 lands, 10 giant boss rigs, 11 power ups and a garage of upgrades. First 10 levels free, no ads, offline.",
+    longDescription: [
+      "Vex Kaine is lost at the heart of the Scar, and nothing can fly there. You get one jeep, one gun and one road. Bring her home. Star Seekers 4: Scar Road is the last Star Seekers game: a fast top-down vehicle shooter across a world stitched together from the corpse of the enemy.",
+      "Drag to drive anywhere on screen. Your cannon aims and fires by itself, so your job is the driving: dodge, jump over wrecks, drop bombs and land on raiders to crush them. The road runs through 50 levels and 10 hand-painted lands, from desert and a dead megacity to alien jungle, a drowned coast, ice, scrapyard, iron wastes, lava, a ruined colony and the Heart.",
+      "Five kinds of mission keep it moving: raid, swarm, heavy armor, Scar storm and boss. Bikes, rammers, tanks, missile trucks, shield trucks, mine layers and drones come at you, and a giant boss rig waits at the end of every land. Eleven power ups, including triple shot, rockets, flamethrower, wing drones, EMP, slow time and airstrike, turn a bad stretch around, and a garage with four upgrade tracks turns the old Mule into a war machine.",
+      "There is a story with a real ending, told through chapters and 150 hidden relics, with an original sci-fi soundtrack. New players get a short recap of the saga, so you don't need the earlier games. The first 10 levels are free, and one single purchase opens the rest of the road and the ending forever. There are no ads, no energy timers and no loot boxes, and it plays without internet."
+    ],
+    features: [
+      { title: "50 levels, 10 broken lands", text: "Desert, dead megacity, alien jungle, drowned coast, ice, scrapyard, iron wastes, lava, ruined colony and the Heart, all hand painted.", shot: 2 },
+      { title: "Drive with one thumb", text: "Drag to drive anywhere on screen while the cannon aims and fires by itself. Jump and bomb with the other thumb, with the buttons on either side.", shot: 1 },
+      { title: "Ten giant boss rigs", text: "A war rig stands at the end of every land, each one a step closer to the end of the road.", shot: 3 },
+      { title: "Eleven wild power ups", text: "Triple shot, rockets, flamethrower, wing drones, EMP, slow time, airstrike and more.", shot: 4 },
+      { title: "Build your war machine", text: "A garage with four upgrade tracks for guns, shield, wheels and engine. Play with or without upgrades.", shot: 5 },
+      { title: "Fair by design", text: "The first 10 levels are free and one single purchase opens the rest forever. No ads, no energy timers, no loot boxes, plays offline.", shot: 9 }
+    ],
+    faqs: [
+      { q: "Is Star Seekers 4: Scar Road free?", a: "The first 10 levels are free to play. One single purchase opens the rest of the road and the ending forever. There are no ads, no energy timers and no loot boxes." },
+      { q: "Does it need an internet connection?", a: "No. Scar Road plays without internet, so it works on a plane, a train or anywhere with no signal." },
+      { q: "How many levels are there?", a: "50 levels across 10 lands, with five kinds of mission and a giant boss rig at the end of every land." },
+      { q: "Do I need to play the other Star Seekers games first?", a: "No. A short recap gets new players ready. If you have played them all, this is where the story ends." },
+      { q: "How do you control it?", a: "Drag to drive anywhere on screen. The cannon aims and fires by itself, and jump and bomb buttons can sit on either side of the screen." }
+    ],
+    keywords: "vehicle shooter iphone, car combat game, top down shooter game, offline shooter no ads, post apocalyptic driving game, boss fight game, star seekers 4, scar road"
+  },
+  {
     id: 49,
     title: "Star Seekers 3: Hollowfall",
     description: "A top-down twin-stick shooter: one soldier, ten hand-painted alien worlds, 100 levels, a mini-boss and a giant planet boss on every world. The first 20 levels are free. No ads, plays offline.",

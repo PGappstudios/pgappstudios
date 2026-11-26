@@ -52,6 +52,7 @@ const GROUP_OF: Record<string, GroupId> = {
   'star-seekers-shard-war': 'games',
   'star-seekers-2': 'games',
   'star-seekers-3-hollowfall': 'games',
+  'star-seekers-4-scar-road': 'games',
   'soccer-legends': 'games',
   'basketball-legends': 'games',
   'bible-test-your-faith': 'games',
@@ -64,6 +65,7 @@ const GROUP_OF: Record<string, GroupId> = {
 /** The order apps appear in grids: flagship, then the strongest, newest work. */
 const SHOWCASE_ORDER = [
   'portugal-lifestyle-pro',
+  'star-seekers-4-scar-road',
   'star-seekers-3-hollowfall',
   'tidehook-fishing-tides',
   'star-seekers-shard-war',
@@ -117,7 +119,7 @@ export const iconFor = (app: App) =>
 
 /** Real App Store screenshots. Web products and marketing sites have none. */
 /** Apps with more than the standard four screens in /screens/<slug>/. */
-const SCREEN_COUNT: Record<string, number> = { 'kids-science-explorer': 10, 'star-seekers-3-hollowfall': 10 };
+const SCREEN_COUNT: Record<string, number> = { 'kids-science-explorer': 10, 'star-seekers-3-hollowfall': 10, 'star-seekers-4-scar-road': 10 };
 
 /** Bump when an app's screens are replaced under the same names: /screens is cached for a week. */
 const SCREEN_REV: Record<string, number> = { 'kids-science-explorer': 2 };
@@ -165,6 +167,7 @@ const SHORT: Record<string, string> = {
   'star-seekers-shard-war': 'Shard War',
   'star-seekers-2': 'Star Seekers 2',
   'star-seekers-3-hollowfall': 'Hollowfall',
+  'star-seekers-4-scar-road': 'Scar Road',
   'portugal-lifestyle-learn-it': 'Portugal Lifestyle: Learn it',
   'baby-learning-games': 'Baby Games',
   'bible-test-your-faith': 'Bible: Test Your Faith',
