@@ -8,7 +8,7 @@ excerpt: >-
   into five small missions. Here's how it works.
 author: PG App Studios
 date: '2026-04-01'
-updatedDate: '2026-10-31'
+updatedDate: '2026-11-27'
 readTime: 7
 category: Health
 tags:
@@ -39,7 +39,7 @@ You start by answering a few honest questions about what usually breaks your die
 - Volumetrics
 - Whole Food Plant Based
 - Alternate Day Fasting
-- Prolon FMD
+- A fasting mimicking diet
 
 No calorie spreadsheets and no lectures, just a plan you can actually finish.
 
@@ -55,20 +55,20 @@ Each morning you get **five small missions** built from your plan. Clear them an
 
 - **Water** is logged in one tap, toward a goal sized to your body.
 - **Steps** count themselves while your phone is in your pocket.
-- **Fasting** runs on a flexible timer, from 12:12 to 18:6 or your own window.
+- **Fasting** runs on a timer on the Intermittent Fasting plan, from 12 to 20 hours, and alerts you when your fast ends.
 
 Small, specific actions beat vague intentions. "Drink two more glasses before lunch" is something you can do; "eat better" isn't.
 
 ## Watch it work
 
 - Log your weight and see the **trend**, not the daily noise.
-- See your projected date to your target, paced at a safe **half a kilo a week**.
+- See your **BMI** with World Health Organization categories.
 - Earn XP, level up and unlock **over 60 badges**.
 - Share a progress card when you hit a milestone worth showing.
 
 ## Honest by design
 
-There is no account and no sign-up, and your data never leaves your phone. You can try everything **free for 7 days**, Aquafasty sends a reminder the day before the trial converts, and you can cancel in two taps from the app.
+There is no account and no sign-up. Aquafasty is free to download, and full access needs a subscription: any free trial and the price are shown before you subscribe. It is educational information, not medical advice, and no weight loss result is promised.
 
 **[Get Aquafasty on the App Store →](https://apps.apple.com/app/id6746637395)**
 
@@ -98,11 +98,11 @@ Not sure? That is exactly what the matching questions are for.
 
 ### What diet plans does Aquafasty include?
 
-Seven: Intermittent Fasting, Mediterranean, DASH, Volumetrics, Whole Food Plant Based, Alternate Day Fasting and Prolon FMD. The app matches you to one based on your answers.
+Seven: Intermittent Fasting, Mediterranean, DASH, Volumetrics, Whole Food Plant Based, Alternate Day Fasting and a fasting mimicking diet. A few questions give you a suggested plan, and you can change it whenever you like.
 
 ### Is Aquafasty free?
 
-You can try everything free for 7 days. Aquafasty reminds you the day before the trial converts, and you can cancel in two taps from the app.
+Aquafasty is free to download. Full access needs a subscription, and any free trial and the price are shown before you subscribe.
 
 ### Does Aquafasty track water and steps?
 
@@ -110,12 +110,14 @@ Yes. Water is one tap toward a goal sized to your body, and steps are counted au
 
 ### Do I need an account?
 
-No. There is no sign-up, and your data stays on your phone.
+No. There is no account and no sign-up.
 
 ### Is Aquafasty medical advice?
 
 No. It is a habit tracker. Talk to your doctor before starting any diet or fasting plan.
 
 ## Keep reading
+
+The Aquafasty website has full guides to [intermittent fasting](https://www.aquafasty.com/fasting/), [hydration](https://www.aquafasty.com/water/) and the [diet plans](https://www.aquafasty.com/diets/), plus free [fasting, water intake and BMI calculators](https://www.aquafasty.com/tools/).
 
 New to fasting? Start with [intermittent fasting for beginners](/blog/intermittent-fasting-for-beginners).

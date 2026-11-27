@@ -51,7 +51,7 @@ export const allApps: App[] = [
     appCategory: "HealthApplication",
     tagline: "One small step a day, through the hard part",
     metaTitle: "Aftermath — Healing Companion for Breakups, Grief & Loss",
-    metaDescription: "Get through a breakup, job loss or grief one small step a day: daily check-ins, gentle readings and a plant that grows as you heal. Free on iOS.",
+    metaDescription: "Get through a breakup, job loss or grief one small step a day: daily check-ins, gentle readings and a plant that grows as you heal. Free to download.",
     longDescription: [
       "Right now, something hurts. A breakup. A job that ended. Someone you lost. A door that closed. Aftermath is the companion that gets you through it — one small step a day.",
       "Pick your situation — breakup or divorce, job loss, the death of a loved one, rejection, or a friendship that fell apart — and the whole app adapts: your program (30–90 days), the words you read, even the colors. Each day takes about a minute: check in with how your heart feels — storm, rain, clouds, clearing or sun — read a short daily passage written for exactly where you are, and take one tiny, doable step. Have a hard day? The app notices, and meets you there.",
@@ -73,33 +73,41 @@ export const allApps: App[] = [
   },
   {
     id: 10,
-    title: "Aquafasty Diet Plan",
-    description: "Track water, steps & fasting with Aquafasty! Start your weight loss journey today with smart hydration, healthy habits, and clean eating support.",
+    title: "Diet & Fasting: Aquafasty",
+    description: "Turn your diet into a game you want to keep playing. Pick one of seven eating plans, finish small missions every day, log water with one tap and protect your streak.",
     image: "/drinklogo.png",
     platforms: ["iOS App"],
     category: 'ios',
     url: "https://apps.apple.com/app/id6746637395",
+    websiteUrl: "https://www.aquafasty.com/",
     slug: "aquafasty-diet-plan",
-    metaTitle: "Aquafasty — Water, Steps & Fasting Weight-Loss Tracker",
+    metaTitle: "Aquafasty: Diet, Fasting & Water Tracker App for iPhone",
     appCategory: "HealthApplication",
-    tagline: "Water, steps and fasting — one simple weight-loss tracker",
-    metaDescription: "Aquafasty combines water tracking, steps and an intermittent fasting timer in one simple, habit-first weight-loss app. Free on iOS.",
+    tagline: "Turn your diet into a game",
+    metaDescription: "Pick one of seven eating plans, finish small daily missions, log water and run a fasting timer. Streaks, XP and 60+ badges. Educational, not medical advice.",
     longDescription: [
-      "Aquafasty Diet Plan brings three core weight-loss habits — hydration, movement and intermittent fasting — into a single, easy tracker. Instead of juggling a water app, a step counter and a fasting timer, you see your whole day in one dashboard and stay on plan without app-switching.",
-      "Hydration is the signature angle: staying well-watered supports your metabolism, curbs false hunger during fasting windows and keeps energy up while you cut back. Log your water, watch your steps climb and keep your eating window on track — a lightweight but complete system built on consistency, not crash dieting."
+      "Aquafasty turns a diet into a game you want to keep playing. You pick one of seven eating plans, finish small missions every day and protect your streak. It is educational information, not medical advice, and no weight loss result is promised.",
+      "The seven plans are Intermittent Fasting, Mediterranean, DASH, Volumetrics, Whole Food Plant Based, Alternate Day Fasting and a fasting mimicking diet. Answer a few questions for a suggested plan, and change it whenever you like. Every plan has a guide inside the app: what to eat more of, what to go easy on, a sample day, common mistakes and what research suggests, with named sources.",
+      "Your day is a short list. Check off the missions from your plan, and log water with one tap toward a goal based on your weight and activity. Your iPhone counts your steps as a bonus. On the Intermittent Fasting plan, a timer runs your fast from 12 to 20 hours and alerts you when it ends.",
+      "Progress is something you can see: XP, levels and more than 60 badges, a weight chart, and your BMI with World Health Organization categories. There is no account to create. Aquafasty is free to download, and full access needs a subscription; any free trial and the price are shown before you subscribe."
     ],
     features: [
-      { title: "Hydration tracking", text: "Set a daily water goal and log intake with a tap. Smart reminders keep you drinking through the day." },
-      { title: "Step & activity tracking", text: "Watch your daily movement add up and stay motivated to keep going." },
-      { title: "Fasting timer", text: "Track your intermittent fasting window so eating and fasting stay on schedule." },
-      { title: "One combined dashboard", text: "Water, steps and fasting in a single view — the full picture of your day at a glance." }
+      { title: "Seven eating plans", text: "Intermittent Fasting, Mediterranean, DASH, Volumetrics, Whole Food Plant Based, Alternate Day Fasting and a fasting mimicking diet, each with a full guide and named sources.", shot: 3 },
+      { title: "Small missions every day", text: "Check off the missions from your plan, log water and let your iPhone count your steps as a bonus.", shot: 1 },
+      { title: "Fasting on your schedule", text: "On the Intermittent Fasting plan, choose a fast from 12 to 20 hours and a timer alerts you when it ends.", shot: 5 },
+      { title: "Water goal, one tap", text: "A daily water target based on your weight and activity, logged with a single tap per glass.", shot: 6 },
+      { title: "See the trend", text: "Log your weight, follow the chart and see your BMI with World Health Organization categories.", shot: 7 },
+      { title: "Streaks, XP and badges", text: "Earn XP, level up and unlock more than 60 badges. Share a streak card when you feel like it.", shot: 9 }
     ],
     faqs: [
-      { q: "Is Aquafasty free?", a: "Yes, Aquafasty is free to download on the App Store, with optional in-app content." },
-      { q: "Does it work for intermittent fasting?", a: "Yes — Aquafasty includes a fasting timer alongside hydration and step tracking, so you can run popular fasting schedules and see everything in one place." },
-      { q: "Why track water for weight loss?", a: "Staying hydrated supports metabolism and reduces false hunger, which makes fasting windows easier to stick to." }
+      { q: "Is Aquafasty free?", a: "Aquafasty is free to download. Full access needs a subscription, and any free trial and the price are shown before you subscribe." },
+      { q: "Which diet plans does Aquafasty include?", a: "Seven: Intermittent Fasting, Mediterranean, DASH, Volumetrics, Whole Food Plant Based, Alternate Day Fasting and a fasting mimicking diet. A few questions give you a suggested plan, and you can change it whenever you like." },
+      { q: "Does it have a fasting timer?", a: "Yes. On the Intermittent Fasting plan a timer runs your fast from 12 to 20 hours and alerts you when it ends." },
+      { q: "Is Aquafasty medical advice?", a: "No. It is a habit tool with educational information, not a medical service, and results vary. Talk to a doctor before starting any diet or fasting plan, especially if you are pregnant, breastfeeding, under 18, diabetic, on medication or have a history of disordered eating." },
+      { q: "Do I need an account?", a: "No. There is no account to create." },
+      { q: "Where can I read more about fasting and water?", a: "The Aquafasty website at aquafasty.com has guides to intermittent fasting, hydration and the diet plans, plus free fasting, water intake and BMI calculators." }
     ],
-    keywords: "water tracker app, hydration and fasting app, intermittent fasting app, diet plan app, simple weight loss tracker"
+    keywords: "diet app, intermittent fasting app, fasting timer, water tracker app, mediterranean diet app, dash diet app, habit tracker for diet, aquafasty"
   },
   {
     id: 39,
@@ -113,7 +121,7 @@ export const allApps: App[] = [
     appCategory: "HealthApplication",
     tagline: "WHO growth charts, vaccine dates and every answer in one place",
     metaTitle: "Baby Growth Tracker Pro — WHO Percentiles & Vaccine Schedule",
-    metaDescription: "Plot your baby on real WHO growth charts, get every vaccine with its due date for Portugal, the UK, the US or WHO, and track feeds, naps and milestones. Free on iOS.",
+    metaDescription: "Plot your baby on real WHO growth charts, get every vaccine with its due date for Portugal, the UK, the US or WHO, and track feeds, naps and milestones. Free to download.",
     longDescription: [
       "From the first positive test to the last toddler vaccine, Baby Growth Tracker Pro keeps every answer in one place. See the WHO growth chart your doctor actually reads, know which vaccine is due when, and plan the day without a 3 AM search. It is educational content, not medical advice — built for first-time mothers who want facts, not forums.",
       "Pregnancy runs week by week: your baby's size and development, scans and tests to tick off, kick counting, and the warning signs that need a same-day call. After birth, type a weight and see the percentile instantly on real WHO Child Growth Standards for weight, length and head circumference, from birth to five years — with corrected age for babies born early.",
@@ -187,7 +195,7 @@ export const allApps: App[] = [
     slug: "basketball-legends",
     appCategory: "GameApplication",
     tagline: "The trivia game that tests your basketball IQ",
-    metaDescription: "Fun basketball trivia for hoops fans — historic players, dynasties and iconic moments from every era. Settle the GOAT debate. Free on iOS.",
+    metaDescription: "Fun basketball trivia for hoops fans — historic players, dynasties and iconic moments from every era. Settle the GOAT debate. Free to download.",
     longDescription: [
       "Basketball Legends is a trivia game for hoops fans who live for the debate. It quizzes you on the legendary players, dynasties and unforgettable moments that shaped basketball — from the old-school greats to the modern superstars.",
       "The quiz format keeps sessions short and addictive — perfect for a quick round on a commute or head-to-head with friends who think they know ball better than you. Chase a high score, close your knowledge gaps and settle the GOAT arguments once and for all."
@@ -219,7 +227,7 @@ export const allApps: App[] = [
     metaTitle: "Bible: Test Your Faith — Daily Bible Quiz & Verse App",
     appCategory: "LifestyleApplication",
     tagline: "A gentle daily Bible quiz to grow in scripture",
-    metaDescription: "Turn Bible study into a simple daily habit — thoughtful questions, meaningful verses and a gentle quiz to deepen your scripture knowledge. Free on iOS.",
+    metaDescription: "Turn Bible study into a simple daily habit — thoughtful questions, meaningful verses and a gentle quiz to deepen your scripture knowledge. Free to download.",
     longDescription: [
       "Bible: Test Your Faith turns Bible study into a simple daily habit. Each day it serves thoughtful questions, meaningful verses and a gentle quiz designed to deepen your knowledge of scripture without pressure or gimmicks.",
       "The quiz is intentionally gentle — about growth and reflection, not competition. Questions draw you back into the text, verses give you something to carry through the day, and the daily rhythm builds consistency. Whether you're a lifelong reader or new to the Bible, the app meets you where you are."
@@ -250,7 +258,7 @@ export const allApps: App[] = [
     metaTitle: "CycleBuddy — Find Cycling Partners & Group Rides Near You",
     appCategory: "SportsApplication",
     tagline: "Find riders near you and turn solo miles into group rides",
-    metaDescription: "CycleBuddy helps cyclists find riders nearby, join group rides and chat with their crew. Road, gravel or MTB. Free on iOS.",
+    metaDescription: "CycleBuddy helps cyclists find riders nearby, join group rides and chat with their crew. Road, gravel or MTB. Free to download.",
     longDescription: [
       "CycleBuddy is the app that turns solo miles into group rides. It helps cyclists find riders nearby, discover and join group rides, and stay connected with their crew through built-in chat. Whether you ride road, gravel or MTB, the hardest part is often finding people to ride with at your pace — CycleBuddy solves that.",
       "Instead of hoping the local club's Facebook page is active, you can see who's riding near you, jump into planned group rides and coordinate details without the back-and-forth. Pace and skill awareness helps you find rides that match your level, so you're neither getting dropped nor soft-pedaling."
@@ -279,7 +287,7 @@ export const allApps: App[] = [
     slug: "dinkup",
     appCategory: "SportsApplication",
     tagline: "Find pickleball games and players near you",
-    metaDescription: "DinkUp is the pickleball app for finding games near you and matching with players at your level. More court time, less group-chat chaos. Free on iOS.",
+    metaDescription: "DinkUp is the pickleball app for finding games near you and matching with players at your level. More court time, less group-chat chaos. Free to download.",
     longDescription: [
       "DinkUp is the community app built for pickleball players who want to spend less time hunting for a game and more time on the court. Find open games nearby, match with players at your skill level, and plug into the fastest-growing sport in the world — no more group-chat chaos or showing up to courts hoping someone's around.",
       "The app connects players to each other and to games, so it's easy to organize a session, join an existing one, or meet new partners at your pace. As you play more, you build a local crew and steadily level up — the social and competitive sides of pickleball in one place."
@@ -344,7 +352,7 @@ export const allApps: App[] = [
     appCategory: "EducationalApplication",
     metaTitle: "European Portuguese Quest — Learn Portuguese in 5 Minutes a Day",
     tagline: "Learn European Portuguese in 5 minutes a day",
-    metaDescription: "European Portuguese Quest makes learning Portugal's language a fun daily habit — 5-game daily challenges with real European Portuguese, not Brazilian. Free on iOS.",
+    metaDescription: "European Portuguese Quest makes learning Portugal's language a fun daily habit — 5-game daily challenges with real European Portuguese, not Brazilian. Free to download.",
     longDescription: [
       "European Portuguese Quest turns language learning into a daily habit you'll actually look forward to. Every day brings a new 5-game Daily Challenge: match words, guess translations, unscramble letters, build real sentences and pick the correct image — five minutes that add up fast.",
       "Everything is built around authentic European Portuguese — the language as spoken in Portugal, not the Brazilian dialect most apps default to. Whether you're moving to Portugal, planning a trip to Lisbon or Porto, reconnecting with your roots, or just love languages, the Quest keeps you coming back one quick challenge at a time.",
@@ -375,7 +383,7 @@ export const allApps: App[] = [
     slug: "expats-in-portugal",
     appCategory: "EducationalApplication",
     tagline: "Live the story. Learn the language.",
-    metaDescription: "A story-driven language game: explore a 3D Portuguese town and learn real European Portuguese one conversation at a time. 21 chapters. Free on iOS.",
+    metaDescription: "A story-driven language game: explore a 3D Portuguese town and learn real European Portuguese one conversation at a time. 21 chapters. Free to download.",
     longDescription: [
       "You've just landed in Portugal and you don't speak a word. Your hotel is somewhere in a little vila, the lady at the counter only speaks Portuguese, and your holiday tan is about to become a very real sunburn. Welcome to your new life.",
       "Expats In Portugal is a language-learning game where you actually live the story. You walk through a sunny 3D Portuguese town, tap the people you meet, and learn real European Portuguese the way expats really learn it — one conversation at a time, across one continuous 21-chapter story.",
@@ -406,7 +414,7 @@ export const allApps: App[] = [
     slug: "fasting-and-walking",
     appCategory: "HealthApplication",
     tagline: "Pair intermittent fasting with daily walking",
-    metaDescription: "Combine an intermittent fasting timer with daily walking goals to build simple, sustainable healthy habits. Two proven habits, one app. Free on iOS.",
+    metaDescription: "Combine an intermittent fasting timer with daily walking goals to build simple, sustainable healthy habits. Two proven habits, one app. Free to download.",
     longDescription: [
       "Fasting and Walking pairs two of the simplest, most sustainable health habits — intermittent fasting and daily walking — in one focused app. Track your fasting window and your steps together so both habits reinforce each other on the way to your wellness goals.",
       "There's no crash dieting and no complicated program: just a clear fasting timer, daily walking targets and visible progress that keeps you consistent. It's built for people who want a realistic routine they can actually stick to."
@@ -436,7 +444,7 @@ export const allApps: App[] = [
     appCategory: "EducationalApplication",
     tagline: "Thirteen worlds of real science, read aloud",
     metaTitle: "Kids Science Explorer — Science App for Ages 4 to 12",
-    metaDescription: "Thirteen worlds of real science for ages 4 to 12: read aloud, 10 games, 12 experiments, nine languages and fully offline. Free on iOS.",
+    metaDescription: "Thirteen worlds of real science for ages 4 to 12: read aloud, 10 games, 12 experiments, nine languages and fully offline. Free to download.",
     longDescription: [
       "Kids Science Explorer hands a curious child thirteen worlds of real science, from the solar system to dinosaurs to the human body. Every page is read aloud, so a child who cannot read yet can explore the whole app on their own.",
       "Ten games teach something true rather than handing out points for tapping: drag the planets into orbit, build a body organ by organ, work out whether a dinosaur ate meat or plants, connect real stars into real constellations. Twelve experiments use things already in your cupboards, written in clear steps to do together with a grown up.",
@@ -578,7 +586,7 @@ export const allApps: App[] = [
     metaTitle: "Portugal Lifestyle: Learn it — European Portuguese App",
     appCategory: "EducationalApplication",
     tagline: "Learn real European Portuguese through culture and play",
-    metaDescription: "Learn real European Portuguese — slang, culture, history and food — through fun mini-games. The language as actually spoken in Portugal. Free on iOS.",
+    metaDescription: "Learn real European Portuguese — slang, culture, history and food — through fun mini-games. The language as actually spoken in Portugal. Free to download.",
     longDescription: [
       "Portugal Lifestyle: Learn it teaches real European Portuguese — the language as it's actually spoken in Portugal, not Brazil. It weaves slang, culture, history, food and places into fun mini-games so learning feels like exploring the country.",
       "Instead of dry drills, you pick up everyday language in the context that makes it stick. It's a playful, culture-first way to build vocabulary and understanding, perfect for travellers, expats and anyone curious about Portugal."
@@ -648,7 +656,7 @@ export const allApps: App[] = [
     slug: "soccer-legends",
     appCategory: "GameApplication",
     tagline: "The football trivia game for true fans",
-    metaDescription: "Fun football trivia — legendary players, epic moments and great teams from every era of the beautiful game. Free on iOS.",
+    metaDescription: "Fun football trivia — legendary players, epic moments and great teams from every era of the beautiful game. Free to download.",
     longDescription: [
       "Soccer Legends is a trivia game for football fans who love to prove their knowledge. Quiz yourself on the legendary players, epic moments and greatest teams from every era of the beautiful game, from the classics to today's superstars.",
       "The quiz format keeps rounds short and addictive — great for a commute or a challenge with friends who reckon they know the game better. Chase a high score, learn a little history and settle the debates that never end."
@@ -753,7 +761,7 @@ export const allApps: App[] = [
     appCategory: "GameApplication",
     tagline: "100 levels. A boss at the end of every one.",
     metaTitle: "Star Seekers 2 — Arcade Space Shooter for iPhone, No Ads",
-    metaDescription: "A fast top-down space shooter with 100 levels, a boss at the end of every one, unlockable starfighters and upgradeable weapons. Free on iOS, no ads, plays offline.",
+    metaDescription: "A fast top-down space shooter with 100 levels, a boss at the end of every one, unlockable starfighters and upgradeable weapons. Free to download, no ads, plays offline.",
     longDescription: [
       "Star Seekers 2 is a top-down arcade space shooter built for people who grew up on the genre. You pilot a starfighter against waves of alien attackers, dodging fire and returning it, through 100 levels with a boss waiting at the end of every one. Enemy patterns evolve as you climb, so the difficulty comes from what the game asks of you, not from a timer or an energy meter.",
       "Every run earns resources. Spend them on your guns, lasers and ship systems, or save toward unlocking a stronger starfighter with its own power and durability profile. Choosing the right ship for the mission ahead matters as much as your reflexes once the later galaxies start throwing real firepower at you.",
@@ -867,7 +875,7 @@ export const allApps: App[] = [
     metaTitle: "Voice To Caption — AI Captions & Hashtags From Your Voice",
     appCategory: "ProductivityApplication",
     tagline: "Speak it — get AI captions and hashtags for every platform",
-    metaDescription: "Turn your voice into polished AI captions with smart hashtags for Instagram, TikTok, X, LinkedIn and Threads. Free on iOS.",
+    metaDescription: "Turn your voice into polished AI captions with smart hashtags for Instagram, TikTok, X, LinkedIn and Threads. Free to download.",
     longDescription: [
       "Voice To Caption: AI Writer turns what you say into ready-to-post social captions. Just speak your idea and the app writes a polished caption with smart hashtags, formatted for the platform you're posting to.",
       "It's built for creators, marketers and busy people who'd rather talk than type. Get platform-perfect captions for Instagram, TikTok, X, LinkedIn and Threads in seconds — no more staring at a blank caption box."
@@ -972,6 +980,15 @@ export const allApps: App[] = [
       { q: "Which weapons are included?", a: "From Little Boy and Fat Man of 1945 through modern warheads such as the W87 and B83, up to the 50 megaton Tsar Bomba." }
     ],
     keywords: "nuke simulator, nuclear blast radius map, nuke map, nuclear strike simulator, what if a nuke hit my city, tsar bomba simulator, nuclear weapon effects, 3d earth nuke game"
+  },
+  {
+    id: 51,
+    title: "Aquafasty",
+    description: "Guides to intermittent fasting, hydration and seven diet plans, with free fasting, water intake and BMI calculators. The companion site to the Aquafasty app.",
+    image: "/icons/aquafasty-diet-plan.webp",
+    platforms: ["Website"],
+    category: "web",
+    url: "https://www.aquafasty.com/"
   },
   {
     id: 48,

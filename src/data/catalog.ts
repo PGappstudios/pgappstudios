@@ -119,10 +119,13 @@ export const iconFor = (app: App) =>
 
 /** Real App Store screenshots. Web products and marketing sites have none. */
 /** Apps with more than the standard four screens in /screens/<slug>/. */
-const SCREEN_COUNT: Record<string, number> = { 'kids-science-explorer': 10, 'star-seekers-3-hollowfall': 10, 'star-seekers-4-scar-road': 10 };
+const SCREEN_COUNT: Record<string, number> = { 'kids-science-explorer': 10, 'star-seekers-3-hollowfall': 10, 'star-seekers-4-scar-road': 10, 'aquafasty-diet-plan': 10 };
 
 /** Bump when an app's screens are replaced under the same names: /screens is cached for a week. */
-const SCREEN_REV: Record<string, number> = { 'kids-science-explorer': 2 };
+const SCREEN_REV: Record<string, number> = { 'kids-science-explorer': 2, 'aquafasty-diet-plan': 2 };
+
+/** Cache-busting suffix for an app's screens, for code that builds screen URLs itself. */
+export const screenRev = (slug: string) => (SCREEN_REV[slug] ? `?v=${SCREEN_REV[slug]}` : '');
 
 export const screensFor = (app: App, size: 'lg' | 'sm' = 'lg'): string[] => {
   if (!app.slug || !isStoreApp(app)) return [];
@@ -149,6 +152,7 @@ export const glowFor = (app: App): string => {
 
 /** Square icon for a marketing website card: the icon of the app it belongs to. */
 const WEBSITE_ICON: Record<string, string> = {
+  'https://www.aquafasty.com/': '/icons/aquafasty-diet-plan.webp',
   'https://www.babygrowthclub.com/': '/icons/baby-growth-club.webp',
   'https://www.cycle-buddy.app/': '/icons/cyclebuddy.webp',
   'https://www.dinkup.app/': '/icons/dinkup.webp',
@@ -170,6 +174,7 @@ const SHORT: Record<string, string> = {
   'star-seekers-4-scar-road': 'Scar Road',
   'portugal-lifestyle-learn-it': 'Portugal Lifestyle: Learn it',
   'baby-learning-games': 'Baby Games',
+  'aquafasty-diet-plan': 'Aquafasty',
   'bible-test-your-faith': 'Bible: Test Your Faith',
   'learn-spanish-with-lola': 'Lola',
 };

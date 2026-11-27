@@ -11,6 +11,8 @@
  * House style for this section: no dashes in any copy that a visitor reads.
  */
 
+import { screenRev } from './catalog';
+
 export interface HealthFeature {
   title: string;
   text: string;
@@ -77,7 +79,7 @@ const PRODUCT: Record<string, { slug: string; label: string }> = {
 };
 
 const shots = (slug: string): HealthScreenshot[] =>
-  [1, 2, 3, 4].map((n) => ({ src: `/screens/${PRODUCT[slug].slug}/${n}.webp`, alt: `${PRODUCT[slug].label} app screenshot ${n}` }));
+  [1, 2, 3, 4].map((n) => ({ src: `/screens/${PRODUCT[slug].slug}/${n}.webp${screenRev(PRODUCT[slug].slug)}`, alt: `${PRODUCT[slug].label} app screenshot ${n}` }));
 
 const icon = (slug: string) => `/icons/${PRODUCT[slug].slug}.webp`;
 
@@ -103,7 +105,7 @@ export const healthApps: HealthApp[] = [
     relatedApps: ['kintsugi-unbroken', 'fasting-and-walking'],
     relatedArticles: ['first-weeks-after-a-breakup'],
     metaDescription:
-      'Aftermath is a gentle daily companion for a breakup, grief, job loss or rejection. One check in, one short reading, one small step a day. Free on iOS.',
+      'Aftermath is a gentle daily companion for a breakup, grief, job loss or rejection. One check in, one short reading, one small step a day. Free to download.',
   },
   {
     slug: 'kintsugi-unbroken',
@@ -149,7 +151,7 @@ export const healthApps: HealthApp[] = [
     relatedApps: ['aquafasty', 'cyclebuddy'],
     relatedArticles: ['start-walking-and-fasting-without-overdoing-it'],
     metaDescription:
-      'Fasting and Walking tracks your eating window and your daily steps in one simple app, so two habits support each other. Free on iOS.',
+      'Fasting and Walking tracks your eating window and your daily steps in one simple app, so two habits support each other. Free to download.',
   },
   {
     slug: 'aquafasty',
@@ -162,7 +164,7 @@ export const healthApps: HealthApp[] = [
       'Diets do not really fail. People stop doing them, usually around day nine. Aquafasty is built for that day: you pick a plan, you get five small missions each morning, and you keep a streak that is worth protecting. Small enough to do when motivation has already left the building.',
     screenshots: shots('aquafasty'),
     features: [
-      { title: 'Seven plans to choose from', text: 'Pick the eating approach that fits your life rather than one the app picked for you.' },
+      { title: 'Seven plans to choose from', text: 'Answer a few questions for a suggested plan, and change it whenever you like.' },
       { title: 'Five small missions a day', text: 'Every morning gives you a short list you can finish, not a lecture you have to survive.' },
       { title: 'Hydration front and centre', text: 'Water is tracked as a habit in its own right, because it makes everything else easier.' },
       { title: 'Streaks built to survive a bad day', text: 'Progress you can see, designed so one slip does not end the whole thing.' },
@@ -171,7 +173,7 @@ export const healthApps: HealthApp[] = [
     relatedApps: ['fasting-and-walking', 'gritvit'],
     relatedArticles: ['start-walking-and-fasting-without-overdoing-it'],
     metaDescription:
-      'Aquafasty gives you seven diet plans, five small daily missions and hydration tracking, built to get you past the day most plans die. Free on iOS.',
+      'Aquafasty gives you seven diet plans, five small daily missions and hydration tracking, built to get you past the day most plans die. Free to download.',
   },
   {
     slug: 'gritvit',
@@ -193,7 +195,7 @@ export const healthApps: HealthApp[] = [
     relatedApps: ['cyclebuddy', 'fasting-and-walking'],
     relatedArticles: [],
     metaDescription:
-      'Gritvit is a fitness community where every athlete verifies their training with real health data. Meet people who actually show up. Free on iOS.',
+      'Gritvit is a fitness community where every athlete verifies their training with real health data. Meet people who actually show up. Free to download.',
   },
   {
     slug: 'cyclebuddy',
@@ -215,7 +217,7 @@ export const healthApps: HealthApp[] = [
     relatedApps: ['gritvit', 'fasting-and-walking'],
     relatedArticles: [],
     metaDescription:
-      'Cyclebuddy helps you find riders near you, plan routes and join group rides, so you never have to ride alone. Free on iOS.',
+      'Cyclebuddy helps you find riders near you, plan routes and join group rides, so you never have to ride alone. Free to download.',
   },
 
 ];
