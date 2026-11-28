@@ -38,6 +38,42 @@ export interface App {
 }
 
 export const allApps: App[] = [
+  {
+    id: 52,
+    title: "Brain Parkour: Mini Games",
+    description: "15 quick brain and arcade games in one pocket arcade: colour sort, chess, pinball, snake, memory, maze and more. Levels, three stars and Game Center leaderboards. No ads, plays offline.",
+    image: "/brainparkourlogo.png",
+    platforms: ["iOS App"],
+    category: 'ios',
+    url: "https://apps.apple.com/app/id6834763820",
+    slug: "brain-parkour-mini-games",
+    appCategory: "GameApplication",
+    tagline: "15 brain games in one pocket arcade.",
+    metaTitle: "Brain Parkour: 15 Mini Brain Games for iPhone",
+    metaDescription: "15 quick puzzle and arcade games in one app: colour sort, chess, pinball, snake, memory, maze and more. Levels, stars, leaderboards. No ads, plays offline.",
+    longDescription: [
+      "Brain Parkour is a pocket arcade of 15 quick brain and arcade games. Pick one, play for five minutes, and come back later to beat your best. It is made for the spare moments in a day: a coffee break, a bus ride, the wait before a meeting.",
+      "The games cover a bit of everything. Colour Sort, Connect, Lights, Slide and Numbers are calm logic puzzles. Pairs and Echo train your memory. Code, Sweep, Maze and Fleet are about thinking a few steps ahead. Chess and Four let you beat the computer, from beginner to tough. Pinball and Snake are pure arcade, with flippers, bumpers, bonus lanes and a rival snake to race.",
+      "Every game has levels that get harder as you go and three stars to earn on each one, so there is always a better score to chase. Points are fair across games, because every game pays the same for your time, and they all count toward your total on the Game Center leaderboards. There are leaderboards for each game and for the whole arcade, plus 80 achievements to collect.",
+      "Brain Parkour is free to download with five free plays a day across all games. Brain Parkour Plus lets you play as much as you like. There are no ads and no account, it plays offline, and music, sound and vibration can each be switched off."
+    ],
+    features: [
+      { title: "15 games in one app", text: "Colour Sort, Connect, Lights, Slide, Pairs, Code, Numbers, Sweep, Echo, Maze, Fleet, Chess, Pinball, Four and Snake.", shot: 1 },
+      { title: "Calm logic puzzles", text: "Pour colours until every bottle holds one, switch off every light, put the tiles back in order.", shot: 2 },
+      { title: "Real arcade action", text: "Pinball with flippers, bumpers, bonus lanes and a shake button, and a glowing snake that races a rival.", shot: 3 },
+      { title: "Beat the computer", text: "Chess and Four with levels from beginner to tough, plus Fleet to find and sink the hidden ships.", shot: 5 },
+      { title: "Three stars on every level", text: "Short levels that get harder as you go, with fair points that climb the Game Center leaderboards.", shot: 7 },
+      { title: "80 achievements", text: "Collect them across every game. No ads, no account and it plays offline.", shot: 9 }
+    ],
+    faqs: [
+      { q: "Is Brain Parkour free?", a: "It is free to download and you get five free plays a day, shared across all 15 games. Brain Parkour Plus lets you play as much as you like. There are no ads." },
+      { q: "Does it need an internet connection?", a: "No. Every game plays offline, so it works on a plane, a train or anywhere with no signal." },
+      { q: "Which games are included?", a: "Colour Sort, Connect, Lights, Slide, Pairs, Code, Numbers, Sweep, Echo, Maze, Fleet, Chess, Pinball, Four and Snake." },
+      { q: "How long does a game take?", a: "Most levels take one to three minutes, so you can play a couple in a short break." },
+      { q: "Does it have leaderboards?", a: "Yes. Every game has its own Game Center leaderboard, and there is one for your total score across the whole arcade, plus 80 achievements." }
+    ],
+    keywords: "brain games app, mini games collection, puzzle games offline, colour sort puzzle, offline chess iphone, pinball game iphone, snake game, memory game, brain training games no ads, brain parkour"
+  },
   // iOS Apps (A–Z)
   {
     id: 35,
