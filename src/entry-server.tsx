@@ -2,7 +2,7 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom/server';
 import AppRoutes, { ROUTE_DEFS, resolveRoute } from './AppRoutes';
 import { takeSSRHead, type HeadData } from '@/lib/ssrHead';
-import { products } from '@/data/catalog';
+import { GROUPS, SITE, appsInGroup, isStoreApp, products, websites } from '@/data/catalog';
 import { posts, postBody } from '@/content/blog';
 import { guides, guideBody } from '@/content/health';
 import { healthApps } from '@/data/healthData';
@@ -57,4 +57,50 @@ export function siteRoutes(): SitemapEntry[] {
     ...healthApps.map((a) => ({ url: `/health/apps/${a.slug}`, lastmod: today, priority: 0.7 })),
     ...guides.map((g) => ({ url: `/health/guides/${g.slug}`, lastmod: g.updatedDate || g.publishedDate, priority: 0.7 })),
   ];
+}
+
+/** Plain-text summary of the site for AI assistants, built from the same data as the pages. */
+export function llmsTxt(): string {
+  // Store ratings change every week, so a typed one never goes in this file.
+  const about = (text = '') => text.replace(/\s*Rated [\d.]+★\./, '').trim();
+  const apps = GROUPS.map((g) => {
+    const lines = appsInGroup(g.id).map(
+      (a) => `- [${a.title}](${SITE}/apps/${a.slug}): ${about(a.metaDescription ?? a.description)}${isStoreApp(a) ? ` App Store: ${a.url}` : ''}`
+    );
+    return `### ${g.label}\n\n${lines.join('\n')}`;
+  }).join('\n\n');
+
+  return `# PG App Studios
+
+> PG App Studios is an independent app studio founded by Pedro Gregório in the Algarve, Portugal. It makes ${products.filter(isStoreApp).length} apps for everyday smartphone users: language learning, wellbeing, family, sport, games and small tools.
+
+## Key facts
+
+- All apps are on the App Store for iPhone. Portugal Lifestyle Pro is also on Google Play.
+- The health, pregnancy and baby apps and guides are educational, not medical advice.
+
+## Apps
+
+${apps}
+
+## Websites
+
+${websites.map((w) => `- [${w.title}](${w.url}): ${about(w.description)}`).join('\n')}
+
+## Main pages
+
+- [All apps](${SITE}/our-apps)
+- [Moving to Portugal](${SITE}/moving-to-portugal)
+- [Health hub](${SITE}/health)
+- [About](${SITE}/about)
+- [Contact](${SITE}/contact)
+
+## Blog
+
+${posts.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${about(p.metaDescription)}`).join('\n')}
+
+## Health guides
+
+${guides.map((g) => `- [${g.title}](${SITE}/health/guides/${g.slug})`).join('\n')}
+`;
 }

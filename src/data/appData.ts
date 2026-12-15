@@ -1065,7 +1065,7 @@ export const allApps: App[] = [
   {
     id: 42,
     title: "Star Seekers",
-    description: "The official Star Seekers website — two space shooters in one universe: Shard War and Star Seekers 2.",
+    description: "The official Star Seekers website — four space shooters in one universe, from Shard War to Scar Road.",
     image: "/starseekerslogo.png",
     platforms: ["Website"],
     category: "web",

@@ -4,8 +4,8 @@
  * Renders every URL with react-dom/server at build time and writes real HTML
  * to dist/<route>/index.html, with that page's title, meta, canonical, social
  * tags, JSON-LD and the exact JS chunks it needs (modulepreload) baked in.
- * Also writes dist/404.html and dist/sitemap.xml from the same data, so the
- * sitemap can never drift from the site.
+ * Also writes dist/404.html, dist/sitemap.xml and dist/llms.txt from the same
+ * data, so they can never drift from the site.
  *
  * Do NOT replace this with Puppeteer/browser prerendering: it cannot run in
  * Vercel's build container and once silently left the live site as an empty
@@ -139,6 +139,7 @@ async function main() {
       .join('\n') +
     '\n</urlset>\n';
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), sitemap, 'utf8');
+  await fs.writeFile(path.join(DIST, 'llms.txt'), server.llmsTxt(), 'utf8');
 
   await fs.rm(SSR_DIST, { recursive: true, force: true });
 
