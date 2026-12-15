@@ -655,11 +655,11 @@ export const allApps: App[] = [
     appCategory: "EducationalApplication",
     metaTitle: "Portugal Lifestyle Pro — Learn Real European Portuguese & Culture",
     tagline: "The only app that teaches real European Portuguese with the culture behind it",
-    metaDescription: "Learn real European Portuguese the way no other app teaches it — with Portugal's culture, history, food and slang built in. Rated 4.7★. On iOS and Android.",
+    metaDescription: "Learn real European Portuguese the way no other app teaches it — with Portugal's culture, history, food and slang built in. On iOS and Android.",
     longDescription: [
       "Portugal Lifestyle Pro teaches real European Portuguese — the way it's actually spoken in Portugal, not Brazil. Immersive lessons cover the pronunciation, slang, food and everyday phrases you'll use from day one, whether you're ordering a bica in Lisbon or chatting with neighbours in Porto.",
       "What makes it different is what's around the language: Portugal's culture, history and way of life are woven into the lessons themselves. You don't just memorise words — you learn why the Portuguese say what they say, where the expressions come from, and the traditions behind them. No other language app teaches European Portuguese this way.",
-      "Most big apps teach Brazilian Portuguese, and Duolingo doesn't offer European Portuguese at all. Portugal Lifestyle Pro is built for Portugal — ideal if you're moving there, preparing for AIMA, or working toward the A2 citizenship level. Learners consistently rate it highly (4.7★ on the App Store) precisely because it teaches the real thing. Available on both iOS and Android."
+      "Most big apps teach Brazilian Portuguese, and Duolingo doesn't offer European Portuguese at all. Portugal Lifestyle Pro is built for Portugal — ideal if you're moving there, preparing for AIMA, or working toward the A2 citizenship level. Learners rate it highly precisely because it teaches the real thing. Available on both iOS and Android."
     ],
     features: [
       { title: "Genuinely European Portuguese", text: "Lisbon-and-Porto pronunciation, real spelling and vocabulary you'll actually hear — never a Brazilian course with a flag swapped." },
@@ -671,13 +671,13 @@ export const allApps: App[] = [
     ],
     faqs: [
       { q: "Does it teach European or Brazilian Portuguese?", a: "European Portuguese — the language as spoken in Portugal, including pronunciation, slang and culture. It is not a Brazilian course, and unlike most big apps (Duolingo included), it's built specifically for Portugal." },
-      { q: "What makes Portugal Lifestyle Pro different from other Portuguese apps?", a: "It's the only app that teaches European Portuguese together with Portugal's culture and history — the traditions, food, places and context behind the language. Learners rate it 4.7★ on the App Store for exactly that reason." },
+      { q: "What makes Portugal Lifestyle Pro different from other Portuguese apps?", a: "It's the only app that teaches European Portuguese together with Portugal's culture and history — the traditions, food, places and context behind the language. Learners rate it highly on the App Store for exactly that reason." },
       { q: "Is it available on Android?", a: "Yes. Portugal Lifestyle Pro is on both the Apple App Store and Google Play." },
       { q: "Will it help with the A2 citizenship level?", a: "It builds the everyday listening, reading and speaking skills the A2 CIPLE exam tests. It's a learning app rather than official exam prep, but a strong foundation." },
       { q: "Is it good for complete beginners?", a: "Yes — it starts from greetings and essentials and builds up naturally, with culture woven in from the first lesson." }
     ],
     keywords: "learn european portuguese app, european portuguese app, portuguese culture app, learn portuguese from portugal, portuguese for expats, portuguese not brazilian, portugal history app",
-    rating: { value: 4.8, count: 8, source: "App Store (US)" }
+    rating: { value: 4.78, count: 9, source: "App Store (US)" }
   },
   {
     id: 20,
