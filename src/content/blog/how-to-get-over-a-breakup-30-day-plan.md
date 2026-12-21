@@ -101,7 +101,7 @@ Talk to a doctor or a counsellor if, after several weeks, you still can't sleep 
 
 **[Aftermath](/apps/aftermath-healing-companion)** is built around exactly this kind of slow, daily progress. Pick your situation (a breakup or divorce, a job loss, a death, rejection or a friendship that ended) and it gives you a 30 to 90 day program. Each day takes about a minute: check in with how your heart feels, read something short written for where you are, and take one tiny step.
 
-For breakups it counts your days of no contact and gives you a place to write the text instead of sending it. The "I'm struggling" button is there for the 2 a.m. moments, and your daily check-ins grow a small plant that droops on bad days but never dies. Everything stays on your phone. Premium starts with a 3-day free trial, and crisis helplines in the app are always free.
+For breakups it counts your days of no contact and gives you a place to write the text instead of sending it. The SOS button is there for the 2 a.m. moments, and your daily check-ins grow a small plant that droops on bad days but never dies. Everything stays on your phone. Premium is a subscription, any free trial and the price are shown before you subscribe, and crisis helplines in the app are always free.
 
 Aftermath offers support, not medical or mental-health treatment.
 

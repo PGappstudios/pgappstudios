@@ -22,7 +22,7 @@ const Blog = () => {
 
   useSEO({
     title: 'Blog: European Portuguese, Portugal, Health & App Guides',
-    description: `${posts.length} practical guides from PG App Studios: learning European Portuguese, moving to Portugal, fasting and walking, parenting, pickleball, cycling and the apps we build.`,
+    description: `${posts.length} guides from PG App Studios: learning European Portuguese, moving to Portugal, fasting, walking, parenting, pickleball, cycling and our apps.`,
     canonical: `${SITE}/blog`,
     jsonLd: [
       breadcrumbLd(crumbs),

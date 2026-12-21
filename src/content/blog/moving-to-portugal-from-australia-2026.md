@@ -6,7 +6,7 @@ excerpt: >-
   in the wrong order. Visas, police checks and apostilles, healthcare, money and
   the language, planned from the other side of the world.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2026-10-11'
 readTime: 8
 category: Portugal
@@ -84,7 +84,7 @@ Surfers head for Ericeira, Peniche and the west coast of the Algarve. Lisbon and
 
 ## Citizenship and the language
 
-Portugal lengthened its citizenship residence requirement in 2026 for many new arrivals, up from the previous five years, with transitional rules for people already resident. Check the final law for your arrival date. Citizenship also needs Portuguese at **A2 level**, usually through the CIPLE exam; see our [A2 test guide](/blog/a2-portuguese-citizenship-test-guide).
+The nationality law in force since 19 May 2026 asks for **ten years** of legal residence for most nationalities and **seven** for citizens of the EU and of Portuguese-speaking countries. Applications filed before that date follow the older rules. Citizenship also needs Portuguese at **A2 level**, usually through the CIPLE exam; see our [A2 test guide](/blog/a2-portuguese-citizenship-test-guide).
 
 The language is also what turns Portugal from a long holiday into a home. Make sure you learn **European Portuguese**: most apps teach Brazilian Portuguese, which sounds very different.
 

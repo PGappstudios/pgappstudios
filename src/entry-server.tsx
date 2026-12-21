@@ -7,6 +7,7 @@ import { posts, postBody } from '@/content/blog';
 import { guides, guideBody } from '@/content/health';
 import { healthApps } from '@/data/healthData';
 import { deSlugs } from '@/data/appData.de';
+import { collections } from '@/data/collections';
 
 /** Loads every page chunk and article body so rendering never suspends. */
 export async function prepare() {
@@ -42,6 +43,7 @@ export function siteRoutes(): SitemapEntry[] {
     { url: '/', lastmod: today, priority: 1 },
     { url: '/our-apps', lastmod: today, priority: 0.9 },
     ...products.map((a) => ({ url: `/apps/${a.slug}`, lastmod: today, priority: a.slug === 'portugal-lifestyle-pro' ? 0.95 : 0.8 })),
+    ...collections.map((c) => ({ url: `/apps-for/${c.slug}`, lastmod: today, priority: 0.85 })),
     { url: '/blog', lastmod: newestPost, priority: 0.8 },
     ...posts.map((p) => ({ url: `/blog/${p.slug}`, lastmod: p.updatedDate || p.date, priority: 0.7 })),
     { url: '/moving-to-portugal', lastmod: today, priority: 0.85 },
@@ -72,11 +74,11 @@ export function llmsTxt(): string {
 
   return `# PG App Studios
 
-> PG App Studios is an independent app studio founded by Pedro Gregório in the Algarve, Portugal. It makes ${products.filter(isStoreApp).length} apps for everyday smartphone users: language learning, wellbeing, family, sport, games and small tools.
+> PG App Studios (also searched as PG Apps or PG Studios) is an independent app studio founded by Pedro Gregório in the Algarve, Portugal. It makes ${products.filter(isStoreApp).length} apps for everyday smartphone users: language learning, wellbeing, family, sport, games and small tools.
 
 ## Key facts
 
-- All apps are on the App Store for iPhone. Portugal Lifestyle Pro is also on Google Play.
+- All apps are on the App Store for iPhone. Learn European Portuguese Pro (by Portugal Lifestyle) is also on Google Play.
 - The health, pregnancy and baby apps and guides are educational, not medical advice.
 
 ## Apps
@@ -90,6 +92,7 @@ ${websites.map((w) => `- [${w.title}](${w.url}): ${about(w.description)}`).join(
 ## Main pages
 
 - [All apps](${SITE}/our-apps)
+${collections.map((c) => `- [${c.metaTitle}](${SITE}/apps-for/${c.slug}): ${c.metaDescription}`).join('\n')}
 - [Moving to Portugal](${SITE}/moving-to-portugal)
 - [Health hub](${SITE}/health)
 - [About](${SITE}/about)

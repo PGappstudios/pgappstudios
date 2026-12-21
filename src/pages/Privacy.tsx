@@ -5,7 +5,7 @@ const Privacy = () => (
     path="/privacy"
     title="Privacy Policy"
     seoTitle="Privacy Policy | PG App Studios"
-    description="How PG App Studios handles data on pgappstudios.com and in the studio's own tools."
+    description="How PG App Studios handles data on pgappstudios.com: what Google Analytics collects, what we never ask for, and how to contact us about your data."
     updated="28 October 2026"
   >
     <p>

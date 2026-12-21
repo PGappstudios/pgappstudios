@@ -5,7 +5,7 @@ excerpt: >-
   Shared-values dating is on the rise. Here's why fitness compatibility matters,
   what to look for in a partner, and how fitness dating apps like GritVit work.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2026-02-26'
 readTime: 7
 category: Fitness
@@ -58,7 +58,7 @@ If you're leaning into this, a few things are worth paying attention to beyond "
 
 ## Where GritVit fits in
 
-If matching on fitness sounds like your thing, this is exactly the gap **GritVit** was built to fill. It's a fitness dating app for people who take an active lifestyle seriously and want to meet someone who does too — instead of endlessly explaining on a generic app why you're up at 6am on a Sunday.
+If matching on fitness sounds like your thing, this is exactly the gap **GritVit** was built to fill. It's a gym workout tracker with a community of people who train, for adults who take an active lifestyle seriously and want to meet someone who does too — instead of endlessly explaining on a generic app why you're up at 6am on a Sunday.
 
 The whole premise is compatibility that's real, not just a bio line. GritVit connects active, health-focused people around shared commitment to fitness, so the person on the other end of the match already gets that side of your life. For anyone tired of matches that fizzle the moment lifestyles clash, starting from a shared foundation changes the whole experience.
 
@@ -90,7 +90,7 @@ People want partners who share their routines and priorities, and general apps m
 
 ### How does GritVit verify fitness?
 
-GritVit reads workouts, steps and active minutes from Apple Health and builds a Fitness Score and Trust Level from that data.
+The social side only opens after you log 4 workouts in 2 weeks, so everyone you meet there has trained recently.
 
 ## Keep reading
 

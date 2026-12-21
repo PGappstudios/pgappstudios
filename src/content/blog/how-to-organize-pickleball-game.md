@@ -1,4 +1,5 @@
 ---
+seoTitle: 'How to Organize a Pickleball Game Without the Chaos'
 slug: how-to-organize-pickleball-game
 title: How to Organize a Pickleball Game (Without the Group-Chat Chaos)
 excerpt: >-

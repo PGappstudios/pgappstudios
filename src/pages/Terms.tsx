@@ -6,7 +6,7 @@ const Terms = () => (
     path="/terms"
     title="Terms of Service"
     seoTitle="Terms of Service | PG App Studios"
-    description="The terms for using pgappstudios.com and the studio's own tools."
+    description="The terms for using pgappstudios.com and the studio's own tools: app purchases, content, health disclaimers, links to other sites and how to contact us."
     updated="28 October 2026"
   >
     <p>

@@ -1,14 +1,14 @@
 ---
-seoTitle: 'Portugal Lifestyle: Learn Portuguese and Explore Portugal'
+seoTitle: 'Learn Portuguese: Portugal, One Short Lesson a Day'
 slug: portugal-lifestyle-learn-european-portuguese
-title: 'Portugal Lifestyle: Learn It, the App for Portuguese Phrases, Culture and Travel'
+title: 'Learn Portuguese: Portugal, the App for Phrases, Culture and Travel'
 excerpt: >-
-  Portugal Lifestyle: Learn it combines real European Portuguese phrases with an
+  Learn Portuguese: Portugal combines real European Portuguese phrases with an
   interactive map of all 18 districts, stories about Portuguese culture and
   history, and trip planning. Here's what's inside.
 author: PG App Studios
 date: '2026-04-09'
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 readTime: 6
 category: Portugal
 tags:
@@ -19,24 +19,26 @@ tags:
   - Language Learning
 featured: false
 metaDescription: >-
-  Portugal Lifestyle: Learn it pairs European Portuguese phrases and slang with
+  Learn Portuguese: Portugal pairs European Portuguese phrases and slang with
   a map of all 18 districts, culture stories and travel planning for Portugal.
 metaKeywords: >-
   learn portuguese app, portuguese phrases app, portugal travel app, portugal
   districts guide, portuguese slang, portuguese culture app
 ---
-Some people want a structured course. Others want to learn the phrases they'll actually use, understand the country they're visiting, and find the places worth seeing. **Portugal Lifestyle: Learn it** is built for the second group: a phrasebook, a culture guide and a trip planner for Portugal, in one app.
+Some people want a full course. Others want one short lesson a day, the phrases they'll actually use, and a feel for the country. **Learn Portuguese: Portugal** is built for the second group, and for anyone travelling to Portugal, moving there or reconnecting with Portuguese family roots.
 
-## Learn real Portuguese
+## One short lesson a day
 
-The language side focuses on what you will actually say and hear in Portugal:
+- **365 Daily Journeys**, one a day, with a streak to keep you going
+- **Grammar Path**: 20 short lessons from A1 to A2, each with a quiz
+- **1,000 flashcard words** with example sentences
+- **106 verbs across 6 tenses**, with verb quizzes
+- **Phrases** for the basics, the café, travel and real slang
+- **20 scripted conversations** where you tap, type or speak your reply
 
-- **A daily phrase** with pronunciation audio
-- **Hundreds of phrases across 12 categories**: basics, slang, travel, café and everyday, greetings, food and dining, and more
-- **Slang Spotlight**, to speak more like a local
-- **Audio pronunciation** for an accurate accent, plus phonetic hints for the tricky sounds
-- **Context and examples** for each phrase, so you know when to use it
-- **Favourites** for quick access to the ones you need
+## Speak, listen and play
+
+Hear words and phrases in a European Portuguese voice, then practise with 1,000 sentences and get a pronunciation score. There is listening practice for your ear, and drills for 11 difficult sounds such as ão, lh and nh. When you want a break from lessons, 12 games go over the same words in a lighter way.
 
 ## Explore all 18 districts
 
@@ -45,26 +47,21 @@ An interactive map lets you tap into every district of Portugal: the North, the 
 - Place guides for castles, beaches, cities and hidden gems
 - When to visit, what to do and why it's special
 - Traditional food and cultural highlights for the region
-- Links to Apple Maps
 
-## Stories about Portugal
+## 198 stories about Portugal
 
-Short stories cover the language's origins, traditions, history and hidden gems, each with a read-time estimate and a quick quiz to test what you learned. Phrases in the stories link back to the Learn section and places link to Explore, so everything connects.
+Short stories cover history, food, wine, festivals and the Age of Discovery. Travel essentials and useful phrases sit close by for your trip, and you can save your favourites.
 
-## Plan your trip
+## What it costs, and does it work offline?
 
-Featured destinations (Lisbon, Porto, the Algarve, Madeira and the Azores) come with travel essentials: emergency numbers, currency, time zone and voltage, plus essential travel phrases. Some features include partner booking links that help support the app.
+Lessons, games and voice are stored on your phone, so a weak signal will not stop you. Full access needs a subscription or a one-time purchase, and the app shows every option and its price before you pay. Some travel links are affiliate links.
 
-## Track your journey
+**[Get Learn Portuguese: Portugal on the App Store →](https://apps.apple.com/app/id6755307562)**
 
-The app tracks the phrases you've learned, stories you've read and places you've explored, with fresh content every day: a phrase of the day, a slang spotlight, a place of the week and a story of the week.
+## Learn Portuguese: Portugal or Portugal Lifestyle Pro?
 
-**[Get Portugal Lifestyle: Learn it on the App Store →](https://apps.apple.com/app/id6755307562)**
-
-## Learn it or Portugal Lifestyle Pro?
-
-- **Portugal Lifestyle: Learn it** suits travellers and anyone who wants phrases, culture and places in one friendly app.
-- **[Portugal Lifestyle Pro](/apps/portugal-lifestyle-pro)** is the full course: a structured CEFR curriculum from A1 to C2, 20+ learning games, verb practice and guides to AIMA, NIF and visas for people moving to Portugal.
+- **Learn Portuguese: Portugal** suits travellers and anyone who wants one short lesson a day, up to A2.
+- **[Portugal Lifestyle Pro](/apps/portugal-lifestyle-pro)** is the full course: a structured CEFR curriculum from A1 to C2, 22 learning games, verb practice and guides to AIMA, NIF and visas for people moving to Portugal.
 
 Both teach **European Portuguese**, not Brazilian.
 
@@ -76,7 +73,7 @@ European Portuguese, the Portuguese spoken in Portugal, with audio pronunciation
 
 ### What's in the Explore section?
 
-An interactive map of Portugal's 18 districts with place guides, the best time to visit, local food and cultural highlights, and links to Apple Maps.
+An interactive map of Portugal's 18 districts with place guides, the best time to visit and local food and cultural highlights.
 
 ### Is it good for travellers?
 
@@ -84,7 +81,7 @@ Yes. It combines essential travel phrases, destination guides for Lisbon, Porto,
 
 ### How is it different from Portugal Lifestyle Pro?
 
-Learn it focuses on phrases, culture and travel. Portugal Lifestyle Pro is a full structured course from A1 to C2 with games and residency guides.
+Learn Portuguese: Portugal is a daily habit up to A2, with culture and travel alongside. Portugal Lifestyle Pro is a full structured course from A1 to C2 with games and residency guides.
 
 ## Keep reading
 

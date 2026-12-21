@@ -1,4 +1,5 @@
 ---
+seoTitle: 'Pickleball Etiquette: 10 Unwritten Rules to Know'
 slug: pickleball-etiquette-rules
 title: 'Pickleball Etiquette: 10 Unwritten Rules Every Player Should Know'
 excerpt: >-

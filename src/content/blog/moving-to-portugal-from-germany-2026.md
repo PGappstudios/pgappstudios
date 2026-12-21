@@ -7,7 +7,7 @@ excerpt: >-
   paperwork. Registration with the Câmara, NIF, healthcare, your car, your
   pension and the language, in the order you'll need them.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2026-10-11'
 readTime: 8
 category: Portugal
@@ -72,7 +72,7 @@ The old NHR tax regime closed to new applicants in 2024. Its successor targets s
 
 ## Citizenship
 
-Portugal changed its citizenship rules in 2026, lengthening the residence requirement for many new arrivals from the previous five years, with different periods for some groups and transitional rules for people already resident. As an EU citizen you may also have no need to naturalise at all, since you already have the right to live and work in Portugal. If you do want a Portuguese passport, check the final law for your arrival date, and plan for an **A2 Portuguese** certificate. Our [A2 test guide](/blog/a2-portuguese-citizenship-test-guide) explains the CIPLE exam.
+The nationality law in force since 19 May 2026 asks for **ten years** of legal residence for most nationalities and **seven** for citizens of the EU and of Portuguese-speaking countries. Applications filed before that date follow the older rules. As an EU citizen you may also have no need to naturalise at all, since you already have the right to live and work in Portugal. If you do want a Portuguese passport, check the current rules, and plan for an **A2 Portuguese** certificate. Our [A2 test guide](/blog/a2-portuguese-citizenship-test-guide) explains the CIPLE exam.
 
 ## Where Germans tend to settle
 

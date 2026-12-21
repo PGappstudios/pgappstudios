@@ -79,14 +79,14 @@ const PRODUCT: Record<string, { slug: string; label: string }> = {
 };
 
 const shots = (slug: string): HealthScreenshot[] =>
-  [1, 2, 3, 4].map((n) => ({ src: `/screens/${PRODUCT[slug].slug}/${n}.webp${screenRev(PRODUCT[slug].slug)}`, alt: `${PRODUCT[slug].label} app screenshot ${n}` }));
+  [1, 2, 3, 4].map((n) => ({ src: `/screens/${PRODUCT[slug].slug}/${n}.webp${screenRev()}`, alt: `${PRODUCT[slug].label} app screenshot ${n}` }));
 
 const icon = (slug: string) => `/icons/${PRODUCT[slug].slug}.webp`;
 
 export const healthApps: HealthApp[] = [
   {
     slug: 'aftermath',
-    name: 'Aftermath: Healing Companion',
+    name: 'Aftermath: Breakup & Grief',
     icon: icon('aftermath'),
     tagline: 'One small step a day, through the hard part',
     problemHeadline: 'Get through the first weeks after a loss',
@@ -95,7 +95,7 @@ export const healthApps: HealthApp[] = [
       'Right now something hurts and the days feel very long. Aftermath asks for one minute: you check in with how your heart feels, read something short written for exactly where you are, and take one small step you can actually manage. The whole app adapts to your situation, so the words meet you where you are instead of somewhere you are not yet.',
     screenshots: shots('aftermath'),
     features: [
-      { title: 'A program shaped to your loss', text: 'Breakup or divorce, grief, job loss, rejection, or a friendship that ended. The program, the words and the colours all adapt.' },
+      { title: 'A program shaped to your loss', text: 'Ten situations, from a breakup or a death to job loss or a friendship that ended. The program and the words adapt to yours.' },
       { title: 'One minute a day', text: 'Check in with how your heart feels, read a short passage for that exact feeling, then take one small step.' },
       { title: 'Something that grows while you heal', text: 'Your daily check ins grow a small plant. Miss a day and it droops, but it never dies, because healing is not linear.' },
       { title: 'A button for the 2 AM moments', text: 'When the hard hour arrives without warning, there is one tap that meets you there.' },
@@ -109,7 +109,7 @@ export const healthApps: HealthApp[] = [
   },
   {
     slug: 'kintsugi-unbroken',
-    name: 'Kintsugi - Unbroken',
+    name: 'Quit Habits: Kintsugi Unbroken',
     icon: icon('kintsugi-unbroken'),
     tagline: 'The cracks are where the gold goes',
     problemHeadline: 'Quit something and watch what you rebuild',
@@ -133,7 +133,7 @@ export const healthApps: HealthApp[] = [
   },
   {
     slug: 'fasting-and-walking',
-    name: 'Fasting and Walking',
+    name: 'Fasting and Walking: Tracker',
     icon: icon('fasting-and-walking'),
     tagline: 'Fasting and daily steps in one place',
     problemHeadline: 'Move every day, even on the bad ones',
@@ -144,7 +144,7 @@ export const healthApps: HealthApp[] = [
     features: [
       { title: 'A clear fasting timer', text: 'Start your window and see exactly where you are, without doing arithmetic in your head.' },
       { title: 'Daily step tracking', text: 'Your movement adds up in one view, so a slow day is still a day that counted.' },
-      { title: 'Progress and a goal date', text: 'See the trend rather than a single number, and a realistic date to aim at.' },
+      { title: 'Your trend, your goal line', text: 'Log your weight if you want to, and follow the trend against a goal line you set yourself.' },
       { title: 'Hydration alongside it', text: 'Water sits next to fasting and steps, because it is the part people forget first.' },
     ],
     appStoreUrl: 'https://apps.apple.com/app/id6755205850',
@@ -155,7 +155,7 @@ export const healthApps: HealthApp[] = [
   },
   {
     slug: 'aquafasty',
-    name: 'Aquafasty: Diet & Fasting',
+    name: 'Fasting & Diet: Aquafasty',
     icon: icon('aquafasty'),
     tagline: 'Get past day nine of any diet plan',
     problemHeadline: 'Drink more water and eat better',
@@ -177,29 +177,29 @@ export const healthApps: HealthApp[] = [
   },
   {
     slug: 'gritvit',
-    name: 'Gritvit: Fitness Community',
+    name: 'Gritvit: Gym Workout Tracker',
     icon: icon('gritvit'),
-    tagline: 'A fitness community where training is verified',
-    problemHeadline: 'Train with people who actually show up',
-    problemSupport: 'Every athlete proves they train with real health data.',
+    tagline: 'Log every set in one tap, and keep showing up',
+    problemHeadline: 'Keep training after the first month',
+    problemSupport: 'A gym workout tracker that makes the next session easy.',
     problemStatement:
-      'Anyone can say they train. Gritvit asks for proof. Every athlete in the community verifies their training with real health data from their own device, so the people you meet are the people genuinely doing the work, not the ones with the best photos.',
+      'Most gym plans fall apart in the small moments: what weight was it last time, what comes next, does a rest day ruin the streak. Gritvit answers those for you. Your last weights are already filled in, the next session is waiting on the home screen, and your streak counts weeks, so rest never breaks it.',
     screenshots: shots('gritvit'),
     features: [
-      { title: 'Training you can verify', text: 'Real health data from your device backs up what every profile claims.' },
-      { title: 'A community of people who train', text: 'Meet people whose week actually looks like yours.' },
-      { title: 'Leaderboards worth entering', text: 'Compete on numbers that were earned rather than typed in.' },
-      { title: 'Your raw data stays yours', text: 'Only the summary is shared. The detail stays on your device.' },
+      { title: 'One tap per set', text: 'Weight and reps from last time are already there, and the rest timer starts on its own.' },
+      { title: '8 programs to follow', text: 'From Full Body and Dumbbells Only to Push/Pull/Legs, or build your own from 90+ exercises.' },
+      { title: 'Meet people who train too', text: 'Optional, for adults. Log 4 workouts in 2 weeks and you can meet people who put the work in as well.' },
+      { title: 'Your training log is private', text: 'Other members never see it, and it works without a signal.' },
     ],
     appStoreUrl: 'https://apps.apple.com/app/id6761624974',
     relatedApps: ['cyclebuddy', 'fasting-and-walking'],
     relatedArticles: [],
     metaDescription:
-      'Gritvit is a fitness community where every athlete verifies their training with real health data. Meet people who actually show up. Free to download.',
+      'Gritvit is a gym workout tracker with 8 programs, one tap set logging and a streak that allows rest days. Educational fitness guidance, free to download.',
   },
   {
     slug: 'cyclebuddy',
-    name: 'Cyclebuddy',
+    name: 'Cyclebuddy: Group Bike Rides',
     icon: icon('cyclebuddy'),
     tagline: 'Find riders, plan routes, never ride alone',
     problemHeadline: 'Ride with people instead of alone',

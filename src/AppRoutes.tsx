@@ -15,6 +15,7 @@ export const ROUTE_DEFS: Def[] = [
   { path: '/', page: lazyPage(() => import('./pages/Index')), module: 'src/pages/Index.tsx' },
   { path: '/our-apps', page: lazyPage(() => import('./pages/OurApps')), module: 'src/pages/OurApps.tsx' },
   { path: '/apps/:slug', page: lazyPage(() => import('./pages/AppDetail')), module: 'src/pages/AppDetail.tsx' },
+  { path: '/apps-for/:slug', page: lazyPage(() => import('./pages/Collection')), module: 'src/pages/Collection.tsx' },
   { path: '/blog', page: lazyPage(() => import('./pages/Blog')), module: 'src/pages/Blog.tsx' },
   {
     path: '/blog/:id',

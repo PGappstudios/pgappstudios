@@ -1,4 +1,5 @@
 ---
+seoTitle: 'European vs Brazilian Portuguese: What Really Differs'
 slug: european-vs-brazilian-portuguese-differences
 title: 'European vs Brazilian Portuguese: The Differences That Matter'
 excerpt: >-

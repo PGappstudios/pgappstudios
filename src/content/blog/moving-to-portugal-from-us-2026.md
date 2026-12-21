@@ -1,4 +1,5 @@
 ---
+seoTitle: 'Moving to Portugal from the US: A Step by Step Guide'
 slug: moving-to-portugal-from-us-2026
 title: 'Moving to Portugal from the US: A 2026 Guide'
 excerpt: >-
@@ -6,7 +7,7 @@ excerpt: >-
   people move, which visas to look at, the paperwork order, and a realistic
   timeline.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2025-10-19'
 readTime: 8
 category: Portugal
@@ -97,7 +98,7 @@ Do not expect it to be fast. Build in buffer time and keep copies of everything.
 
 ## The language piece — don't skip it
 
-You can technically get by in English in tourist-heavy areas, but real life in Portugal happens in Portuguese: the AIMA counter, the health centre, your lease, your neighbours, the tax office. And if you plan to pursue citizenship down the line, you will need to demonstrate Portuguese at the **A2 level** — a basic but real proficiency standard.
+You can technically get by in English in tourist-heavy areas, but real life in Portugal happens in Portuguese: the AIMA counter, the health centre, your lease, your neighbours, the tax office. And if you plan to pursue citizenship down the line, you will need to demonstrate Portuguese at the **A2 level** — a basic but real proficiency standard. The nationality law in force since 19 May 2026 asks for **ten years** of legal residence for most nationalities and **seven** for citizens of the EU and of Portuguese-speaking countries. Applications filed before that date follow the older rules.
 
 Starting the language before you move gives you a huge head start. The catch is that you specifically need **European Portuguese**, not the Brazilian variety most apps default to — different accent, different vocabulary, different verb usage.
 

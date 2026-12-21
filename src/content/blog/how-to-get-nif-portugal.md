@@ -20,7 +20,7 @@ tags:
 featured: false
 metaDescription: >-
   How to get a NIF in Portugal step by step: what it is, why it's essential,
-  getting one at Finanças or via a representative, documents needed, and common
+  getting one at Finanças or via a representative, documents and common
   pitfalls.
 metaKeywords: >-
   how to get nif portugal, nif portugal, portuguese tax number, financas nif,

@@ -1,4 +1,5 @@
 ---
+seoTitle: 'Spain Spanish vs Latin American Spanish: Key Differences'
 slug: spain-spanish-vs-latin-american-spanish
 title: 'Spain Spanish vs Latin American Spanish: The Real Differences'
 excerpt: >-
@@ -85,7 +86,7 @@ Learn the Spanish of the place you will actually spend time in:
 
 **[Learn Spanish with Lola](/apps/learn-spanish-with-lola)** is built around Castilian Spanish: over 1,000 words and phrases with real Castilian audio, phonetics and example sentences, 50 essential verbs in present, past and future, and 30 slang expressions textbooks leave out. Conversations are set where you will need them, in restaurants, taxis, hotels and shops, and a pronunciation test listens and scores you out loud.
 
-The other half is Spain itself: all 17 regions with their food, history and what not to miss, plus fiestas, flamenco, tapas and why dinner starts at ten. No account, no tracking. It starts with a free trial on the yearly plan.
+The other half is Spain itself: all 17 regions with their food, history and what not to miss, plus fiestas, flamenco, tapas and why dinner starts at ten. No account, no tracking. Any free trial and the price are shown before you subscribe.
 
 **[Get Learn Spanish with Lola on the App Store →](https://apps.apple.com/app/id6802579473)**
 

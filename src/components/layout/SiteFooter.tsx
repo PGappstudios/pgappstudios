@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { shelfPath } from '@/data/collections';
 import { GROUPS, appsInGroup, shortName, websites, DEVELOPER_URL } from '@/data/catalog';
 import { Logo } from './SiteHeader';
 import { useLocation } from 'react-router-dom';
@@ -56,7 +57,9 @@ export function SiteFooter() {
           <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
             {GROUPS.map((g) => (
               <div key={g.id}>
-                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">{de ? GROUP_LABEL_DE[g.id] : g.label}</p>
+                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">
+                  {de ? GROUP_LABEL_DE[g.id] : <Link to={shelfPath(g.id)} className="hover:text-fg">{g.label}</Link>}
+                </p>
                 <ul className="mt-4 space-y-2.5">
                   {appsInGroup(g.id).map((a) => (
                     <li key={a.slug}>

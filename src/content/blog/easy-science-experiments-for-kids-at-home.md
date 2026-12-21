@@ -136,7 +136,7 @@ Put the glass on a sunny windowsill and hold the paper below it. Move it around 
 
 ## More science, with no wifi
 
-**[Kids Science Explorer](/apps/kids-science-explorer)** has twelve kitchen experiments like these, written in clear steps to do together with a grown-up, including the rainbow density tower, secret lemon messages, bending water with a comb and the drinking celery. Around them sit thirteen worlds of real science, from the solar system to dinosaurs to the human body, with every page read aloud, so even children who can't read yet can explore. Ages 4 to 12, three reading levels, no ads, and fully offline. One subscription covers the whole family through Family Sharing.
+**[Kids Science Explorer](/apps/kids-science-explorer)** has 15 experiments like these, written in clear steps to do together with a grown-up, including the rainbow density tower, secret lemon messages, bending water with a comb and the drinking celery. Around them sit thirteen worlds of real science, from the solar system to dinosaurs to the human body, with every page read aloud, so even children who can't read yet can explore. Ages 4 to 12, three reading levels, no ads, and fully offline. One subscription covers the whole family through Family Sharing.
 
 **[Get Kids Science Explorer on the App Store →](https://apps.apple.com/app/id6804652763)**
 

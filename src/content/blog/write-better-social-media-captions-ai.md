@@ -19,7 +19,7 @@ tags:
   - Marketing
 featured: false
 metaDescription: >-
-  Learn to write better social media captions with a simple framework, platform
+  Write better social media captions with a simple framework, platform
   tips for Instagram, TikTok, X and LinkedIn, and how AI speeds the whole
   process up.
 metaKeywords: >-

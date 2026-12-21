@@ -8,7 +8,7 @@ excerpt: >-
   how the app works and who it's for.
 author: PG App Studios
 date: '2026-04-03'
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 readTime: 6
 category: Faith
 tags:
@@ -58,7 +58,7 @@ Honest questions about prayer, forgiveness, scripture and compassion, answered p
 
 ## What's free and what's Premium
 
-The daily verse, the widgets, reminders and streaks stay free. A subscription unlocks all three games and everything added later, and it starts with a free trial. You can cancel any time from your Apple account settings.
+The daily verse, the widgets, reminders and streaks stay free. A subscription unlocks all three games and everything added later, and any free trial and the price are shown before you subscribe. You can cancel any time from your Apple account settings.
 
 **[Get Bible Quiz & Daily Verse on the App Store →](https://apps.apple.com/app/id6753075938)**
 
@@ -77,7 +77,7 @@ For a fuller routine, read our guide on [how to build a daily Bible study habit 
 
 ### Is Bible Quiz & Daily Verse free?
 
-The Verse of the Day, widgets, reminders and streaks are free forever. A subscription with a free trial unlocks the three games.
+The Verse of the Day, widgets, reminders and streaks are free forever. A subscription unlocks the three games, and any free trial and the price are shown before you subscribe.
 
 ### Which Bible translation does it use?
 

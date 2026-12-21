@@ -19,9 +19,9 @@ tags:
   - Expat
 featured: false
 metaDescription: >-
-  Understand AIMA appointments in Portugal: what AIMA is, what appointments
-  cover, the backlog reality, how to prepare your documents, and key Portuguese
-  vocabulary.
+  AIMA appointments in Portugal explained: what AIMA is, what appointments
+  cover, the backlog reality, how to prepare your documents, and useful Portuguese
+  words.
 metaKeywords: >-
   aima appointment, aima portugal, aima vs sef, residency permit portugal, aima
   backlog, aima documents, immigration portugal, aima vocabulary, portuguese

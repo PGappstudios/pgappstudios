@@ -1,4 +1,5 @@
 ---
+seoTitle: 'Best Places to Live in Portugal for Expats, Compared'
 slug: best-places-to-live-portugal-expats
 title: The Best Places to Live in Portugal for Expats
 excerpt: >-

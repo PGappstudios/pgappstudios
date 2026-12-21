@@ -21,7 +21,7 @@ tags:
 featured: false
 metaDescription: >-
   Road vs gravel vs mountain biking compared: terrain, bikes, cost, fitness, and
-  vibe. A simple guide to help you choose the right cycling discipline and find
+  vibe. A simple guide to help you choose the right one and find
   riders.
 metaKeywords: >-
   road vs gravel vs mtb, types of cycling, which bike should I buy, gravel

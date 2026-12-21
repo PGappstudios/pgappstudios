@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useSEO } from '@/lib/useSEO';
 import { DEVELOPER_URL, GROUPS, SITE, STATS, appsInGroup, iosApps } from '@/data/catalog';
+import { shelfPath } from '@/data/collections';
 import { posts } from '@/content/blog';
 import { Words } from '@/components/kit/Words';
 import { Breadcrumbs, breadcrumbLd } from '@/components/kit/Breadcrumbs';
@@ -17,7 +18,7 @@ const About = () => {
   useSEO({
     title: 'About PG App Studios | Independent App Studio in the Algarve',
     description:
-      'PG App Studios is an independent app studio in the Algarve, Portugal, founded by Pedro Gregório. We design and build iPhone apps for everyday life.',
+      'PG App Studios is an independent app studio in the Algarve, Portugal, founded by Pedro Gregório. Who we are, how we work and the iPhone apps we make.',
     canonical: `${SITE}/about`,
     jsonLd: [
       breadcrumbLd(crumbs),
@@ -101,7 +102,7 @@ const About = () => {
           </p>
           <p data-reveal>
             Our flagship came from a very local problem. People moving to Portugal kept finding that language apps taught
-            Brazilian Portuguese and called it Portuguese. Portugal Lifestyle Pro was built to teach the language the way it is
+            Brazilian Portuguese and called it Portuguese. Learn European Portuguese Pro was built to teach the language the way it is
             actually spoken here, with the culture and history that make it stick.
           </p>
           <p data-reveal>
@@ -133,7 +134,7 @@ const About = () => {
 
           <div className="grid gap-3 pt-12 sm:grid-cols-2">
             {GROUPS.map((g, i) => (
-              <Link key={g.id} to={`/our-apps#${g.id}`} className="spot group p-5" data-reveal style={{ ['--d' as string]: i, ['--glow' as string]: '196 181 253' }}>
+              <Link key={g.id} to={shelfPath(g.id)} className="spot group p-5" data-reveal style={{ ['--d' as string]: i, ['--glow' as string]: '196 181 253' }}>
                 <p className="font-semibold text-fg">{g.label}</p>
                 <p className="mt-1 text-sm text-fg-3">{appsInGroup(g.id).length} apps</p>
                 <span className="btn-link mt-3 text-sm">

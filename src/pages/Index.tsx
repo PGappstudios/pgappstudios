@@ -14,6 +14,7 @@ import {
   screensFor,
   shortName,
 } from '@/data/catalog';
+import { shelfPath } from '@/data/collections';
 import { posts } from '@/content/blog';
 import { Words } from '@/components/kit/Words';
 import { SectionHead } from '@/components/kit/Section';
@@ -38,7 +39,7 @@ const PRINCIPLES = [
   {
     n: '02',
     title: 'Real content, not filler',
-    text: 'WHO growth standards, harmonic tide maths checked against NOAA, Portuguese as it is spoken in Lisbon and Porto.',
+    text: 'WHO growth standards, tide predictions compared with NOAA, Portuguese as it is spoken in Lisbon and Porto.',
   },
   {
     n: '03',
@@ -63,8 +64,8 @@ const Index = () => {
   const latest = [...posts.filter((p) => p.featured), ...posts.filter((p) => !p.featured)].slice(0, 3);
 
   useSEO({
-    title: 'PG App Studios | Everyday iPhone Apps, Made in the Algarve',
-    description: `Independent app studio in the Algarve, Portugal. ${STATS.appsOnStore} iPhone apps for everyday life: learn European Portuguese, track your baby's growth, plan fishing tides and more.`,
+    title: 'PG App Studios: PG Apps for iPhone, Made in the Algarve',
+    description: `PG App Studios makes ${STATS.appsOnStore} iPhone apps for everyday life: learn European Portuguese, find a pickleball game, plan fishing tides, follow a baby's growth.`,
     canonical: `${SITE}/`,
     alternates: [
       { lang: 'en', href: `${SITE}/` },
@@ -129,7 +130,7 @@ const Index = () => {
                   ))}
                 </span>
                 <span>
-                  <strong className="font-semibold text-fg">{flagship.rating?.value.toFixed(1)}</strong> for Portugal Lifestyle Pro
+                  <strong className="font-semibold text-fg">{flagship.rating?.value.toFixed(1)}</strong> for our European Portuguese app
                   <span className="text-fg-3"> · US App Store</span>
                 </span>
               </span>
@@ -165,11 +166,11 @@ const Index = () => {
               <p className="eyebrow" data-reveal="fade">Our flagship · Learn a language</p>
               <Words as="h2" text="Real European Portuguese. *Real Portugal.*" className="mt-5 text-display-md font-semibold" />
               <p className="mt-6 text-lg leading-relaxed text-fg-2" data-reveal style={{ ['--d' as string]: 2 }}>
-                Most apps teach Brazilian Portuguese and call it Portuguese. Portugal Lifestyle Pro teaches the language the way
+                Most apps teach Brazilian Portuguese and call it Portuguese. Learn European Portuguese Pro teaches the language the way
                 it is spoken in Lisbon and Porto, with the culture, food, history and slang woven into every lesson, from A1 to C2.
               </p>
               <ul className="mt-7 grid gap-3 text-[15px] text-fg" data-reveal style={{ ['--d' as string]: 3 }}>
-                {['European pronunciation, never a Brazilian course with a flag swapped', '20 games, a camera that names what you point at, and listening drills', 'AIMA, NIF and visa guides for people moving to Portugal'].map((t) => (
+                {['European pronunciation, never a Brazilian course with a flag swapped', '22 games, 1,000 flashcards and practice for the sounds English speakers miss', '40 guides to AIMA, NIF and visas for people moving to Portugal'].map((t) => (
                   <li key={t} className="flex gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[rgb(var(--glow))] shadow-[0_0_10px_rgb(var(--glow))]" />
                     {t}
@@ -190,7 +191,7 @@ const Index = () => {
               </div>
             </div>
             <div className="relative" data-reveal="scale">
-              <PhoneFan shots={screensFor(flagship)} alt="Portugal Lifestyle Pro lessons screen" />
+              <PhoneFan shots={screensFor(flagship)} alt="European Portuguese lessons from A1 to C2" />
             </div>
           </div>
         </div>
@@ -212,7 +213,7 @@ const Index = () => {
               return (
                 <Link
                   key={g.id}
-                  to={`/our-apps#${g.id}`}
+                  to={shelfPath(g.id)}
                   className={cn('spot group relative flex min-h-[280px] flex-col overflow-hidden p-7', wide && 'lg:col-span-2')}
                   style={{ ['--glow' as string]: hexToTriplet(g.accent), ['--d' as string]: i }}
                   data-reveal
@@ -273,7 +274,7 @@ const Index = () => {
             { v: STATS.appsOnStore, label: 'apps on the App Store' },
             { v: STATS.groups, label: 'everyday categories' },
             { v: posts.length, label: 'free guides on the blog' },
-            { v: flagship.rating?.value ?? 4.8, d: 1, label: 'stars for Portugal Lifestyle Pro (US)' },
+            { v: flagship.rating?.value ?? 4.8, d: 1, label: 'stars for our European Portuguese app (US)' },
           ].map((s, i) => (
             <div key={s.label} className="border-l border-white/10 pl-5 sm:pl-8" data-reveal style={{ ['--d' as string]: i }}>
               <p className="text-display-md font-semibold tracking-[-0.04em]">

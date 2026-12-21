@@ -12,6 +12,7 @@ import {
   iconFor,
   isStoreApp,
   bannerFor,
+  featureShot,
   screensFor,
   shortName,
   storeId,
@@ -30,14 +31,17 @@ import NotFound from './NotFound';
 import { cn } from '@/lib/utils';
 import { UI, GROUP_LABEL_DE, type Lang } from '@/lib/i18n';
 import { appsDe, deSlugs } from '@/data/appData.de';
+import { shelfPath } from '@/data/collections';
 
 /** Plain-language notices some apps must always carry. */
 const NOTICE: Record<string, string> = {
-  'aftermath-healing-companion': 'Aftermath is a supportive daily companion, not therapy or medical care. If you are struggling, please speak to a doctor or a local helpline.',
-  'kintsugi-unbroken': 'Kintsugi is a support tool, not medical or addiction treatment. If you need help, please talk to a doctor or a local support service.',
-  'fasting-and-walking': 'Educational, not medical advice. Check with your doctor before starting a fasting routine, especially if you have a medical condition or are pregnant.',
+  'aftermath-healing-companion': 'Aftermath is educational support, not therapy or medical care. If you are struggling, please speak to a doctor or a local helpline.',
+  'kintsugi-unbroken': 'Educational, not medical advice or addiction treatment. Stopping alcohol or some drugs suddenly can be dangerous, so talk to a doctor first.',
+  'fasting-and-walking': 'Educational, not medical advice. Talk to a healthcare professional before fasting, above all if you are pregnant or breastfeeding, under 18, take medication, or have diabetes, a heart condition or a history of eating disorders.',
   'aquafasty-diet-plan': 'Educational, not medical advice. Check with your doctor before changing your diet or starting to fast.',
   'baby-growth-tracker-pro': 'Educational content, not medical advice. Decisions about you or your baby belong with your own clinician.',
+  gritvit: 'General fitness guidance, not medical advice. For adults aged 18 or over.',
+  cyclebuddy: 'Calorie, hydration and recovery figures are general estimates for education, not medical advice.',
   'tidehook-fishing-tides': 'TideHook is a fishing planning tool, not a navigation aid. Never use it for passage planning or safety at sea.',
 };
 
@@ -155,7 +159,7 @@ function AppPage({ app, lang }: { app: App; lang: Lang }) {
             <div className="mt-8 flex animate-fade-up items-center gap-4">
               <AppIcon app={app} size={84} eager className="shadow-[0_0_0_1px_rgba(255,255,255,0.1),0_20px_50px_-12px_rgb(var(--glow)/0.6)]" />
               <div className="flex flex-wrap gap-2">
-                <Link to={lang === 'de' ? '/de' : `/our-apps#${group.id}`} className="chip hover:border-white/25 hover:text-fg">
+                <Link to={lang === 'de' ? '/de' : shelfPath(group.id)} className="chip hover:border-white/25 hover:text-fg">
                   {groupLabel}
                 </Link>
                 <span className="chip">{store ? (app.androidUrl ? t.iphoneAndroid : t.iphone) : t.web}</span>
@@ -345,7 +349,7 @@ function AppPage({ app, lang }: { app: App; lang: Lang }) {
                 <p className="eyebrow" data-reveal="fade">{groupLabel}</p>
                 <h2 className="mt-5 text-display-sm font-semibold">{t.youMightLike}</h2>
               </div>
-              <Link to={lang === 'de' ? '/de' : `/our-apps#${group.id}`} className="btn-link">
+              <Link to={lang === 'de' ? '/de' : shelfPath(group.id)} className="btn-link">
                 {t.seeShelf} <Arrow size={16} className="arrow" />
               </Link>
             </div>
@@ -394,7 +398,7 @@ function FeatureStory({ app, shots, lang }: { app: App; shots: string[]; lang: L
   const [active, setActive] = useState(0);
   const refs = useRef<(HTMLDivElement | null)[]>([]);
   const features = app.features ?? [];
-  const shown = features[active]?.shot ?? active % shots.length;
+  const shown = lang === 'de' ? (features[active]?.shot ?? active) % Math.max(shots.length, 1) : featureShot(app, active) % Math.max(shots.length, 1);
 
   useEffect(() => {
     if (!shots.length || !('IntersectionObserver' in window)) return;

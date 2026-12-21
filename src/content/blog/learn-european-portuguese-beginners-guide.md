@@ -1,4 +1,5 @@
 ---
+seoTitle: 'How to Learn European Portuguese: A Beginner''s Roadmap'
 slug: learn-european-portuguese-beginners-guide
 title: 'How to Learn European Portuguese in 2026: A Beginner''s Roadmap'
 excerpt: >-

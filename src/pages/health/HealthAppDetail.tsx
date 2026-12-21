@@ -27,7 +27,7 @@ function Page({ app }: { app: HealthApp }) {
 
   useSEO({
     // Long store names push the title past what Google shows; drop the subtitle then.
-    title: `${app.name}: ${app.tagline}`.length > 62 ? `${app.name.split(':')[0]}: ${app.tagline}` : `${app.name}: ${app.tagline}`,
+    title: `${app.icon.includes('aquafasty') ? 'Aquafasty' : app.name.replace('Quit Habits: ', '').split(':')[0]}: ${app.tagline}`,
     description: app.metaDescription,
     canonical: url,
     ogImage: `${SITE}${app.icon}`,

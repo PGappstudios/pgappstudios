@@ -7,7 +7,7 @@ excerpt: >-
   from the UK looks like now: the 90/180 rule, which visa to use, healthcare,
   pensions, driving and the paperwork order.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2026-10-11'
 readTime: 9
 category: Portugal
@@ -97,7 +97,7 @@ The Algarve still has the largest British community, with English widely spoken 
 
 ## Citizenship and the language
 
-Citizenship rules changed in 2026: Parliament approved a longer residence requirement for many new arrivals, up from the old five years, with transitional rules for people already resident. Check the final version that applies to your arrival date before you plan around it.
+The nationality law in force since 19 May 2026 asks for **ten years** of legal residence for most nationalities and **seven** for citizens of the EU and of Portuguese-speaking countries. Applications filed before that date follow the older rules. British citizens now fall in the ten year group.
 
 Whatever the timeline, citizenship needs Portuguese at **A2 level**, usually proven with the CIPLE exam. Our [A2 citizenship test guide](/blog/a2-portuguese-citizenship-test-guide) explains the format.
 

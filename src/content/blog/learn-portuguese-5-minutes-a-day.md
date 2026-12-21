@@ -79,7 +79,7 @@ Learn one variety properly first. Our guide to [European vs Brazilian Portuguese
 
 **[European Portuguese Quest](/apps/european-portuguese-quest)** is built around exactly this routine. Every day brings a Daily Challenge of five quick games, about five minutes in total: find the image, match the pairs, guess the word, unscramble it and build the sentence. Everything is authentic European Portuguese, not the Brazilian variety.
 
-Streaks, XP, levels and 100 badges keep you coming back, gentle reminders protect your streak, and it works offline with no account and no ads. Instructions are available in English, Spanish, German, French, Chinese, Japanese, Russian, Arabic and Hindi. Premium unlocks unlimited practice and all word categories, and starts with a one-month free trial.
+Streaks, XP, levels and 100 badges keep you coming back, gentle reminders protect your streak, and it works offline with no account and no ads. Instructions are available in English, Spanish, German, French, Chinese, Japanese, Russian, Arabic and Hindi. Premium unlocks unlimited practice and all word categories. Any free trial and the price are shown before you subscribe.
 
 **[Get European Portuguese Quest on the App Store →](https://apps.apple.com/app/id6797298776)**
 

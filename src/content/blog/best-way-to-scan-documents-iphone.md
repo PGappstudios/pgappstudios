@@ -1,4 +1,5 @@
 ---
+seoTitle: 'How to Scan Documents on iPhone: Notes, Files or an App'
 slug: best-way-to-scan-documents-iphone
 title: The Best Way to Scan Documents on Your iPhone
 excerpt: >-
@@ -6,7 +7,7 @@ excerpt: >-
   searchable scans, keep them organized, and when a dedicated scanner app is
   worth it.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2026-06-14'
 readTime: 7
 category: Productivity
@@ -33,6 +34,27 @@ The best scanner you own is already in your pocket. Modern iPhones capture docum
 Before downloading anything, know that iOS has scanning built in. The Notes app can scan documents directly, and the Files app can create a scan and save it as a PDF. Both use the camera to detect the edges of a page, correct the perspective, and produce a tidy digital copy.
 
 These built-in tools are genuinely good for occasional scans. If you only need to capture the odd form now and then, they may be all you require. The limits show up when you scan often, need reliable text recognition, or want your documents organized in a way that you can actually search later.
+
+### Scan with the Notes app
+
+1. Open **Notes** and create a note.
+2. Tap the attachment button and choose **Scan Documents**.
+3. Hold the phone over the page. It captures on its own when it finds the edges.
+4. Adjust the corners if needed, tap **Keep Scan**, scan more pages, then tap **Save**.
+
+### Scan with the Files app
+
+1. Open **Files** and go to **Browse**.
+2. Tap the **More** button (three dots) and choose **Scan Documents**.
+3. Capture your pages and save. Files keeps the scan as a PDF in the folder you choose.
+
+### Which option should you use?
+
+| You want to | Use |
+|-------------|-----|
+| Scan one form now and then | Notes |
+| Get a PDF straight into a folder | Files |
+| Search every scan by its words, scan stacks, or file receipts | A scanner app with OCR |
 
 ## Tips for Clean, Sharp Scans
 
@@ -107,6 +129,10 @@ Your iPhone is a serious scanning tool when you use it well. Nail the lighting, 
 
 Use even light, hold the phone square to a flat page, and use a scanner app that straightens, crops and cleans the image.
 
+### How do I scan a document to PDF on iPhone for free?
+
+Open the Files app, tap the More button, choose Scan Documents and save. The scan is stored as a PDF, with no extra app needed.
+
 ### Can my iPhone make searchable PDFs?
 
 Yes, with a scanner app that runs text recognition (OCR), so you can search documents by the words on them.
@@ -117,4 +143,5 @@ Choose an app that keeps scans on your device and doesn't require an account or 
 
 ## Keep reading
 
+- [iPhone tools: scanner, converter and captions](/apps-for/everyday-tools)
 - [Cups to grams conversion chart](/blog/cups-to-grams-baking-conversion-chart)

@@ -44,7 +44,7 @@ const FAQS = [
   { q: 'Which visa is best for retirees?', a: 'Usually the D7, which is designed for people living on pensions or other passive income. The income threshold is tied to the Portuguese minimum wage, so check the current figure when you apply.' },
   { q: 'Can I work remotely from Portugal?', a: 'Yes. Non-EU remote workers typically use the D8 digital nomad visa, which needs a much higher income than the D7. EU citizens can live and work in Portugal freely.' },
   { q: 'Do I need to speak Portuguese?', a: 'Not to get residency, but citizenship requires A2 European Portuguese, and day-to-day life at the health centre, the Câmara and Finanças runs in Portuguese. Learn European Portuguese, not Brazilian.' },
-  { q: 'How long until I can become a Portuguese citizen?', a: 'Portugal lengthened the residence requirement for many new arrivals in 2026, up from the previous five years, with transitional rules for people already resident. Check the final law for your arrival date.' },
+  { q: 'How long until I can become a Portuguese citizen?', a: 'Since May 2026 the residence requirement is ten years for most nationalities, and seven for citizens of the EU and of Portuguese-speaking countries. Applications filed before the change follow the old rules. Permanent residence is still possible after five years.' },
 ];
 
 const MovingToPortugal = () => {
@@ -55,9 +55,9 @@ const MovingToPortugal = () => {
     .filter(Boolean) as NonNullable<ReturnType<typeof getPost>>[];
 
   useSEO({
-    title: 'Moving to Portugal from the US, UK, Germany or Australia (2026)',
+    title: 'Moving to Portugal: Guides for US, UK, German, Aussie Movers',
     description:
-      'Moving to Portugal in 2026? Visas, residency, healthcare and driving compared for Americans, Brits, Germans and Australians, with step-by-step guides.',
+      'Moving to Portugal in 2027? Visas, residency, healthcare and driving compared for Americans, Brits, Germans and Australians, with step-by-step guides.',
     canonical: `${SITE}/moving-to-portugal`,
     jsonLd: [breadcrumbLd(crumbs), faqLd(FAQS)],
   });

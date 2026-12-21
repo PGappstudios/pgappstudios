@@ -4,11 +4,13 @@
  * screenshots and its accent colour.
  *
  * Adding an app: give it a slug in appData.ts, add it to GROUP_OF below, drop
- * its icon at public/icons/<slug>.webp and screenshots at
- * public/screens/<slug>/1..4.webp (+ -sm.webp). That's it.
+ * its icon at public/icons/<slug>.webp, screenshots at
+ * public/screens/<slug>/1..n.webp (+ -sm.webp) and the count in
+ * screenCounts.json. That's it.
  */
 import { allApps, type App } from './appData';
 import colors from './appColors.json';
+import counts from './screenCounts.json';
 
 export const SITE = 'https://www.pgappstudios.com';
 export const DEVELOPER_URL = 'https://apps.apple.com/developer/pedro-gregorio/id1779930740';
@@ -24,11 +26,11 @@ export interface Group {
 }
 
 export const GROUPS: Group[] = [
-  { id: 'language', label: 'Learn a language', short: 'Languages', blurb: 'European Portuguese and Castilian Spanish, taught with the culture behind them.', accent: '#34D399' },
+  { id: 'language', label: 'Learn a language', short: 'Languages', blurb: 'The Portuguese of Portugal and the Spanish of Spain, with the culture behind them.', accent: '#34D399' },
   { id: 'health', label: 'Health & wellbeing', short: 'Wellbeing', blurb: 'Gentle daily companions for hard weeks, healthy habits and recovery.', accent: '#F0ABFC' },
   { id: 'family', label: 'Family & kids', short: 'Family', blurb: 'From the first scan to the first science experiment.', accent: '#7DD3FC' },
-  { id: 'sport', label: 'Sport & outdoors', short: 'Outdoors', blurb: 'Pickleball, cycling, fishing and training, with real people and real places.', accent: '#FDBA74' },
-  { id: 'games', label: 'Games & quizzes', short: 'Games', blurb: 'Space shooters, sports trivia and a daily verse. No ads where it matters.', accent: '#A78BFA' },
+  { id: 'sport', label: 'Sport & outdoors', short: 'Outdoors', blurb: 'Find a game, a ride, the right tide or your next set at the gym.', accent: '#FDBA74' },
+  { id: 'games', label: 'Games & quizzes', short: 'Games', blurb: 'Brain puzzles, space shooters, sports trivia and a daily verse.', accent: '#A78BFA' },
   { id: 'tools', label: 'Everyday tools', short: 'Tools', blurb: 'Scan, convert and write faster. Small apps that do one job well.', accent: '#93C5FD' },
 ];
 
@@ -119,21 +121,50 @@ export const isStoreApp = (app: App) => app.url.includes('apps.apple.com');
 export const iconFor = (app: App) =>
   app.slug ? `/icons/${app.slug}.webp` : app.image.startsWith('/') ? app.image : `/${app.image}`;
 
+const SCREEN_COUNT: Record<string, number> = counts;
+
+/**
+ * Bump when screens are replaced under the same names: /screens is cached for
+ * a week. All apps were synced with the App Store on 21 Dec 2026 (rev 3).
+ */
+const SCREENS_REV = 3;
+
+/** Cache-busting suffix, for code that builds screen URLs itself. */
+export const screenRev = () => `?v=${SCREENS_REV}`;
+
+/** Which screenshot (0-based) illustrates each feature, in feature order. */
+const FEATURE_SHOTS: Record<string, number[]> = {
+  'portugal-lifestyle-pro': [2, 1, 5, 0, 9, 4],
+  'portugal-lifestyle-learn-it': [1, 3, 2, 0, 4, 5],
+  'european-portuguese-quest': [0, 1, 3, 6, 4, 9],
+  'expats-in-portugal': [2, 4, 1, 0, 5, 3],
+  'learn-spanish-with-lola': [1, 4, 0, 2, 5, 7],
+  'aftermath-healing-companion': [7, 8, 1, 6, 9, 2],
+  'kintsugi-unbroken': [0, 8, 6, 3, 4, 7],
+  'fasting-and-walking': [0, 2, 5, 4, 3, 7],
+  'aquafasty-diet-plan': [4, 5, 0, 3, 2, 9],
+  'baby-growth-tracker-pro': [0, 3, 9, 4, 7, 1],
+  'baby-learning-games': [0, 2, 4, 1, 6, 9],
+  dinkup: [1, 9, 3, 7, 6, 8],
+  cyclebuddy: [4, 5, 2, 1, 0, 3],
+  'tidehook-fishing-tides': [3, 0, 4, 1, 6, 9],
+  gritvit: [1, 2, 3, 4, 6, 0],
+  'bible-test-your-faith': [0, 2, 4, 5, 7, 1],
+  'voice-to-caption': [0, 2, 3, 1, 4, 6],
+  docyscan: [1, 2, 3, 6, 4, 8],
+  megaconverter: [0, 3, 5, 4, 7, 1],
+  'soccer-legends': [1, 2, 3, 5, 0],
+  'basketball-legends': [1, 2, 4, 5, 0],
+  'star-seekers-2': [0, 3, 1, 9, 7, 5],
+  'star-seekers-shard-war': [0, 5, 2, 1, 7, 9],
+};
+export const featureShot = (app: App, i: number): number => FEATURE_SHOTS[app.slug ?? '']?.[i] ?? app.features?.[i]?.shot ?? i;
+
 /** Real App Store screenshots. Web products and marketing sites have none. */
-/** Apps with more than the standard four screens in /screens/<slug>/. */
-const SCREEN_COUNT: Record<string, number> = { 'kids-science-explorer': 10, 'star-seekers-3-hollowfall': 10, 'star-seekers-4-scar-road': 10, 'brain-parkour-mini-games': 10, 'aquafasty-diet-plan': 10 };
-
-/** Bump when an app's screens are replaced under the same names: /screens is cached for a week. */
-const SCREEN_REV: Record<string, number> = { 'kids-science-explorer': 2, 'aquafasty-diet-plan': 2 };
-
-/** Cache-busting suffix for an app's screens, for code that builds screen URLs itself. */
-export const screenRev = (slug: string) => (SCREEN_REV[slug] ? `?v=${SCREEN_REV[slug]}` : '');
-
 export const screensFor = (app: App, size: 'lg' | 'sm' = 'lg'): string[] => {
   if (!app.slug || !isStoreApp(app)) return [];
   const count = SCREEN_COUNT[app.slug] ?? 4;
-  const rev = SCREEN_REV[app.slug] ? `?v=${SCREEN_REV[app.slug]}` : '';
-  return Array.from({ length: count }, (_, i) => i + 1).map((n) => `/screens/${app.slug}/${n}${size === 'sm' ? '-sm' : ''}.webp${rev}`);
+  return Array.from({ length: count }, (_, i) => i + 1).map((n) => `/screens/${app.slug}/${n}${size === 'sm' ? '-sm' : ''}.webp${screenRev()}`);
 };
 
 /** Wide store header art, for the apps that have one. */
@@ -175,10 +206,14 @@ const SHORT: Record<string, string> = {
   'star-seekers-3-hollowfall': 'Hollowfall',
   'star-seekers-4-scar-road': 'Scar Road',
   'brain-parkour-mini-games': 'Brain Parkour',
-  'portugal-lifestyle-learn-it': 'Portugal Lifestyle: Learn it',
+  'portugal-lifestyle-pro': 'European Portuguese Pro',
+  'portugal-lifestyle-learn-it': 'Learn Portuguese: Portugal',
+  'kintsugi-unbroken': 'Kintsugi Unbroken',
+  dinkup: 'DinkUp',
+  docyscan: 'DocyScan',
   'baby-learning-games': 'Baby Games',
   'aquafasty-diet-plan': 'Aquafasty',
-  'bible-test-your-faith': 'Bible: Test Your Faith',
+  'bible-test-your-faith': 'Bible Quiz & Daily Verse',
   'learn-spanish-with-lola': 'Lola',
 };
 

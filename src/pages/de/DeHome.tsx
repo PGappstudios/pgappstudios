@@ -14,9 +14,9 @@ const DeHome = () => {
   const others = iosApps.filter((a) => !appsDe[a.slug!]);
 
   useSEO({
-    title: 'PG App Studios: iPhone-Apps auf Deutsch, gemacht an der Algarve',
+    title: 'PG App Studios: iPhone-Apps auf Deutsch, von der Algarve',
     description:
-      'Unabhängiges App-Studio von der Algarve. iPhone-Apps auf Deutsch: Gezeiten zum Angeln, Babywachstum nach WHO, Wissenschaft für Kinder und Spanisch für Spanien.',
+      'App-Studio von der Algarve. iPhone-Apps auf Deutsch: Gezeiten zum Angeln, Babywachstum nach WHO, Wissenschaft für Kinder und Spanisch für Spanien.',
     canonical: `${SITE}/de`,
     lang: 'de',
     alternates: [

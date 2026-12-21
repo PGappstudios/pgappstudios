@@ -29,7 +29,7 @@ export const appsDe: Record<string, AppDe> = {
       'Gezeiten, Beißzeiten nach Sonne und Mond und der richtige Köder für 85 Arten, berechnet direkt auf deinem iPhone aus 3.996 harmonischen Stationen. Funktioniert auch ohne Empfang am Wasser.',
     metaTitle: 'TideHook: Gezeiten-App zum Angeln, offline auf dem iPhone',
     metaDescription:
-      'Echte harmonische Gezeitenvorhersagen von 3.996 Stationen, solunare Beißzeiten, Köder für 85 Arten und 1.339 Angelplätze. Funktioniert komplett offline, auf Deutsch.',
+      'Gezeitenvorhersagen von 3.996 Stationen, solunare Beißzeiten, Köder für 85 Arten und 1.339 Angelplätze. Funktioniert komplett offline, auf Deutsch.',
     longDescription: [
       'TideHook sagt dir, wann die Fische beißen, überall auf der Welt und ohne einen einzigen Balken Empfang. Gezeiten, solunare Fresszeiten und der passende Köder für 85 Arten werden direkt auf deinem iPhone berechnet. Die App funktioniert also auch am Ende eines Feldwegs an der Steilküste, wo sonst nichts mehr geht.',
       'Die Gezeiten sind echte Vorhersagen. Jede wird harmonisch aus 3.996 Stationen berechnet, mit derselben Mathematik wie die offiziellen Gezeitentafeln, und der Rechenkern wurde gegen die veröffentlichten Vorhersagen der NOAA geprüft: auf 1,7 cm genau. Du siehst die komplette Kurve für heute und die kommende Woche.',
@@ -37,7 +37,7 @@ export const appsDe: Record<string, AppDe> = {
       'Das Fangbuch speichert Gezeitenstand, Mond und Koeffizient zu jedem Fisch und zeigt dir, unter welchen Bedingungen du selbst am besten fängst. Widgets, Gezeitenalarme und 27 Sprachen sind dabei. Nur die Kartenkacheln brauchen eine Verbindung. TideHook ist ein Werkzeug zum Angeln, kein Navigationshilfsmittel.',
     ],
     features: [
-      { title: 'Echte harmonische Gezeiten', text: '3.996 Stationen, direkt auf dem Gerät berechnet und gegen die NOAA auf 1,7 cm genau geprüft.' },
+      { title: 'Echte harmonische Gezeiten', text: '3.996 Stationen, direkt auf dem Gerät berechnet und in Boston mit den Vorhersagen der NOAA verglichen (rund 1,7 cm Abweichung).' },
       { title: 'Beißzeiten nach Sonne und Mond', text: 'Das beste Zwei-Stunden-Fenster des Tages, bevor du die Fahrt antrittst.' },
       { title: 'Köder und Montagen für 85 Arten', text: 'Mit der Montage und dem Gezeitenstand, die zu jedem Fisch passen.' },
       { title: '1.339 Angelplätze in 166 Ländern', text: 'Nach Zielfisch filtern und sehen, wo die Gezeit gerade passt.' },
@@ -60,7 +60,7 @@ export const appsDe: Record<string, AppDe> = {
       'Vom ersten positiven Test bis zur letzten Impfung im Kleinkindalter: WHO-Perzentilen, der Impfplan deines Landes, Erinnerungen fürs Füttern und Schlafen und 100 Antworten auf die Fragen, die Eltern nachts um drei googeln.',
     metaTitle: 'Baby Growth Tracker Pro: WHO-Perzentilen & Impfplan als App',
     metaDescription:
-      'Trage Gewicht, Länge und Kopfumfang auf echten WHO-Kurven ein, behalte Impftermine im Blick und plane Mahlzeiten, Schlaf und Meilensteine. Auf Deutsch, ohne Konto.',
+      'Trage Gewicht, Länge und Kopfumfang auf WHO-Kurven ein, behalte Impftermine im Blick und plane Mahlzeiten, Schlaf und Meilensteine. Auf Deutsch, ohne Konto.',
     longDescription: [
       'Vom ersten positiven Test bis zur letzten Impfung im Kleinkindalter hält Baby Growth Tracker Pro alle Antworten an einem Ort bereit. Du siehst dieselbe WHO-Wachstumskurve, die auch deine Kinderärztin liest, weißt, welche Impfung wann fällig ist, und planst den Tag ohne nächtliche Suche im Netz. Es sind Bildungsinhalte, keine medizinische Beratung.',
       'Die Schwangerschaft begleitet die App Woche für Woche: Größe und Entwicklung deines Babys, Untersuchungen zum Abhaken, Tritte zählen und die Warnzeichen, bei denen du noch am selben Tag anrufen solltest. Nach der Geburt trägst du ein Gewicht ein und siehst sofort die Perzentile auf den WHO Child Growth Standards für Gewicht, Länge und Kopfumfang, von der Geburt bis fünf Jahre, mit korrigiertem Alter für Frühchen.',
@@ -88,29 +88,29 @@ export const appsDe: Record<string, AppDe> = {
   'kids-science-explorer': {
     tagline: 'Echte Wissenschaft für Kinder von 4 bis 12',
     description:
-      'Dreizehn Welten echter Wissenschaft, vom Sonnensystem über Dinosaurier bis zum menschlichen Körper. Jede Seite wird vorgelesen, alles funktioniert offline, ohne Werbung und ohne Datensammeln.',
+      '18 Welten echter Wissenschaft zum Anfassen, vom Sonnensystem über Dinosaurier bis zum menschlichen Körper. Alles funktioniert offline, ohne Werbung und ohne Tracking.',
     metaTitle: 'Kids Science Explorer: Wissenschafts-App für Kinder, offline',
     metaDescription:
-      'Wissenschaft für Kinder von 4 bis 12: 13 Welten, 10 Lernspiele und 12 Experimente für den Küchentisch. Auf Deutsch vorgelesen, offline, ohne Werbung.',
+      'Wissenschaft für Kinder von 4 bis 12: 18 Welten, 16 Lernspiele und 15 Experimente für zu Hause. Auf Deutsch, offline und ohne Werbung.',
     longDescription: [
-      'Bildschirmzeit, bei der du kein schlechtes Gewissen haben musst. Kids Science Explorer gibt neugierigen Kindern dreizehn Welten echter Wissenschaft in die Hand, vom Sonnensystem über Dinosaurier bis zum menschlichen Körper. Jede Seite wird vorgelesen, deshalb kann auch ein Kind, das noch nicht lesen kann, die ganze App allein erkunden.',
-      'Zehn Spiele, bei denen Kinder wirklich etwas lernen: Planeten auf ihre Umlaufbahn ziehen, einen Körper Organ für Organ zusammensetzen, herausfinden, ob ein Dinosaurier Fleisch oder Pflanzen fraß, und echte Sterne zu echten Sternbildern verbinden. Dazu zwölf Experimente mit Dingen, die ohnehin im Küchenschrank stehen, in klaren Schritten zum gemeinsamen Ausprobieren.',
-      'Die App wächst mit: Drei Lesestufen sorgen dafür, dass ein Vierjähriges und ein Elfjähriges dasselbe Thema in der passenden Tiefe erleben. Neun Sprachen sind eingebaut, darunter Deutsch, jeweils mit einer freundlichen Stimme, die jede Seite vorliest.',
-      'Gemacht fürs Auto, den Flieger und das Wartezimmer: komplett offline, nichts zu laden, nichts, was ohne Netz abbricht. Keine Werbung, keine Datensammlung, kein Chat und keine Links ins offene Internet. Ein Abo deckt über die Familienfreigabe die ganze Familie ab.',
+      'Bildschirmzeit, bei der du kein schlechtes Gewissen haben musst. Kids Science Explorer gibt neugierigen Kindern 18 Welten echter Wissenschaft in die Hand, vom Sonnensystem über Dinosaurier bis zum menschlichen Körper. Jede Welt beginnt mit Szenen zum Anfassen, deshalb kann auch ein Kind, das noch nicht lesen kann, mitmachen.',
+      '16 Spiele, bei denen Kinder wirklich etwas lernen, und Szenen zum Ausprobieren: ein T.-rex-Skelett ausgraben, ein Herz schlagen lassen, einen Vulkan ausbrechen lassen und einen eigenen Planeten bauen. Dazu 15 Experimente für zu Hause, zum gemeinsamen Ausprobieren mit einem Erwachsenen.',
+      'Die App wächst mit: Drei Lesestufen sorgen dafür, dass ein Vierjähriges und ein Elfjähriges dasselbe Thema in der passenden Tiefe erleben. Neun Sprachen sind eingebaut, darunter Deutsch.',
+      'Gemacht fürs Auto, den Flieger und das Wartezimmer: komplett offline, nichts zu laden, nichts, was ohne Netz abbricht. Keine Werbung, keine Datensammlung, kein Chat und keine Links ins offene Internet.',
     ],
     features: [
-      { title: 'Dreizehn Welten', text: 'Weltraum, Nachthimmel, Erde, Natur, Dinosaurier, Körper, Wasser, Feuer, Energie, Schwerkraft, Maschinen, Chemie und ein Heimlabor.', shot: 0 },
-      { title: 'Zehn Lernspiele', text: 'Jedes Spiel bringt etwas Wahres bei, statt Punkte fürs Tippen zu verteilen.', shot: 3 },
-      { title: 'Zwölf Küchenexperimente', text: 'Mit Dingen aus dem Schrank, Schritt für Schritt gemeinsam mit einem Erwachsenen.', shot: 7 },
-      { title: 'Drei Lesestufen', text: 'Dasselbe Thema in der richtigen Tiefe für jedes Alter von 4 bis 12.', shot: 6 },
-      { title: 'Auf Deutsch vorgelesen', text: 'Neun Sprachen, jede mit einer Stimme, die jede Seite vorliest.', shot: 8 },
+      { title: '18 Welten', text: 'Dinosaurier, Tiere, Meer, Weltraum, Körper, Erde, Wetter, Mathe und mehr, mit 47 Szenen zum Anfassen.', shot: 1 },
+      { title: '16 Lernspiele', text: 'Jedes Spiel bringt etwas Wahres bei, statt Punkte fürs Tippen zu verteilen.', shot: 8 },
+      { title: '15 Experimente für zu Hause', text: 'Mit Dingen aus dem Schrank, Schritt für Schritt gemeinsam mit einem Erwachsenen.', shot: 7 },
+      { title: 'Drei Stufen', text: 'Für 4 bis 6, 7 bis 9 und 10 bis 12 Jahre.', shot: 6 },
+      { title: 'Einen T. rex ausgraben', text: 'Sand wegpinseln, Skelett zusammensetzen und den Dinosaurier aufwecken.', shot: 0 },
       { title: 'Sicher gebaut', text: 'Offline, keine Werbung, keine Daten, kein Chat, keine Links nach draußen.', shot: 9 },
     ],
     faqs: [
-      { q: 'Für welches Alter ist die App?', a: 'Für Kinder von 4 bis 12 Jahren. Drei Lesestufen passen die Tiefe an das Alter an.' },
-      { q: 'Ist die App auf Deutsch?', a: 'Ja. Deutsch ist eine von neun eingebauten Sprachen, und jede Seite wird auf Deutsch vorgelesen. Die Beschreibung im App Store ist derzeit auf Englisch.' },
+      { q: 'Für welches Alter ist die App?', a: 'Für Kinder von 4 bis 12 Jahren. Drei Stufen passen die Tiefe an das Alter an.' },
+      { q: 'Ist die App auf Deutsch?', a: 'Ja. Deutsch ist eine von neun eingebauten Sprachen. Die Beschreibung im App Store ist derzeit auf Englisch.' },
       { q: 'Braucht die App Internet?', a: 'Nein. Alles funktioniert offline, ideal für Auto, Flugzeug und Wartezimmer.' },
-      { q: 'Was kostet sie?', a: 'Der Download ist kostenlos. Ein Abo schaltet alles frei und gilt über die Familienfreigabe für die ganze Familie. Kündbar jederzeit in den Einstellungen deines Apple-Accounts.' },
+      { q: 'Was kostet sie?', a: 'Der Download ist kostenlos. Ein Abo oder ein einmaliger Kauf schaltet alles frei. Kündbar jederzeit in den Einstellungen deines Apple-Accounts.' },
     ],
     languageNote: 'App auf Deutsch · Store-Beschreibung auf Englisch',
   },

@@ -2,10 +2,11 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '@/lib/useSEO';
 import { GROUPS, SITE, STATS, appsInGroup, products, websites, websiteIcon, type GroupId } from '@/data/catalog';
+import { shelfPath } from '@/data/collections';
 import { AppCard } from '@/components/apps/AppCard';
 import { Words } from '@/components/kit/Words';
 import { Breadcrumbs, breadcrumbLd } from '@/components/kit/Breadcrumbs';
-import { ArrowUpRight, Close, Search } from '@/components/kit/Icons';
+import { Arrow, ArrowUpRight, Close, Search } from '@/components/kit/Icons';
 import { cn } from '@/lib/utils';
 
 const crumbs = [
@@ -18,9 +19,9 @@ const OurApps = () => {
   const [group, setGroup] = useState<GroupId | 'all'>('all');
 
   useSEO({
-    title: `All Apps by PG App Studios | ${STATS.appsOnStore} iPhone Apps for Everyday Life`,
+    title: `All PG App Studios Apps: ${STATS.appsOnStore} iPhone Apps, by Topic`,
     description:
-      'Every PG App Studios app in one place: European Portuguese and Spanish courses, baby growth, fishing tides, pickleball, healing after loss, games and tools.',
+      'Every PG App Studios app in one place: European Portuguese and Spanish, baby and kids, fishing tides, pickleball, fasting, offline games and everyday tools.',
     canonical: `${SITE}/our-apps`,
     jsonLd: [
       breadcrumbLd(crumbs),
@@ -73,7 +74,7 @@ const OurApps = () => {
                   type="search"
                   value={q}
                   onChange={(e) => setQ(e.target.value)}
-                  placeholder="Search apps: tides, Portuguese, baby, pickleball…"
+                  placeholder="Search apps: tides, Portuguese, baby, pickleball"
                   aria-label="Search apps"
                   className="h-12 w-full rounded-full bg-white/[0.04] pl-11 pr-10 text-[15px] text-fg outline-none ring-0 placeholder:text-fg-3 focus:bg-white/[0.07]"
                 />
@@ -136,6 +137,9 @@ const OurApps = () => {
                   <h2 className="mt-3 text-display-sm font-semibold">{g.label}</h2>
                   <p className="mt-2 max-w-xl text-fg-2">{g.blurb}</p>
                 </div>
+                <Link to={shelfPath(g.id)} className="btn-link">
+                  Help me choose <Arrow size={16} className="arrow" />
+                </Link>
               </div>
               <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {apps.map((a, i) => (

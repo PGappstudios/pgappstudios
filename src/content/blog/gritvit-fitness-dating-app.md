@@ -8,7 +8,7 @@ excerpt: >-
   keeps matches real.
 author: PG App Studios
 date: '2026-04-10'
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 readTime: 7
 category: Fitness
 tags:
@@ -19,38 +19,34 @@ tags:
   - Apple Health
 featured: false
 metaDescription: >-
-  GritVit is the dating app for people who actually train: workouts verified
-  with Apple Health, a Fitness Score and Trust Level, and matching by sport.
+  GritVit is a gym tracker and fitness dating app for people who actually
+  train: log 4 workouts, then match, with a Fitness Score and a Trust Level. Training is free.
 metaKeywords: >-
   fitness dating app, dating app for gym goers, dating app for athletes,
   dating app for runners, active singles app, gritvit
 ---
-Every dating app has profiles that say "gym five times a week" or "love running". On most of them, nobody checks. **GritVit** is built on a simple idea: if fitness matters to you, it should be verified, so everyone you meet is the real deal.
+Every dating app has profiles that say "gym five times a week" or "love running". On most of them, nobody checks. **GritVit** starts from the other end: it is a gym workout tracker first, and the people you can meet there are the ones who have trained recently.
 
 ## How it works
 
-1. **Connect Apple Health.** GritVit reads your workouts, steps and active minutes.
-2. **Get your scores.** You get a **Fitness Score** from 0 to 100 and a **Trust Level** from L1 to L5, built from your own data.
-3. **Hit one weekly goal to unlock matches**: 150 active minutes, 4 workouts in 2 weeks, or 50,000 steps. Already active? You unlock on day one.
-4. **Keep training to keep matching.** If you stop training, your matches pause, so everyone in your deck is active right now.
+1. **Train and log it.** Follow one of 8 programs or build your own. Every set starts filled in with last time's numbers.
+2. **Reach one goal to open the Athletes tab**: 4 workouts in 2 weeks, 150 active minutes a week, or 50,000 steps.
+3. **Meet people who train as much as you do.** Grit Points, which you earn for training days and records, decide who you see first.
+4. **Keep training to keep matching.** Stop training and you drop out of the deck until you are back.
 
-## Match on what you love doing
+## Add a Fitness Score if you want to
 
-Running, gym, padel, climbing, cycling, yoga and more. Profiles are ranked by **shared sports, similar fitness and distance**, so you see people whose routine looks like yours: the person who'll join your Sunday long run, not just someone who once owned trainers.
+Connect Apple Health and your profile gets a **Fitness Score** and a **Trust Level**, built from your own data. Your training log itself stays private: other members never see it.
 
 ## What's free
 
-GritVit is free forever for the essentials:
+Everything in GritVit is free until **15 March 2027**. After that, training stays free: all 8 programs, unlimited logging, progress charts, records and streaks. The social side (discovering, matching and messaging) becomes part of **GritVit Pro**. Pro never skips the fitness gate: everyone earns their matches.
 
-- A verified profile and athlete card
-- Likes every day
-- Matching and **unlimited chat**
-- Personal records and your coach
-
-**GritVit Pro** adds seeing who already liked you (and matching instantly), unlimited likes and rewinding your last pass. It's available monthly, yearly or as a one-time lifetime purchase. Pro never skips the fitness gate: everyone earns their matches.
+Meeting people is optional. As a [gym workout tracker](/apps/gritvit), it is useful from day one even if you never open that side.
 
 ## Safe by design
 
+- For adults aged 18 or over.
 - Chat only opens after a **mutual like**.
 - You can report or block anyone in one tap, and abusive messages are filtered.
 - Your **raw health data is never shown** to other users, never sold and never shared.
@@ -69,20 +65,20 @@ Read more in [why fitness dating apps are growing](/blog/why-fitness-dating-apps
 
 ### How does GritVit verify fitness?
 
-It reads your workouts, steps and active minutes from Apple Health, then builds a Fitness Score (0 to 100) and Trust Level (L1 to L5) from that data.
+The Athletes tab opens only after 4 workouts in 2 weeks, 150 active minutes a week or 50,000 steps. If you connect Apple Health, your profile also shows a Fitness Score and Trust Level built from that data.
 
 ### Is GritVit free?
 
-Yes. Verified profiles, daily likes, matching and unlimited chat are free forever. GritVit Pro adds seeing who liked you, unlimited likes and rewind.
+Everything is free until 15 March 2027. After that, training stays free, and discovering, matching and messaging become part of GritVit Pro.
 
 ### What do I need to do to unlock matches?
 
-Hit one weekly goal: 150 active minutes, 4 workouts in 2 weeks, or 50,000 steps. If you're already active, you unlock on day one.
+Reach one goal: 4 workouts in 2 weeks, 150 active minutes a week, or 50,000 steps.
 
 ### Can other people see my health data?
 
 No. Your raw health data is never shown to other users, never sold and never shared.
 
-### Which sports can I match on?
+### Is GritVit a dating app or a workout tracker?
 
-Running, gym, padel, climbing, cycling, yoga and more. Profiles are ranked by shared sports, similar fitness and distance.
+A workout tracker first. Meeting people is optional, and it opens once you have trained.

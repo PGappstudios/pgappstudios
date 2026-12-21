@@ -6,7 +6,7 @@ excerpt: >-
   Here's where to look, what makes a partnership work, and how a fitness-focused
   app makes it easier.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2026-03-11'
 readTime: 7
 category: Fitness
@@ -79,7 +79,7 @@ The old ways rely on luck and proximity. Apps let you filter for exactly what yo
 
 ## How GritVit Makes This Easier
 
-This is exactly the gap **GritVit** was built to close. Instead of hoping the right person happens to train at your hour, GritVit connects you with people whose fitness goals and activity actually line up with yours. It is built around real training, not just profiles, so the people you meet are genuinely into the same lifestyle you are.
+**GritVit** is a gym workout tracker with a community attached. Log 4 workouts in 2 weeks and the social side opens, for adults only. Instead of hoping the right person happens to train at your hour, GritVit connects you with people whose fitness goals and activity actually line up with yours. It is built around real training, not just profiles, so the people you meet are genuinely into the same lifestyle you are.
 
 You get to see who is serious, who trains the way you want to train, and who is nearby, before you commit a single session. That means less awkward trial and error and more time actually building something together, whether that is a lifting partnership or something more.
 

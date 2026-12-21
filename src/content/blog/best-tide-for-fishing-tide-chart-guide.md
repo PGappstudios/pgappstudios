@@ -96,7 +96,7 @@ The evidence is mixed, and the tide will usually matter more. But when a strong 
 
 That routine is exactly what **[TideHook](/apps/tidehook-fishing-tides)** is built for. It computes real harmonic tide predictions on your phone from 3,996 stations, the same method used for official tide tables, so it still works at the end of a coastal track with no bars. You get the full curve for the week, the state of the tide in angler's words (mid flood, top of the tide), solunar bite windows, a bait and rig guide for 85 species, and a catch log that shows you the conditions you actually catch in.
 
-Long-press anywhere on the map for tides at your own mark. TideHook is free to download with a free trial, then a subscription or a one-off lifetime unlock.
+Long-press anywhere on the map for tides at your own mark. TideHook is free to download, with a subscription or a one-off lifetime unlock for everything in it.
 
 **[Get TideHook on the App Store →](https://apps.apple.com/app/id6809577914)**
 
