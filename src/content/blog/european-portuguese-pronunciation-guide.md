@@ -1,12 +1,12 @@
 ---
-seoTitle: 'European Portuguese Pronunciation for Beginners'
+seoTitle: 'European Portuguese Pronunciation: Rules and Examples'
 slug: european-portuguese-pronunciation-guide
 title: 'European Portuguese Pronunciation: A Guide for Beginners'
 excerpt: >-
   Why European Portuguese sounds the way it does, and how to master its closed
   vowels, sh sounds, and nasal endings as a beginner.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2025-09-10'
 readTime: 7
 category: Language
@@ -18,8 +18,7 @@ tags:
   - Accent
 featured: false
 metaDescription: >-
-  A beginner's guide to European Portuguese pronunciation: closed and reduced
-  vowels, the sh sound, nasal endings, and practical tips to sound natural.
+  How European Portuguese is pronounced: swallowed vowels, the sh sound, nasal ão and the two r sounds, with a table of 16 everyday words to say aloud.
 metaKeywords: >-
   european portuguese pronunciation, portuguese accent, portuguese pronunciation
   guide, how to pronounce portuguese, european portuguese sounds, nasal
@@ -35,7 +34,7 @@ European Portuguese is a stress-timed language that compresses hard. It leans on
 
 This is the heart of the European accent, and the biggest adjustment for beginners.
 
-- **Unstressed vowels shrink.** An unstressed e often nearly disappears or turns into a faint sound like the e in the English word "the." So "pequeno" is not pronounced pe-KWE-no with full vowels but more like p'QUE-n', with the weak vowels barely there.
+- **Unstressed vowels shrink.** An unstressed e often nearly disappears or turns into a faint sound like the e in the English word "the." So "pequeno" (small) is not peh-KEH-noh with full vowels but closer to p'KEH-noo, with the first vowel barely there.
 - **The unstressed a softens.** It reduces to a quieter, more neutral sound rather than a full open "ah."
 - **The unstressed o becomes oo.** A final o is usually pronounced like the oo in "book." So "obrigado" ends in an "oo," not an "oh."
 
@@ -45,9 +44,10 @@ The practical takeaway: do not give every written vowel its full value. Hit the 
 
 One of the most recognizable features of European Portuguese is the sh sound.
 
-- **Final s becomes sh.** At the end of a word, s is pronounced like the English sh. "Portugues" ends in a sh, and "as casas" sounds like "ash cazash."
-- **S before a consonant also becomes sh.** In "esquerda" the s turns to sh, giving roughly "shkerda." In "estou" you get "shtou."
-- **But s between vowels is a z sound.** "Casa" is pronounced "caza," not "cassa."
+- **Final s becomes sh.** At the end of a word, s is pronounced like the English sh. "Português" ends in a sh, and "as casas" (the houses) sounds like "ush KAH-zush."
+- **S before a hard consonant also becomes sh.** In "esquerda" (left) the s turns to sh, giving roughly "SHKEHR-duh." In "estou" (I am) you get "shtoh."
+- **S before a soft consonant such as b, d, g, l or m becomes zh,** like the s in "measure." So "Lisboa" is "leezh-BOH-uh" and "mesmo" (same) is "MEHZH-moo."
+- **But s between vowels is a z sound.** "Casa" (house) is "KAH-zuh," not "KAH-suh."
 
 This single feature does more than any other to make you sound Portuguese rather than Brazilian. Practice it deliberately.
 
@@ -55,9 +55,9 @@ This single feature does more than any other to make you sound Portuguese rather
 
 Portuguese nasals give beginners trouble because English does not really have them.
 
-- **The ao ending.** Words like "pao" (bread), "nao" (no), and "irmao" (brother) end in a nasal diphthong. The trick is to let the sound resonate through your nose while gliding from an "a" toward a "w" shape, without ever fully closing your mouth on an n.
-- **Nasal vowels with m and n.** When a vowel is followed by m or n at the end of a syllable, the vowel goes nasal and the consonant mostly vanishes. "Bem" is not "bem" with a hard m but a nasal "being" sound cut short. "Um" hums through the nose.
-- **The oe and ae nasals.** Plurals like "pes" and words like "maes" carry nasal glides too.
+- **The ão ending.** Words like "pão" (bread), "não" (no), and "irmão" (brother) end in a nasal diphthong. The trick is to let the sound resonate through your nose while gliding from an "a" toward a "w" shape, without ever fully closing your mouth on an n.
+- **Nasal vowels with m and n.** When a vowel is followed by m or n at the end of a syllable, the vowel goes nasal and the consonant mostly vanishes. "Bem" is not "bem" with a hard m but a nasal sound close to "bayng," cut short before the g. "Um" hums through the nose.
+- **The õe and ãe nasals.** Plurals like "limões" (lemons) and words like "mãe" (mother) carry nasal glides too.
 
 The best way in is to stop thinking of m and n as consonants to pronounce and start thinking of them as instructions to send the vowel through your nose.
 
@@ -73,9 +73,36 @@ A few specific letters catch beginners repeatedly.
 | r at start or rr | a strong throaty r | "carro" (car) |
 | single r between vowels | a soft tapped r | "caro" (expensive) |
 | c before e or i | an s sound | "cidade" (city) |
-| z at end of word | a sh sound | "faz" |
+| z at end of word | a sh sound | "faz" (does) |
+| ç | an s sound | "praça" (square) |
+| h at the start | silent | "hoje" (today) |
 
 The two r sounds are worth special attention. A single r between vowels is a quick tap, while a double rr or an r at the start of a word is a strong sound made in the back of the throat, closer to a French r for many speakers.
+
+## 16 Everyday Words and How to Say Them
+
+Say each one aloud. Capital letters mark the stressed syllable, and the spelling is an English approximation.
+
+| Portuguese | Meaning | Sounds like |
+|------------|---------|-------------|
+| obrigado / obrigada | thank you (said by a man / a woman) | oh-bree-GAH-doo / oh-bree-GAH-duh |
+| bom dia | good morning | bohn DEE-uh |
+| boa tarde | good afternoon | BOH-uh TARD |
+| boa noite | good night | BOH-uh NOYT |
+| por favor | please | poor fuh-VOR |
+| desculpe | sorry, excuse me | d'sh-KOOLP |
+| sim | yes | seeng, without closing the g |
+| não | no | nowng, through the nose |
+| está | he, she or it is | shtah |
+| Lisboa | Lisbon | leezh-BOH-uh |
+| pão | bread | powng, through the nose |
+| leite | milk | layt |
+| vinho | wine | VEE-nyoo |
+| filho | son | FEE-lyoo |
+| cerveja | beer | s'r-VAY-zhuh |
+| autocarro | bus | ow-too-KAH-roo, with a throaty r |
+
+Notice how often the last vowel almost disappears. That is the swallowed sound people mention when they talk about Portuguese from Portugal.
 
 ## Practice Tips That Actually Work
 
@@ -89,7 +116,7 @@ Knowing the rules is not the same as producing the sounds. Here is how to build 
 
 ## Learn the Sounds the Right Way
 
-Pronunciation is exactly where a Portugal-specific tool pays off, because guessing sounds from spelling leads you astray. Portugal Lifestyle Pro teaches European Portuguese with native audio, so you hear the closed vowels, the sh endings, and the nasal ao the way they are actually spoken in Portugal, not the more open Brazilian versions. For a beginner, hearing the real thing repeatedly is what makes the sounds stick. See how the lessons are built on [our Portugal Lifestyle Pro page](/apps/portugal-lifestyle-pro).
+Pronunciation is exactly where a Portugal-specific tool pays off, because guessing sounds from spelling leads you astray. Portugal Lifestyle Pro teaches European Portuguese with native audio, so you hear the closed vowels, the sh endings, and the nasal ão the way they are actually spoken in Portugal, not the more open Brazilian versions. For a beginner, hearing the real thing repeatedly is what makes the sounds stick. See how the lessons are built on [our Portugal Lifestyle Pro page](/apps/portugal-lifestyle-pro).
 
 **[Get Portugal Lifestyle Pro on the App Store →](https://apps.apple.com/app/id6757080577)**
 
@@ -111,7 +138,16 @@ Nasal vowels such as 'ão' and 'em', and the reduced vowels. Listening and copyi
 
 Listen daily, shadow short phrases out loud, and record yourself to compare with native speakers.
 
+### How do you pronounce "ão" in Portuguese?
+
+Start with an "ow" sound, as in "now," and let it go through your nose. Don't close your mouth on a hard n at the end. Practise with não (no) and pão (bread).
+
+### Is the s pronounced sh in European Portuguese?
+
+At the end of a word and before a hard consonant, yes: "Português" ends in sh and "está" sounds like "shtah." Between two vowels it is a z, as in "casa."
+
 ## Keep reading
 
 - [European vs Brazilian Portuguese](/blog/european-vs-brazilian-portuguese-differences)
+- [Slang you will hear in Portugal](/blog/european-portuguese-slang-guide)
 - [50 essential phrases for travellers](/blog/essential-european-portuguese-phrases-travellers)

@@ -1,5 +1,5 @@
 ---
-seoTitle: 'How to Scan Documents on iPhone: Notes, Files or an App'
+seoTitle: 'Best Way to Scan Documents on iPhone: Notes, Files or App'
 slug: best-way-to-scan-documents-iphone
 title: The Best Way to Scan Documents on Your iPhone
 excerpt: >-
@@ -20,14 +20,14 @@ tags:
   - Documents
 featured: false
 metaDescription: >-
-  Scan documents on your iPhone the right way: built-in options, tips for clean
-  sharp scans, OCR text recognition, organizing files, and when a scanner app
-  helps.
+  The best way to scan documents on an iPhone: when Notes is enough, when Files is better, when an app with OCR is worth it, plus steps for each one.
 metaKeywords: >-
   scan documents iphone, best document scanner app, iphone scanner, OCR iphone,
   paperless, scan to pdf, document scanning tips, DocyScan
 ---
 The best scanner you own is already in your pocket. Modern iPhones capture documents sharp enough to replace a desktop scanner for almost everything, from receipts and contracts to handwritten notes and ID cards. The trick is knowing how to get clean results and how to keep them organized. Here is a practical guide.
+
+**In short:** use **Notes** for a quick page, **Files** when you want a PDF straight in a folder, and a **scanner app** when you scan often and want to search the words later. All three take under a minute.
 
 ## Your iPhone Already Scans
 

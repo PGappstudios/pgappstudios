@@ -1,5 +1,5 @@
 ---
-seoTitle: 'European Portuguese Slang Textbooks Skip'
+seoTitle: 'Portuguese Slang From Portugal: Fixe, Giro, Bué and More'
 slug: european-portuguese-slang-guide
 title: European Portuguese Slang You Won't Learn in Textbooks
 excerpt: >-
@@ -7,7 +7,7 @@ excerpt: >-
   what these words actually mean and how to use them without sounding like a
   textbook.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2025-10-06'
 readTime: 7
 category: Language
@@ -20,8 +20,7 @@ tags:
   - Culture
 featured: false
 metaDescription: >-
-  Learn the European Portuguese slang locals actually use — fixe, giro, bué, pá,
-  ya, gajo. Real meanings, usage notes, and how to sound natural in Portugal.
+  The slang people use in Portugal, with meanings and examples: fixe, giro, bué, pá, gajo, bora. When each one is fine and when it isn't.
 metaKeywords: >-
   european portuguese slang, portuguese slang words, fixe meaning, giro
   portuguese, bue portuguese, portuguese slang guide, learn portuguese slang,
@@ -103,7 +102,19 @@ Careful: depending on tone and context, gaja can sound dismissive when talking a
 | Fixe/porreiro | Cool (porreiro is a bit older) | "Foi porreiro." — It was cool. |
 | Curtir | To enjoy / hang out | "Curti muito a festa." — I really enjoyed the party. |
 | Bora | Let's go (from "embora") | "Bora!" — Let's go! |
-| Chapado | Exhausted / wiped out | "Estou chapado." — I'm wiped out. |
+| Estafado | Exhausted / wiped out | "Estou estafado." — I'm wiped out. |
+
+## Slang in Portugal vs Brazil
+
+| Meaning | Portugal | Brazil |
+|---------|----------|--------|
+| Cool | fixe | legal |
+| Guy | gajo, tipo | cara |
+| A lot | bué | pra caramba |
+| Cute, pretty | giro / gira | bonitinho / bonitinha |
+| Man, dude (filler) | pá | cara, meu |
+
+People in Portugal understand most Brazilian slang from music and TV, but using the local word gets a warmer reaction.
 
 ## Why slang matters when you move to Portugal
 
@@ -126,6 +137,14 @@ Language is a living thing, and slang is where it lives most. Learn the rules, t
 **[Get Portugal Lifestyle Pro on the App Store →](https://apps.apple.com/app/id6757080577)**
 
 ## FAQ
+
+### What does "fixe" mean in Portuguese?
+
+Cool, nice or great. It sounds roughly like "feesh" and is used in Portugal. Brazilians say "legal" instead.
+
+### What does "bué" mean?
+
+"A lot" or "very." It came from Angola, and it is common among younger people in Portugal.
 
 ### Is Portuguese slang different in Portugal and Brazil?
 
