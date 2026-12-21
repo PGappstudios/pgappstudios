@@ -36,10 +36,7 @@ const DeHome = () => {
   return (
     <>
       <section className="grain relative isolate overflow-hidden pb-16 pt-32 sm:pt-40 lg:min-h-[86svh]">
-        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute -left-[10%] top-[-20%] h-[70vh] w-[60vw] animate-aurora rounded-full bg-[radial-gradient(closest-side,rgba(167,139,250,0.26),transparent)] blur-2xl" />
-          <div className="absolute right-[-10%] top-[10%] h-[60vh] w-[50vw] animate-aurora rounded-full bg-[radial-gradient(closest-side,rgba(253,186,116,0.12),transparent)] blur-2xl [animation-delay:-8s]" />
-        </div>
+        <div aria-hidden className="page-sky" />
         <div className="fade-y absolute inset-y-0 right-[-14%] hidden w-[60%] lg:block xl:right-[-8%]">
           <ScreenWall apps={apps.filter((a) => screensFor(a).length)} columns={4} />
         </div>
@@ -82,7 +79,7 @@ const DeHome = () => {
 
       <section className="relative border-y border-white/[0.06] bg-ink-900/40 py-12" aria-label="Weitere Apps">
         <div className="container mb-6">
-          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">Weitere Apps · derzeit auf Englisch</p>
+          <p className="text-sm font-medium text-fg-3">Weitere Apps · derzeit auf Englisch</p>
         </div>
         <IconMarquee apps={others} duration={80} />
       </section>

@@ -23,31 +23,34 @@ await build({ entryPoints: ['src/data/catalog.ts'], bundle: true, format: 'esm',
 const cat = await import('/tmp/pg-catalog.mjs?' + Date.now());
 
 const font = (p) => 'data:font/woff2;base64,' + fs.readFileSync(p).toString('base64');
-const GEIST = font('node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2');
-const SERIF_I = font('node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2');
+const TEXT = font('node_modules/@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2');
+const DISPLAY = font('node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2');
 const MARK = 'data:image/png;base64,' + fs.readFileSync('scripts/assets/brand-mark.png').toString('base64');
-const MONO = font('node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2');
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-const shell = (body, glow = '196 181 253') => `<!doctype html><html><head><style>
-@font-face{font-family:G;src:url(${GEIST}) format('woff2');font-weight:100 900}
-@font-face{font-family:S;src:url(${SERIF_I}) format('woff2');font-style:italic}
-@font-face{font-family:M;src:url(${MONO}) format('woff2');font-weight:100 900}
+const shell = (body, glow = '255 160 84') => `<!doctype html><html><head><style>
+@font-face{font-family:G;src:url(${TEXT}) format('woff2');font-weight:100 900}
+@font-face{font-family:D;src:url(${DISPLAY}) format('woff2');font-weight:200 800}
 *{box-sizing:border-box;margin:0}
-html,body{width:1200px;height:630px;background:#07070A;color:#F4F3F8;font-family:G;overflow:hidden;-webkit-font-smoothing:antialiased}
+html,body{width:1200px;height:630px;background:#06101A;color:#FBF7EF;font-family:G;overflow:hidden;-webkit-font-smoothing:antialiased}
 .bg{position:absolute;inset:0;background:
  radial-gradient(60% 80% at 85% 10%, rgb(${glow} / .38), transparent 60%),
- radial-gradient(50% 60% at 0% 100%, rgb(${glow} / .14), transparent 60%), #07070A}
-.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:radial-gradient(70% 70% at 30% 40%,#000,transparent)}
-.mono{font-family:M;text-transform:uppercase;letter-spacing:.16em;font-size:15px;color:#A9A7B8}
-.serif{font-family:S;font-style:italic;font-weight:400;letter-spacing:-.01em}
-.grad{background:linear-gradient(92deg,#C4B5FD,#F0ABFC 45%,#FDBA74);-webkit-background-clip:text;color:transparent}
+ radial-gradient(50% 60% at 0% 100%, rgb(${glow} / .14), transparent 60%), linear-gradient(180deg,#12355A,#0A1826 70%,#06101A)}
+.grid{display:none}
+.mono{font-size:21px;font-weight:600;color:#C9D2DA}
+.serif{font-family:D}
+.grad{color:#FFB454}
 .brand{position:absolute;left:64px;bottom:52px;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:600;letter-spacing:-.02em}
-.mark{width:48px;height:48px;border-radius:30%;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 8px 24px -8px rgba(165,180,252,.7)}
+.mark{width:48px;height:48px;border-radius:30%;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 8px 24px -8px rgba(255,170,84,.4)}
 .icon{border-radius:22.5%;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 20px 50px -12px rgba(0,0,0,.8)}
 .shot{position:absolute;width:250px;border-radius:24px;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 40px 80px -20px rgba(0,0,0,.9)}
 </style></head><body><div class="bg"></div><div class="grid"></div>${body}</body></html>`;
+
+// The home page sky, painted by the same shader (src/lib/sky.ts).
+const SKIES = [6.2, 6.8, 8.6, 11, 17.5, 19.6, 20.6, 22.2];
+const skies = {};
+const scene = (h) => `<img src="${skies[h]}" style="position:absolute;inset:0;width:1200px;height:630px"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,34,.5),rgba(4,18,34,.22) 55%,rgba(4,18,34,.72))"></div>`;
 
 const brandRow = `<div class="brand"><img class="mark" src="${MARK}">PG App Studios<span class="mono" style="margin-left:10px">pgappstudios.com</span></div>`;
 
@@ -67,14 +70,12 @@ function appCard(app) {
      <div style="position:absolute;left:64px;top:64px;width:600px">
        <img class="icon" src="${BASE}${cat.iconFor(app)}" width="112" height="112">
        <div class="mono" style="margin-top:36px">${esc(cat.groupById(cat.groupOf(app)).label)}</div>
-       <div style="margin-top:14px;font-size:${name.length > 16 ? 64 : 76}px;font-weight:600;letter-spacing:-.04em;line-height:1">${name}</div>
-       <div class="serif" style="margin-top:18px;font-size:38px;line-height:1.15;color:#E8E6F0;max-width:560px">${esc(app.tagline || '')}</div>
+       <div style="margin-top:14px;font-family:D;font-size:${name.length > 16 ? 62 : 76}px;font-weight:800;letter-spacing:-.03em;line-height:1">${name}</div>
+       <div class="serif" style="margin-top:18px;font-size:34px;line-height:1.2;font-weight:600;color:#E6ECF1;max-width:540px">${esc(app.tagline || '')}</div>
      </div>${brandRow}`,
     glow
   );
 }
-
-const HUES = { Language: '52 211 153', Portugal: '248 113 113', Health: '240 171 252', Fitness: '251 146 60', Parenting: '125 211 252', Faith: '253 224 71', Games: '167 139 250', Pickleball: '74 222 128', Cycling: '96 165 250', Productivity: '147 197 253', Apps: '196 181 253' };
 
 function relatedApp(meta, content) {
   const ids = [...content.matchAll(/apps\.apple\.com\/(?:[a-z]{2}\/)?app\/(?:[^/\s)]+\/)?id(\d+)/g)].map((m) => m[1]);
@@ -86,43 +87,52 @@ function relatedApp(meta, content) {
   return cat.iosApps.find((a) => hay.includes((a.slug || '').split('-')[0]) && (a.slug || '').length > 4);
 }
 
+// Blog previews never show an app screenshot: the Algarve scene from the home
+// page, at an hour that depends on the post, with the title and date.
 function postCard(meta, app) {
-  const glow = app ? triplet(cat.accentFor(app)) : HUES[meta.category] || '196 181 253';
   const t = esc(meta.title);
-  const size = t.length > 70 ? 54 : t.length > 48 ? 62 : 70;
-  const shot = app ? cat.screensFor(app, 'sm')[0] : null;
+  const size = t.length > 70 ? 58 : t.length > 48 ? 66 : 76;
+  const hour = SKIES[[...meta.slug].reduce((n, c) => n + c.charCodeAt(0), 0) % SKIES.length];
+  const d = String(meta.updatedDate || meta.date).slice(0, 10);
+  const date = new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   return shell(
-    `${shot ? `<img class="shot" src="${BASE}${shot}" style="right:70px;top:90px;width:240px;transform:rotate(7deg)">` : ''}
-     <div style="position:absolute;left:64px;top:64px;width:${shot ? 760 : 1060}px">
+    `${scene(hour)}
+     <div style="position:absolute;left:64px;top:60px;width:1000px">
        <div style="display:flex;align-items:center;gap:16px">
-         ${app ? `<img class="icon" src="${BASE}${cat.iconFor(app)}" width="64" height="64">` : ''}
-         <span class="mono" style="border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:8px 16px;color:#F4F3F8">${esc(meta.category)}</span>
-         <span class="mono">${meta.readTime || ''} min read</span>
+         ${app ? `<img class="icon" src="${BASE}${cat.iconFor(app)}" width="60" height="60">` : ''}
+         <span class="mono" style="color:#FBF7EF">${esc(meta.category)} · ${date}</span>
        </div>
-       <div style="margin-top:40px;font-size:${size}px;font-weight:600;letter-spacing:-.035em;line-height:1.04">${t}</div>
-     </div>${brandRow}`,
-    glow
+       <div class="serif" style="margin-top:30px;font-size:${size}px;font-weight:800;letter-spacing:-.025em;line-height:1.02;text-wrap:balance">${t}</div>
+     </div>${brandRow}`
   );
 }
 
-const defaultCard = () => {
-  const icons = cat.iosApps.slice(0, 12).map((a) => `<img class="icon" src="${BASE}${cat.iconFor(a)}" width="92" height="92">`).join('');
-  return shell(
-    `<div style="position:absolute;right:56px;top:80px;width:430px;display:grid;grid-template-columns:repeat(4,92px);gap:20px;transform:rotate(-6deg)">${icons}</div>
-     <div style="position:absolute;left:64px;top:84px;width:640px">
-       <div class="mono">Independent app studio · Algarve</div>
-       <div style="margin-top:26px;font-size:100px;font-weight:600;letter-spacing:-.05em;line-height:.95">Apps people <span class="serif grad" style="font-size:108px">open every day.</span></div>
+const defaultCard = () =>
+  shell(
+    `${scene(6.2)}
+     <div style="position:absolute;left:64px;top:64px;width:900px">
+       <div class="serif" style="font-size:112px;font-weight:800;letter-spacing:-.035em;line-height:.93">An app for every hour of your day</div>
+       <div style="margin-top:26px;font-size:28px;font-weight:500">${cat.iosApps.length} iPhone apps, made in the Algarve</div>
      </div>${brandRow}`
   );
-};
 
 const iconHtml = (size) => `<!doctype html><html><head><style>
-html,body{margin:0;width:${size}px;height:${size}px;background:#07070A}
+html,body{margin:0;width:${size}px;height:${size}px;background:#06101A}
 img{display:block;width:${size}px;height:${size}px}
 </style></head><body><img src="${MARK}"></body></html>`;
 
-const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox'] });
+const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage();
+{
+  const js = await build({ entryPoints: ['src/lib/sky.ts'], bundle: true, format: 'iife', globalName: 'S', write: false, logLevel: 'error' });
+  await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
+  for (const h of SKIES) {
+    await page.setContent('<style>body{margin:0}canvas{display:block;width:1200px;height:630px}</style><canvas></canvas>');
+    await page.addScriptTag({ content: js.outputFiles[0].text });
+    await page.evaluate((h) => new Promise((ok) => { S.startSky(document.querySelector('canvas'), h, () => setTimeout(ok, 150)); }), h);
+    skies[h] = 'data:image/jpeg;base64,' + (await page.screenshot({ type: 'jpeg', quality: 92, encoding: 'base64' }));
+  }
+}
 const shoot = async (html, out, w = 1200, h = 630, transparent = false) => {
   await page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
   await page.setContent(html, { waitUntil: 'load', timeout: 60000 });

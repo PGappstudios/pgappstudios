@@ -5,7 +5,7 @@ export type Crumb = { name: string; href: string };
 /** Visible breadcrumb trail. Pages emit the matching BreadcrumbList schema. */
 export function Breadcrumbs({ items }: { items: Crumb[] }) {
   return (
-    <nav aria-label="Breadcrumb" className="font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">
+    <nav aria-label="Breadcrumb" className="text-sm font-medium text-fg-3">
       <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
         {items.map((c, i) => (
           <li key={c.href} className="flex items-center gap-2">

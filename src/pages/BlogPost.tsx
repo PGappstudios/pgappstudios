@@ -80,12 +80,12 @@ function Article({ post }: { post: PostMeta }) {
       <ReadingProgress target="#article-body" />
 
       <header className="relative overflow-hidden pb-12 pt-32 sm:pt-40">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(50%_60%_at_50%_0%,rgba(196,181,253,0.14),transparent)]" />
+        <div aria-hidden className="page-sky" />
         <div className="container max-w-4xl">
           <Breadcrumbs items={crumbs.slice(0, 2)} />
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <span className="chip">{post.category}</span>
-            <span className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">
+            <span className="flex items-center gap-1.5 text-sm font-medium text-fg-3">
               <Clock size={13} /> {post.readTime} min read
             </span>
           </div>
@@ -115,7 +115,7 @@ function Article({ post }: { post: PostMeta }) {
         <div id="article-body" className="min-w-0">
           {body && body.toc.filter((t) => t.depth === 2).length > 2 && (
             <details className="surface mb-10 px-5 py-4 lg:hidden">
-              <summary className="cursor-pointer font-mono text-[11px] uppercase tracking-[0.16em] text-fg-2">On this page</summary>
+              <summary className="cursor-pointer text-sm font-medium text-fg-2">On this page</summary>
               <ol className="mt-3 space-y-2 text-[15px]">
                 {body.toc
                   .filter((t) => t.depth === 2)
@@ -154,7 +154,7 @@ function Article({ post }: { post: PostMeta }) {
               ))}
             </ul>
             <div className="flex items-center gap-1">
-              <span className="mr-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">Share</span>
+              <span className="mr-2 text-sm font-medium text-fg-3">Share</span>
               <a
                 href={`https://x.com/intent/post?url=${share}&text=${encodeURIComponent(post.title)}`}
                 target="_blank"

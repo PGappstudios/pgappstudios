@@ -45,8 +45,8 @@ const Blog = () => {
 
   return (
     <>
-      <section className="relative overflow-hidden pb-14 pt-36 sm:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(60%_60%_at_30%_0%,rgba(240,171,252,0.14),transparent)]" />
+      <section className="relative pb-14 pt-36 sm:pt-44">
+        <div aria-hidden className="page-sky" />
         <div className="container">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-6 max-w-4xl text-display-lg font-semibold">
@@ -67,7 +67,7 @@ const Blog = () => {
             <p className="eyebrow">Featured · {featured.category}</p>
             <h2 className="mt-5 text-display-sm font-semibold transition-colors group-hover:text-brand">{featured.title}</h2>
             <p className="mt-4 text-lg leading-relaxed text-fg-2">{featured.excerpt}</p>
-            <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">
+            <p className="mt-6 text-sm font-medium text-fg-3">
               <time dateTime={featured.date}>{formatDate(featured.date)}</time> · {featured.readTime} min read
             </p>
             <span className="btn-link mt-6">
@@ -92,7 +92,7 @@ const Blog = () => {
                 )}
               >
                 {c}
-                <span className="ml-1.5 font-mono text-[11px] opacity-60">
+                <span className="ml-1.5 text-xs tabular-nums opacity-70">
                   {c === 'All' ? posts.length : posts.filter((p) => p.category === c).length}
                 </span>
               </button>

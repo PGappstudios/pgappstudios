@@ -43,7 +43,7 @@ const HealthGuides = () => {
             const app = getHealthApp(a.primaryApp);
             return (
               <Link key={a.slug} to={`/health/guides/${a.slug}`} className="spot group p-7" data-reveal style={{ ['--d' as string]: i }}>
-                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">
+                <p className="text-sm font-medium text-fg-3">
                   {formatDate(a.publishedDate)} · {a.readingMinutes} min read
                 </p>
                 <h2 className="mt-3 text-2xl font-semibold tracking-[-0.02em] group-hover:text-calm">{a.title}</h2>

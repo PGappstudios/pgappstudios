@@ -57,7 +57,7 @@ export function SiteFooter() {
           <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
             {GROUPS.map((g) => (
               <div key={g.id}>
-                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">
+                <p className="text-sm font-medium text-fg-3">
                   {de ? GROUP_LABEL_DE[g.id] : <Link to={shelfPath(g.id)} className="hover:text-fg">{g.label}</Link>}
                 </p>
                 <ul className="mt-4 space-y-2.5">
@@ -78,7 +78,7 @@ export function SiteFooter() {
 
         <div className="grid gap-10 sm:grid-cols-3">
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">Studio</p>
+            <p className="text-sm font-medium text-fg-3">Studio</p>
             <ul className="mt-4 space-y-2.5 text-[14px]">
               <li><Link to="/our-apps" className="text-fg-2 hover:text-fg">All apps</Link></li>
               <li><Link to="/health" className="text-fg-2 hover:text-fg">PG Health</Link></li>
@@ -92,7 +92,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">{de ? 'Unsere Websites' : 'Our websites'}</p>
+            <p className="text-sm font-medium text-fg-3">{de ? 'Unsere Websites' : 'Our websites'}</p>
             <ul className="mt-4 space-y-2.5 text-[14px]">
               {websites.map((w) => (
                 <li key={w.url}>
@@ -105,7 +105,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">{de ? 'Gemacht an der Algarve' : 'Made in the Algarve'}</p>
+            <p className="text-sm font-medium text-fg-3">{de ? 'Gemacht an der Algarve' : 'Made in the Algarve'}</p>
             <p className="mt-4 text-[14px] leading-relaxed text-fg-2">
               {de
                 ? 'Unsere Gesundheits-Apps sind informative und unterstützende Werkzeuge, keine medizinische Beratung.'
@@ -116,7 +116,7 @@ export function SiteFooter() {
 
         <div className="mt-14 flex flex-col justify-between gap-4 text-[13px] text-fg-3 sm:flex-row">
           <p>© {year} PG App Studios · Pedro Gregório</p>
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em]">{de ? 'Gebaut fürs iPhone, gestaltet in Portugal' : 'Built for iPhone, designed in Portugal'}</p>
+          <p className="text-sm font-medium">{de ? 'Gebaut fürs iPhone, gestaltet in Portugal' : 'Built for iPhone, designed in Portugal'}</p>
         </div>
       </div>
     </footer>

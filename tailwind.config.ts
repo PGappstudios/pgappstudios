@@ -3,9 +3,9 @@ import type { Config } from "tailwindcss";
 /**
  * PG App Studios design tokens.
  *
- * Ink background, warm off-white text, one soft violet-to-peach accent used
- * sparingly. Every app brings its own accent colour (src/data/appColors.json),
- * so the studio palette stays quiet and lets the apps be the colour.
+ * The Algarve coast: deep Atlantic blue-black, limestone white, and one sun
+ * orange for the things you can act on. Every app brings its own accent colour
+ * (src/data/appColors.json), so the studio palette stays quiet.
  */
 export default {
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
@@ -18,40 +18,40 @@ export default {
     extend: {
       colors: {
         ink: {
-          950: "#07070A",
-          900: "#0B0B10",
-          850: "#101016",
-          800: "#15151D",
-          700: "#1E1E28",
-          600: "#2A2A36",
+          950: "#06101A",
+          900: "#0A1826",
+          850: "#0E1F30",
+          800: "#13283C",
+          700: "#1C364F",
+          600: "#2A4966",
         },
         fg: {
-          DEFAULT: "#F4F3F8",
-          2: "#A9A7B8",
-          3: "#8C8A98",
+          DEFAULT: "#FBF7EF",
+          2: "#B7C2CC",
+          3: "#8FA0AE",
         },
         brand: {
-          DEFAULT: "#C4B5FD",
-          violet: "#A78BFA",
-          pink: "#F0ABFC",
-          peach: "#FDBA74",
-          deep: "#7C5CFF",
+          DEFAULT: "#FFB454",
+          sea: "#3FB9B1",
+          coral: "#FF8A5B",
+          sand: "#F2CE94",
+          deep: "#E2702B",
         },
         calm: {
-          DEFAULT: "#CDBDF6",
-          sage: "#A7D7C5",
+          DEFAULT: "#9ED9D1",
+          sand: "#F2CE94",
         },
       },
       fontFamily: {
-        sans: ['"Geist Variable"', "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
-        mono: ['"Geist Mono Variable"', "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
-        serif: ['"Instrument Serif"', "ui-serif", "Georgia", "serif"],
+        sans: ['"Hanken Grotesk Variable"', "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
+        display: ['"Bricolage Grotesque Variable"', '"Hanken Grotesk Variable"', "ui-sans-serif", "system-ui", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
       },
       fontSize: {
-        "display-xl": ["clamp(3rem, 8.2vw, 7.25rem)", { lineHeight: "0.95", letterSpacing: "-0.045em" }],
-        "display-lg": ["clamp(2.5rem, 6vw, 5rem)", { lineHeight: "1", letterSpacing: "-0.04em" }],
-        "display-md": ["clamp(2rem, 4.2vw, 3.5rem)", { lineHeight: "1.05", letterSpacing: "-0.035em" }],
-        "display-sm": ["clamp(1.6rem, 3vw, 2.25rem)", { lineHeight: "1.12", letterSpacing: "-0.03em" }],
+        "display-xl": ["clamp(3rem, 8vw, 7rem)", { lineHeight: "0.92", letterSpacing: "-0.035em" }],
+        "display-lg": ["clamp(2.35rem, 5.2vw, 4.5rem)", { lineHeight: "0.98", letterSpacing: "-0.03em" }],
+        "display-md": ["clamp(2rem, 4.2vw, 3.5rem)", { lineHeight: "1.05", letterSpacing: "-0.025em" }],
+        "display-sm": ["clamp(1.6rem, 3vw, 2.25rem)", { lineHeight: "1.12", letterSpacing: "-0.02em" }],
       },
       borderRadius: {
         "4xl": "2rem",

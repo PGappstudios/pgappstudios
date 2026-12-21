@@ -37,7 +37,7 @@ function LangSwitch({ path }: { path: string }) {
   if (!other) return null;
   const de = langOf(path) === 'de';
   return (
-    <div className="flex items-center rounded-full border border-white/10 p-0.5 font-mono text-[11px] uppercase tracking-[0.1em]" role="group" aria-label="Language">
+    <div className="flex items-center rounded-full border border-white/10 p-0.5 text-sm font-medium" role="group" aria-label="Language">
       {de ? (
         <Link to={other} hrefLang="en" lang="en" className="rounded-full px-2.5 py-1.5 text-fg-2 hover:text-fg">
           EN
@@ -154,7 +154,7 @@ export function SiteHeader() {
               style={{ transitionDelay: `${i * 30}ms` }}
             >
               {n.label}
-              <span className="font-mono text-xs text-fg-3">0{i + 1}</span>
+              <span className="text-sm tabular-nums text-fg-3">0{i + 1}</span>
             </NavLink>
           ))}
           <Link to={de ? '/de' : '/our-apps'} className="btn-primary mt-3 w-full">

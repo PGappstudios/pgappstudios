@@ -95,7 +95,7 @@ async function main() {
 
   // Preload the two faces visible above the fold.
   const assets = await fs.readdir(path.join(DIST, 'assets'));
-  const fonts = assets.filter((f) => /^geist-latin-wght-normal.*\.woff2$|^instrument-serif-latin-400-italic.*\.woff2$/.test(f));
+  const fonts = assets.filter((f) => /^(bricolage-grotesque|hanken-grotesk)-latin-wght-normal.*\.woff2$/.test(f));
   const fontLinks = fonts.map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`).join('\n    ');
   const base = template.replace('</head>', `    ${fontLinks}\n  </head>`);
 

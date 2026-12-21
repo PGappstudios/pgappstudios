@@ -60,11 +60,11 @@ function Page({ app }: { app: HealthApp }) {
           <div className="flex justify-center">
             <Breadcrumbs items={crumbs} />
           </div>
-          <HealthIcon app={app} size={104} className="mx-auto mt-10 animate-float shadow-[0_0_0_1px_rgba(255,255,255,0.1),0_24px_60px_-14px_rgba(205,189,246,0.55)]" />
+          <HealthIcon app={app} size={104} className="mx-auto mt-10 animate-float shadow-[0_0_0_1px_rgba(255,255,255,0.1),0_24px_60px_-14px_rgba(158,217,209,0.55)]" />
           <h1 className="mx-auto mt-8 max-w-3xl text-display-md font-semibold sm:text-display-lg">
             <Words text={app.name} now />
           </h1>
-          <p className="mx-auto mt-4 max-w-xl animate-fade-up font-serif text-2xl italic text-calm [animation-delay:200ms]">{app.tagline}</p>
+          <p className="mx-auto mt-4 max-w-xl animate-fade-up font-display text-2xl font-bold text-calm [animation-delay:200ms]">{app.tagline}</p>
           <div className="mt-9 flex animate-fade-up flex-wrap justify-center gap-3 [animation-delay:350ms]">
             <StoreButton href={app.appStoreUrl} app={app.name} size="lg" />
             {app.playStoreUrl && <StoreButton href={app.playStoreUrl} kind="play" app={app.name} size="lg" />}
@@ -128,7 +128,7 @@ function Page({ app }: { app: HealthApp }) {
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {articles.map((a) => (
               <Link key={a.slug} to={`/health/guides/${a.slug}`} className="spot group p-7">
-                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">{a.readingMinutes} min read</p>
+                <p className="text-sm font-medium text-fg-3">{a.readingMinutes} min read</p>
                 <h3 className="mt-3 text-xl font-semibold tracking-[-0.02em] group-hover:text-calm">{a.title}</h3>
                 <p className="mt-2 text-[15px] text-fg-2">{a.excerpt}</p>
               </Link>

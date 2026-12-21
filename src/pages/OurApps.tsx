@@ -53,8 +53,8 @@ const OurApps = () => {
 
   return (
     <>
-      <section className="relative overflow-hidden pb-12 pt-36 sm:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(60%_60%_at_50%_0%,rgba(167,139,250,0.18),transparent)]" />
+      <section className="relative pb-12 pt-36 sm:pt-44">
+        <div aria-hidden className="page-sky" />
         <div className="container">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-6 max-w-4xl text-display-lg font-semibold">
@@ -109,7 +109,7 @@ const OurApps = () => {
 
       {query ? (
         <section className="container pb-24" aria-live="polite">
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-fg-3">
+          <p className="text-sm font-medium text-fg-3">
             {results.length} {results.length === 1 ? 'result' : 'results'} for “{q.trim()}”
           </p>
           {results.length ? (
@@ -131,7 +131,7 @@ const OurApps = () => {
             <section key={g.id} id={g.id} className="container scroll-mt-40 pb-20 sm:pb-24">
               <div className="flex flex-wrap items-end justify-between gap-4 border-t border-white/[0.07] pt-10">
                 <div>
-                  <p className="font-mono text-[11px] uppercase tracking-[0.16em]" style={{ color: g.accent }}>
+                  <p className="text-sm font-medium" style={{ color: g.accent }}>
                     {apps.length} apps
                   </p>
                   <h2 className="mt-3 text-display-sm font-semibold">{g.label}</h2>
@@ -154,7 +154,7 @@ const OurApps = () => {
       {!query && group === 'all' && (
         <section id="websites" className="container scroll-mt-40 pb-12">
           <div className="border-t border-white/[0.07] pt-10">
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">Websites</p>
+            <p className="text-sm font-medium text-fg-3">Websites</p>
             <h2 className="mt-3 text-display-sm font-semibold">Our websites</h2>
             <p className="mt-2 max-w-xl text-fg-2">Websites we run: companion sites for our apps, plus standalone guides and recipes.</p>
           </div>

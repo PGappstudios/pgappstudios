@@ -121,7 +121,7 @@ const HealthHub = () => {
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {latest.map((g, i) => (
               <Link key={g.slug} to={`/health/guides/${g.slug}`} className="spot group p-7" data-reveal style={{ ['--d' as string]: i }}>
-                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">
+                <p className="text-sm font-medium text-fg-3">
                   {formatDate(g.publishedDate)} · {g.readingMinutes} min read
                 </p>
                 <h3 className="mt-3 text-xl font-semibold tracking-[-0.02em] transition-colors group-hover:text-calm">{g.title}</h3>

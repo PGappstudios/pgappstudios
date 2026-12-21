@@ -37,7 +37,7 @@ export function ReadingProgress({ target }: { target: string }) {
   return (
     <div aria-hidden className="fixed inset-x-0 top-0 z-[60] h-[3px]">
       <div
-        className="h-full origin-left bg-gradient-to-r from-brand-violet via-brand-pink to-brand-peach"
+        className="h-full origin-left bg-brand"
         style={{ transform: `scaleX(${p})` }}
       />
     </div>
@@ -66,7 +66,7 @@ export function Toc({ items, className }: { items: TocItem[]; className?: string
   if (h2.length < 2) return null;
   return (
     <nav aria-label="On this page" className={className}>
-      <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">On this page</p>
+      <p className="text-sm font-medium text-fg-3">On this page</p>
       <ol className="mt-4 space-y-1 border-l border-white/10">
         {h2.map((t) => (
           <li key={t.id}>
@@ -97,7 +97,7 @@ export function AppPromo({ app, compact }: { app: App; compact?: boolean }) {
       <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-[radial-gradient(closest-side,rgb(var(--glow)/0.25),transparent)]" />
       <AppIcon app={app} size={compact ? 56 : 64} />
       <div className="relative min-w-0 flex-1">
-        <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-fg-3">The app for this</p>
+        <p className="text-sm font-medium text-fg-3">The app for this</p>
         <p className="mt-1 text-lg font-semibold leading-snug text-fg">{shortName(app)}</p>
         <p className="mt-1 text-[14.5px] leading-snug text-fg-2">{app.tagline}</p>
         <div className={cn('mt-4 flex flex-wrap items-center gap-3', compact && 'flex-col items-start')}>
