@@ -13,7 +13,7 @@ const NotFound = () => {
   return (
     <section className="relative overflow-hidden pb-24 pt-40 sm:pt-48">
       <div className="container text-center">
-        <p className="font-serif text-[clamp(6rem,20vw,14rem)] italic leading-none text-gradient">404</p>
+        <p className="font-display text-[clamp(6rem,20vw,14rem)] font-bold leading-none text-gradient">404</p>
         <h1 className="mt-4 text-display-sm font-semibold">This page wandered off.</h1>
         <p className="mx-auto mt-4 max-w-md text-lg text-fg-2">It may have moved, or the link was mistyped. One of these might be what you were after.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">

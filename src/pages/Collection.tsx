@@ -52,7 +52,8 @@ function CollectionPage({ c }: { c: C }) {
 
   return (
     <>
-      <section className="page-top relative overflow-hidden pb-14 pt-36 sm:pt-44">
+      <section className="relative pb-14 pt-36 sm:pt-44">
+        <div aria-hidden className="page-sky" />
         <div className="container">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-6 max-w-5xl text-display-lg font-semibold">

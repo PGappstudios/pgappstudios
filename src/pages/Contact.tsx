@@ -33,8 +33,8 @@ const Contact = () => {
 
   return (
     <>
-      <section className="relative overflow-hidden pb-12 pt-36 sm:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(60%_60%_at_50%_0%,rgba(167,139,250,0.16),transparent)]" />
+      <section className="relative pb-12 pt-36 sm:pt-44">
+        <div aria-hidden className="page-sky" />
         <div className="container">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-6 max-w-4xl text-display-lg font-semibold">
@@ -56,7 +56,7 @@ const Contact = () => {
             <ArrowUpRight size={22} className="text-fg-2 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
           </div>
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">Email</p>
+            <p className="text-sm font-medium text-fg-3">Email</p>
             <p className="mt-3 break-all text-2xl font-semibold tracking-[-0.02em] sm:text-4xl">pgmetastudios@gmail.com</p>
             <p className="mt-3 text-fg-2">Algarve, Portugal</p>
           </div>
@@ -64,7 +64,7 @@ const Contact = () => {
 
         <div className="grid gap-4">
           <div className="surface p-6" data-reveal style={{ ['--d' as string]: 1 }}>
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-fg-3">Follow along</p>
+            <p className="text-sm font-medium text-fg-3">Follow along</p>
             <div className="mt-4 grid grid-cols-3 gap-2">
               {SOCIALS.map(({ href, label, Icon }) => (
                 <a

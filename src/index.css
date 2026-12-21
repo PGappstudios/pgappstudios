@@ -15,13 +15,12 @@
 @layer base {
   :root {
     color-scheme: dark;
-    --glow: 196 181 253; /* default card glow, overridden per app */
+    --glow: 255 180 84; /* default card glow, overridden per app */
     --header-h: 76px;
   }
 
   html {
     @apply bg-ink-950 text-fg antialiased;
-    font-feature-settings: "ss01", "ss02", "cv11";
     text-rendering: optimizeLegibility;
     -webkit-tap-highlight-color: transparent;
     scroll-padding-top: calc(var(--header-h) + 16px);
@@ -33,12 +32,12 @@
   }
 
   ::selection {
-    background: rgba(196, 181, 253, 0.35);
-    color: #fff;
+    background: #ffb454;
+    color: #06101a;
   }
 
   :focus-visible {
-    outline: 2px solid #c4b5fd;
+    outline: 2px solid #ffb454;
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -48,9 +47,9 @@
   }
 
   h1, h2, h3, h4 {
-    @apply font-sans text-fg;
-    font-weight: 600;
-    letter-spacing: -0.025em;
+    @apply font-display text-fg;
+    font-weight: 700;
+    letter-spacing: -0.02em;
     text-wrap: balance;
   }
 
@@ -64,37 +63,14 @@
 /* ------------------------------------------------------------------ */
 
 @layer components {
-  /* Small mono label above headings */
+  /* Small label above headings: plain words, no code look */
   .eyebrow {
-    @apply inline-flex items-center gap-2 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-fg-2;
-  }
-  .eyebrow::before {
-    content: "";
-    @apply inline-block h-1.5 w-1.5 rounded-full;
-    background: rgb(var(--glow));
-    box-shadow: 0 0 12px rgb(var(--glow));
+    @apply inline-flex items-center gap-2 text-[15px] font-semibold text-brand;
   }
 
-  .text-gradient {
-    background: linear-gradient(92deg, #c4b5fd 0%, #f0abfc 45%, #fdba74 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    /* The gradient is only painted inside the element's box. Display
-       headlines use a tight line-height, so letters that hang below the line
-       (y, p, g) and italic overhangs would be cut off. Grow the painted box
-       without moving anything. */
-    padding: 0.06em 0.1em 0.22em;
-    margin: -0.06em -0.1em -0.22em;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
-  }
-
-  /* The editorial accent: an italic serif word inside a sans headline */
-  .serif-accent {
-    @apply font-serif font-normal italic;
-    letter-spacing: -0.01em;
-  }
+  /* The accent in a headline: one phrase in sunlight. */
+  .text-gradient { @apply text-brand; }
+  .serif-accent { @apply font-display; }
 
   .text-balance { text-wrap: balance; }
 
@@ -105,11 +81,12 @@
   .btn:active { transform: scale(0.97); }
 
   .btn-primary {
-    @apply btn bg-fg text-ink-950;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -8px rgba(196, 181, 253, 0.45);
+    @apply btn bg-brand font-semibold text-ink-950;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 26px -12px rgba(255, 180, 84, 0.7);
   }
   .btn-primary:hover {
-    box-shadow: inset 0 1px 0 #fff, 0 0 0 4px rgba(196, 181, 253, 0.22), 0 14px 40px -10px rgba(240, 171, 252, 0.6);
+    background-color: #ffc678;
+    box-shadow: 0 0 0 5px rgba(255, 180, 84, 0.22), 0 16px 40px -12px rgba(255, 138, 91, 0.75);
     transform: translateY(-1px);
   }
 
@@ -191,7 +168,7 @@
     inset: -1px;
     border-radius: inherit;
     padding: 1px;
-    background: conic-gradient(from var(--angle), transparent 0deg, rgba(var(--glow), 0.9) 60deg, rgba(240, 171, 252, 0.7) 120deg, transparent 180deg, transparent 360deg);
+    background: conic-gradient(from var(--angle), transparent 0deg, rgba(var(--glow), 0.9) 60deg, rgba(255, 180, 84, 0.8) 120deg, transparent 180deg, transparent 360deg);
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
@@ -356,12 +333,112 @@
 }
 
 /* ------------------------------------------------------------------ */
+/*  Home: a day on the coast (components/home/Day.tsx)                 */
+/* ------------------------------------------------------------------ */
+
+.day { overflow-x: clip; }
+.day-sky { opacity: 0; transition: opacity 0.9s ease; }
+.day-sky[data-ready] { opacity: 1; }
+
+/* Text sits on a moving sky: a soft shade keeps it readable at any hour. */
+.day-text { position: relative; isolation: isolate; }
+.day-scene .day-text::before {
+  content: "";
+  position: absolute;
+  inset: -5% -9%;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 80px;
+  background: linear-gradient(180deg, rgba(4, 22, 40, 0.3), rgba(4, 22, 40, 0.64));
+  filter: blur(56px);
+}
+
+/* --p runs from 1 (one screen below) through 0 (centred) to -1. */
+.day-shots { --p: 0; padding: 0 3% 6% 0; }
+.day-scene .day-shots { --p: inherit; }
+.day-front {
+  position: relative;
+  z-index: 1;
+  width: 66%;
+  transform: translate3d(0, calc(var(--p, 0) * 70px), 0) rotate(calc(-3deg + var(--p, 0) * 7deg));
+}
+.day-back {
+  position: absolute;
+  right: 0;
+  top: 9%;
+  width: 56%;
+  transform: translate3d(0, calc(var(--p, 0) * 210px), 0) rotate(calc(6deg - var(--p, 0) * 9deg));
+}
+@media (prefers-reduced-motion: reduce) {
+  .day-front { transform: rotate(-3deg); }
+  .day-back { transform: rotate(6deg); }
+}
+
+.day-sunrise {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  height: 150px;
+  width: 150px;
+  border-radius: 99px;
+  background: #ffd79a;
+  box-shadow: 0 0 80px 30px rgba(255, 190, 110, 0.65), 0 0 260px 120px rgba(255, 160, 84, 0.45);
+  transform: translate(-50%, 50%);
+}
+
+.day-rail { background: linear-gradient(0deg, rgba(4, 14, 26, 0.72), transparent); }
+.day-tick {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  height: 32px;
+  width: 28px;
+  place-items: center;
+  transform: translate(-50%, -50%);
+}
+.day-tick::before {
+  content: "";
+  height: 9px;
+  width: 9px;
+  border-radius: 99px;
+  background: #fbf7ef;
+  transition: transform 0.3s;
+}
+.day-tick:hover::before { transform: scale(1.7); }
+.day-marker {
+  position: absolute;
+  top: 50%;
+  height: 22px;
+  width: 22px;
+  border-radius: 99px;
+  background: #ffb454;
+  box-shadow: 0 0 0 5px rgba(255, 180, 84, 0.28), 0 0 26px rgba(255, 180, 84, 0.9);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* Inner pages open under the same dusk sky */
+.page-sky {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 560px;
+  max-height: 100%;
+  z-index: -10;
+  pointer-events: none;
+  background:
+    radial-gradient(44% 46% at 80% 78%, rgba(255, 160, 84, 0.3), transparent),
+    linear-gradient(180deg, #113253 0%, #0c2138 60%, #0a1826 100%);
+  -webkit-mask-image: linear-gradient(#000 45%, transparent);
+  mask-image: linear-gradient(#000 45%, transparent);
+}
+
+/* ------------------------------------------------------------------ */
 /*  Long-form reading (blog posts, health guides)                      */
 /* ------------------------------------------------------------------ */
 
 .prose-pg {
   @apply max-w-prose text-[1.0625rem] leading-[1.8] sm:text-[1.125rem];
-  color: #d8d6e2;
+  color: #d3dbe1;
 }
 .prose-pg > * + * { margin-top: 1.25em; }
 .prose-pg h2 {
@@ -395,12 +472,12 @@
   width: 6px;
   height: 6px;
   border-radius: 99px;
-  background: linear-gradient(135deg, #c4b5fd, #f0abfc);
+  background: #ffb454;
 }
 .prose-pg ol { list-style: decimal; }
-.prose-pg ol > li::marker { @apply font-mono text-sm text-fg-3; }
+.prose-pg ol > li::marker { @apply text-sm font-semibold tabular-nums text-brand; }
 .prose-pg blockquote {
-  @apply my-10 border-l-2 border-brand/60 pl-6 font-serif text-[1.5rem] italic leading-snug text-fg sm:text-[1.75rem];
+  @apply my-10 border-l-2 border-brand/60 pl-6 font-display text-[1.5rem] font-semibold leading-snug text-fg sm:text-[1.75rem];
 }
 .prose-pg blockquote p { margin: 0; }
 .prose-pg code {

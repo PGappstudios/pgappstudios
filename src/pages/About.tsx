@@ -44,8 +44,8 @@ const About = () => {
 
   return (
     <>
-      <section className="relative overflow-hidden pb-16 pt-36 sm:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[560px] bg-[radial-gradient(60%_60%_at_70%_0%,rgba(253,186,116,0.12),transparent)]" />
+      <section className="relative pb-16 pt-36 sm:pt-44">
+        <div aria-hidden className="page-sky" />
         <div className="container">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-6 max-w-5xl text-display-lg font-semibold">
@@ -68,7 +68,7 @@ const About = () => {
             />
             <figcaption className="px-6 pb-6 pt-2 sm:absolute sm:inset-x-0 sm:bottom-0 sm:bg-gradient-to-t sm:from-ink-950 sm:via-ink-950/80 sm:to-transparent sm:pt-20">
               <p className="text-2xl font-semibold tracking-[-0.03em] text-fg">
-                Turning ideas into <span className="font-serif font-normal italic text-gradient">everyday apps.</span>
+                Turning ideas into <span className="text-gradient">everyday apps.</span>
               </p>
               <p className="mt-2 text-sm text-fg-2">Pedro Gregório, founder · Made in the Algarve</p>
             </figcaption>

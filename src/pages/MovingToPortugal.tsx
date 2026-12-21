@@ -64,8 +64,8 @@ const MovingToPortugal = () => {
 
   return (
     <>
-      <section className="relative overflow-hidden pb-14 pt-36 sm:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[560px] bg-[radial-gradient(60%_60%_at_40%_0%,rgba(248,113,113,0.16),transparent)]" />
+      <section className="relative pb-14 pt-36 sm:pt-44">
+        <div aria-hidden className="page-sky" />
         <div className="container">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-6 max-w-5xl text-display-lg font-semibold">
@@ -83,7 +83,7 @@ const MovingToPortugal = () => {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {COUNTRIES.map((c, i) => (
             <Link key={c.code} to={`/blog/${c.slug}`} className="spot group flex flex-col p-7" data-reveal style={{ ['--d' as string]: i }}>
-              <span className="font-mono text-4xl font-medium tracking-[-0.04em] text-fg">{c.code}</span>
+              <span className="font-display text-4xl font-bold text-fg">{c.code}</span>
               <h2 className="mt-6 text-xl font-semibold tracking-[-0.02em]">Moving {c.short.replace("From", "from")}</h2>
               <p className="mt-2 text-[15px] leading-relaxed text-fg-2">{c.line}</p>
               <span className="btn-link mt-auto pt-6 text-sm">
@@ -105,7 +105,7 @@ const MovingToPortugal = () => {
                 <th className="px-5 py-4 font-medium text-fg-3"> </th>
                 {COUNTRIES.map((c) => (
                   <th key={c.code} className="px-5 py-4 font-semibold text-fg">
-                    <span className="font-mono text-xs text-fg-3">{c.code}</span> {c.name.replace('the ', '')}
+                    <span className="text-sm tabular-nums text-fg-3">{c.code}</span> {c.name.replace('the ', '')}
                   </th>
                 ))}
               </tr>
@@ -135,7 +135,7 @@ const MovingToPortugal = () => {
           {STEPS.map((s, i) => (
             <li key={s.t}>
               <Link to={s.href} className="spot group flex items-start gap-5 p-6" data-reveal style={{ ['--d' as string]: i }}>
-                <span className="font-serif text-4xl italic leading-none text-gradient">{i + 1}</span>
+                <span className="font-display text-4xl font-bold leading-none text-gradient">{i + 1}</span>
                 <span className="flex-1">
                   <span className="block text-lg font-semibold text-fg">{s.t}</span>
                   <span className="mt-1 block text-[15px] text-fg-2">{s.d}</span>

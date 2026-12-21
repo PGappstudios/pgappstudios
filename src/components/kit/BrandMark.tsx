@@ -9,7 +9,7 @@ export function BrandMark({ size, className, alt = '' }: { size: number; classNa
       width={size}
       height={size}
       decoding="async"
-      className={cn('shrink-0 rounded-[30%] object-cover shadow-[0_0_0_1px_rgba(255,255,255,0.14),0_6px_20px_-6px_rgba(165,180,252,0.7)]', className)}
+      className={cn('shrink-0 rounded-[30%] object-cover shadow-[0_0_0_1px_rgba(255,255,255,0.14),0_6px_20px_-6px_rgba(255,170,84,0.45)]', className)}
       style={{ width: size, height: size }}
     />
   );

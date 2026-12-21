@@ -82,7 +82,7 @@ export function PostCard({ post, index = 0, compact }: { post: PostMeta; index?:
       style={{ ['--d' as string]: index % 6 }}
     >
       <PostCover post={post} className="aspect-[16/10]" />
-      <div className="mt-5 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.14em] text-fg-3">
+      <div className="mt-5 flex items-center gap-3 text-sm font-medium text-fg-3">
         <time dateTime={post.date}>{formatDate(post.date)}</time>
         <span aria-hidden>·</span>
         <span>{post.readTime} min read</span>

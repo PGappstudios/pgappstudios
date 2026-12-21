@@ -11,9 +11,9 @@ import { cn } from '@/lib/utils';
  */
 export function HealthFrame({ children }: { children: React.ReactNode }) {
   return (
-    <div className="relative isolate" style={{ ['--glow' as string]: '205 189 246' }}>
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[720px] bg-[radial-gradient(70%_60%_at_50%_0%,rgba(205,189,246,0.16),transparent)]" />
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-[420px] -z-10 h-[600px] bg-[radial-gradient(50%_50%_at_80%_20%,rgba(167,215,197,0.07),transparent)]" />
+    <div className="relative isolate" style={{ ['--glow' as string]: '158 217 209' }}>
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[720px] bg-[radial-gradient(70%_60%_at_50%_0%,rgba(158,217,209,0.16),transparent)]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-[420px] -z-10 h-[600px] bg-[radial-gradient(50%_50%_at_70%_50%,rgba(242,206,148,0.07),transparent)]" />
       {children}
       <div className="container pb-8 pt-16">
         <SupportNotice />
@@ -26,7 +26,7 @@ export function HealthFrame({ children }: { children: React.ReactNode }) {
 export function SupportNotice({ className }: { className?: string }) {
   return (
     <aside role="note" className={cn('mx-auto flex max-w-3xl gap-4 rounded-3xl border border-calm/20 bg-calm/[0.06] p-6 text-[15px] leading-relaxed text-fg-2', className)}>
-      <span aria-hidden className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-calm shadow-[0_0_14px_rgba(205,189,246,0.9)]" />
+      <span aria-hidden className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-calm shadow-[0_0_14px_rgba(158,217,209,0.9)]" />
       <p>
         {SUPPORT_NOTICE}{' '}
         <a href={SUPPORT_LINK.href} target="_blank" rel="noopener" className="font-medium text-fg underline decoration-calm/60 underline-offset-4 hover:decoration-calm">

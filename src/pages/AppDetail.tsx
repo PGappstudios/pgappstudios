@@ -169,7 +169,7 @@ function AppPage({ app, lang }: { app: App; lang: Lang }) {
               <Words text={app.title} now />
             </h1>
             {app.tagline && (
-              <p className="mt-5 animate-fade-up font-serif text-2xl italic leading-snug text-fg [animation-delay:250ms] sm:text-3xl">
+              <p className="mt-5 animate-fade-up font-display text-2xl font-bold leading-snug text-fg [animation-delay:250ms] sm:text-3xl">
                 {app.tagline}
               </p>
             )}
@@ -188,7 +188,7 @@ function AppPage({ app, lang }: { app: App; lang: Lang }) {
             <div className="mt-7 flex animate-fade-up flex-wrap items-center gap-x-5 gap-y-2 text-sm text-fg-2 [animation-delay:550ms]">
               {showRating && (
                 <span className="flex items-center gap-2">
-                  <span className="flex text-[#FDBA74]">
+                  <span className="flex text-[#FFB454]">
                     {[0, 1, 2, 3, 4].map((i) => (
                       <Star key={i} size={14} />
                     ))}
@@ -217,7 +217,7 @@ function AppPage({ app, lang }: { app: App; lang: Lang }) {
       {notice && (
         <div className="container -mt-4 pb-6">
           <p className="mx-auto flex max-w-3xl items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 text-sm leading-relaxed text-fg-2">
-            <span aria-hidden className="mt-0.5 font-mono text-xs uppercase text-fg-3">{t.note}</span>
+            <span aria-hidden className="mt-0.5 text-sm font-semibold text-fg-3">{t.note}</span>
             {notice}
           </p>
         </div>
@@ -455,7 +455,7 @@ function FeatureStory({ app, shots, lang }: { app: App; shots: string[]; lang: L
                 data-active={shots.length > 0 && i === active}
                 className="spot p-7 transition-colors duration-500 data-[active=true]:lg:border-white/20 data-[active=true]:lg:bg-white/[0.05] lg:min-h-[180px]"
               >
-                <p className="font-mono text-xs text-fg-3">{String(i + 1).padStart(2, '0')}</p>
+                <p className="text-sm tabular-nums text-fg-3">{String(i + 1).padStart(2, '0')}</p>
                 <h3 className="mt-3 text-xl font-semibold tracking-[-0.02em]">{f.title}</h3>
                 <p className="mt-2 leading-relaxed text-fg-2">{f.text}</p>
               </div>
