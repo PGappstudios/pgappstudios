@@ -18,7 +18,7 @@ tags:
   - Kids
   - Learning
   - Screen Time
-featured: false
+featured: true
 metaDescription: >-
   Toddler learning games by age: what works for 1, 2, 3 and 4 year olds, what to
   skip, how to spot a truly educational game and keep screen time calm.

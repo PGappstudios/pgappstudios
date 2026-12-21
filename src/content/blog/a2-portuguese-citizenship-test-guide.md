@@ -1,12 +1,11 @@
 ---
-seoTitle: 'How to Pass the A2 Portuguese Citizenship Test'
+seoTitle: 'CIPLE A2 Exam: Format, Fee and Pass Mark for Citizenship'
 slug: a2-portuguese-citizenship-test-guide
 title: How to Pass the A2 Portuguese Citizenship Test (CIPLE)
 excerpt: >-
-  What the CIPLE A2 exam involves, how it is structured, and a realistic plan to
-  prepare for the Portuguese language test for citizenship.
+  The CIPLE A2 exam in plain English: the three parts, how long each one lasts, what they count for, the pass mark, the fee and a realistic plan to prepare.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2025-09-23'
 readTime: 8
 category: Language
@@ -18,14 +17,15 @@ tags:
   - Portugal
 featured: false
 metaDescription: >-
-  A practical guide to passing the CIPLE A2 Portuguese citizenship test: exam
-  sections, scoring, a preparation plan, and a realistic study timeline.
+  CIPLE A2, the Portuguese exam most people use for citizenship: parts, minutes, weights, 55% pass mark, fee, the new 2027 knowledge test and a study plan.
 metaKeywords: >-
   ciple a2, portuguese citizenship test, a2 portuguese exam, ciple exam,
   portuguese language test citizenship, how to pass ciple, portugal citizenship
   language
 ---
 If you are on the path to Portuguese citizenship, you will almost certainly need to prove your Portuguese at the A2 level, and for most people that means the CIPLE exam. It sounds intimidating, but A2 is an achievable level, and the exam is predictable once you understand its shape. This guide walks you through what the test is, how it is structured, and how to prepare without panic.
+
+**In short:** CIPLE takes about two hours. Reading and writing count for 45%, listening for 30% and speaking for 25%. You pass with **55% overall**. CAPLE, the University of Lisbon centre that runs it, lists the fee at €100.
 
 One important note up front: immigration and citizenship requirements change, and details can be updated. Treat this as general guidance and always confirm the current rules, exam format, and accepted certificates with official Portuguese sources before you rely on anything here.
 
@@ -43,16 +43,38 @@ This is a reachable target for a motivated adult in several months of steady stu
 
 ## How the Exam Is Structured
 
-CIPLE is built around the four language skills, usually grouped into components. The exact weighting and timing can change, so verify current details, but the shape is generally as follows.
+CIPLE tests four skills in three parts. This is the format published by CAPLE:
 
-| Component | What it tests | Rough form |
-|-----------|---------------|-----------|
-| Reading comprehension | Understanding short texts | Signs, notices, short passages with questions |
-| Writing production | Producing simple written Portuguese | Filling forms, short messages, simple texts |
-| Listening comprehension | Understanding spoken Portuguese | Short audio clips with questions |
-| Speaking | Interacting and speaking aloud | A short spoken interview with an examiner |
+| Part | Time | Counts for |
+|------|------|-----------|
+| Reading and writing | 1 hour 15 minutes | 45% |
+| Listening | 30 minutes | 30% |
+| Speaking, in pairs | about 15 minutes | 25% |
 
-Reading and writing are often assessed together in one paper, and listening and speaking form the oral side. The overall grade combines your performance across these, so a weak spot in one area can be balanced by strength in another. You do not need to be perfect anywhere.
+Your result is one overall grade:
+
+| Overall score | Grade |
+|---------------|-------|
+| 85 to 100% | Muito Bom (very good) |
+| 70 to 84% | Bom (good) |
+| 55 to 69% | Suficiente (pass) |
+| Below 55% | Not a pass |
+
+Because the parts add up, a weak spot in one can be balanced by strength in another. Listening alone is worth almost a third, which is why training your ear pays off.
+
+## Fee, Dates and Where to Register
+
+- **Fee:** CAPLE's own page lists €100. Some exam centres still show €95, so check the price where you register.
+- **Dates:** in 2026 the international sessions were on 14 May, 16 July and 5 November, and registration closed two to three weeks before each one. We had not seen the 2027 calendar on 21 December 2026.
+- **Where:** you register through CAPLE and choose an approved centre, in Portugal or abroad. Places run out, so book early.
+
+## Is CIPLE All You Need for Citizenship?
+
+No. The language certificate is one condition among several. Under the nationality law in force since 19 May 2026, most people need ten years of legal residence, or seven for citizens of the EU and of Portuguese-speaking countries. 
+
+There is also a **new knowledge requirement**, separate from the CIPLE. Decree-Law 234/2026 was published on 18 December 2026 and applies from 1 January 2027. It covers two areas: culture, history and national symbols, and then rights, duties and how the state works. Public schools will certify it, and the Camões institute abroad. The format, dates and fees had not been published on 21 December 2026, so be careful with anyone already selling a course for it.
+
+Confirm the current rules with official sources before you apply.
 
 ## What Each Section Really Asks
 
@@ -66,7 +88,7 @@ The writing is simple and functional. Expect to complete a form with personal de
 
 ### Listening
 
-You will hear short audio in European Portuguese and answer questions about it. This is where people trained on Brazilian material struggle, because the accent, the reduced vowels, and the sh sounds are different. Practicing with European audio is essential here.
+You will hear short audio in European Portuguese and answer questions about it. This is where people trained on Brazilian material struggle (see [how the two varieties differ](/blog/european-vs-brazilian-portuguese-differences)), because the accent, the reduced vowels, and the sh sounds are different. Practicing with European audio is essential here.
 
 ### Speaking
 
@@ -106,6 +128,14 @@ CIPLE is the A2-level certificate of Portuguese as a foreign language, commonly 
 
 Reading, writing, listening and speaking at a basic level: everyday situations, simple past and future, and short conversations.
 
+### What score do you need to pass the CIPLE?
+
+55% overall. Reading and writing count for 45%, listening for 30% and speaking for 25%.
+
+### How much does the CIPLE exam cost?
+
+CAPLE lists €100. Some centres show €95, so check with the centre where you register.
+
 ### How long does it take to prepare?
 
 Many learners need several months of regular study from zero. If you already know some Portuguese, a few focused weeks of exam practice can be enough.
@@ -114,7 +144,13 @@ Many learners need several months of regular study from zero. If you already kno
 
 Yes. Preparing with European Portuguese materials makes the listening and vocabulary much easier.
 
+## Sources
+
+- [CAPLE, University of Lisbon: CIPLE exam](https://caple.letras.ulisboa.pt/exame/2/ciple)
+- [Exam calendar 2026, ESSCVP exam centre](https://esscvpaltotamega.pt/caple/calendario-de-exames)
+
 ## Keep reading
 
 - [How to learn European Portuguese in 2026](/blog/learn-european-portuguese-beginners-guide)
+- [European Portuguese pronunciation, for the listening part](/blog/european-portuguese-pronunciation-guide)
 - [Moving to Portugal hub](/moving-to-portugal)

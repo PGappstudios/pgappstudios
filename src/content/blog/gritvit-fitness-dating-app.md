@@ -20,7 +20,7 @@ tags:
 featured: false
 metaDescription: >-
   GritVit is a gym tracker and fitness dating app for people who actually
-  train: log 4 workouts, then match, with a Fitness Score and a Trust Level. Training is free.
+  train: log 4 workouts, then match. Training is free.
 metaKeywords: >-
   fitness dating app, dating app for gym goers, dating app for athletes,
   dating app for runners, active singles app, gritvit

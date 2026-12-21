@@ -36,7 +36,7 @@ A quick but important note: immigration rules change often, and the details belo
 The reasons repeat again and again:
 
 - **Safety.** Portugal consistently ranks among the safest countries in the world.
-- **Cost of living.** Outside central Lisbon and Porto, your money often stretches further than in a major US city — though the gap has narrowed in recent years.
+- **Cost of living.** Outside central Lisbon and Porto, your money often stretches further than in a major US city, though the gap has narrowed. See [real rents by city](/blog/cost-of-living-portugal-2026).
 - **Healthcare.** Portugal has a public health system, and private care is comparatively affordable.
 - **Lifestyle.** Walkable towns, great food, mild weather, and a slower rhythm.
 - **EU access.** Residency in Portugal opens up travel across the Schengen area.
@@ -55,7 +55,7 @@ The **D7** is designed for people who can support themselves with stable, passiv
 
 The **D8** (the digital nomad visa) suits people who work remotely for companies or clients outside Portugal. It typically requires a higher monthly income than the D7 — often stated as around four times the Portuguese minimum wage — again, confirm the exact figure at application time.
 
-We have a dedicated comparison if you want to go deeper on choosing between them.
+If you can't decide, our [D7 vs D8 vs D2 visa comparison](/blog/portugal-d7-vs-d8-visa-guide) has the income figures for 2026 and 2027 and a simple way to choose.
 
 ## The paperwork, roughly in order
 
@@ -63,7 +63,7 @@ The exact sequence varies, but this is the general flow most people follow.
 
 ### 1. Get your NIF
 
-The **NIF** (Número de Identificação Fiscal) is your Portuguese tax number, and almost nothing happens without it. You need it to open a bank account, sign a lease, and set up utilities. You can get one in person at Finanças, or through a lawyer or fiscal representative before you even arrive.
+The **NIF** (Número de Identificação Fiscal) is your Portuguese tax number, and almost nothing happens without it. You need it to open a bank account, sign a lease, and set up utilities. You can get one in person at Finanças, or through a lawyer with your power of attorney before you even arrive. Our [NIF guide](/blog/how-to-get-nif-portugal) lists the documents.
 
 ### 2. Open a Portuguese bank account
 
@@ -71,7 +71,7 @@ With a NIF you can open a local account, which you will use to show funds and pa
 
 ### 3. Sort out housing
 
-For most visa applications you need proof of accommodation in Portugal — a rental contract or property purchase. Many people rent for the first year before buying, so they can learn the neighbourhoods first.
+For most visa applications you need proof of accommodation in Portugal — a rental contract or property purchase. Many people rent for the first year before buying, so they can learn the neighbourhoods first. If you haven't picked a town yet, compare [the best places to live in Portugal](/blog/best-places-to-live-portugal-expats).
 
 ### 4. Apply for the visa at a consulate
 
@@ -79,7 +79,7 @@ You apply for the D7 or D8 at a Portuguese consulate covering your US region, wi
 
 ### 5. Attend your AIMA appointment
 
-Once in Portugal, you complete the process with **AIMA** (which replaced the old SEF) to receive your residence permit. Backlogs have been a real issue here, so patience and well-organised documents matter.
+Once in Portugal, you complete the process with **AIMA** (which replaced the old SEF) to receive your residence permit. Backlogs have been a real issue here, so patience and well-organised documents matter. Our [AIMA appointment guide](/blog/aima-appointment-guide-portugal) covers fees and what to bring.
 
 ### 6. Register for healthcare and other essentials
 
@@ -98,7 +98,7 @@ Do not expect it to be fast. Build in buffer time and keep copies of everything.
 
 ## The language piece — don't skip it
 
-You can technically get by in English in tourist-heavy areas, but real life in Portugal happens in Portuguese: the AIMA counter, the health centre, your lease, your neighbours, the tax office. And if you plan to pursue citizenship down the line, you will need to demonstrate Portuguese at the **A2 level** — a basic but real proficiency standard. The nationality law in force since 19 May 2026 asks for **ten years** of legal residence for most nationalities and **seven** for citizens of the EU and of Portuguese-speaking countries. Applications filed before that date follow the older rules.
+You can technically get by in English in tourist-heavy areas, but real life in Portugal happens in Portuguese: the AIMA counter, the health centre, your lease, your neighbours, the tax office. And if you plan to pursue citizenship down the line, you will need to demonstrate Portuguese at the [A2 level](/blog/a2-portuguese-citizenship-test-guide) — a basic but real proficiency standard. The nationality law in force since 19 May 2026 asks for **ten years** of legal residence for most nationalities and **seven** for citizens of the EU and of Portuguese-speaking countries. Applications filed before that date follow the older rules.
 
 Starting the language before you move gives you a huge head start. The catch is that you specifically need **European Portuguese**, not the Brazilian variety most apps default to — different accent, different vocabulary, different verb usage.
 

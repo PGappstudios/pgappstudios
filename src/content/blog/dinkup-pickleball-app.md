@@ -17,7 +17,7 @@ tags:
   - Tournaments
   - Community
   - Courts
-featured: true
+featured: false
 metaDescription: >-
   DinkUp is the pickleball app for finding open games and courts near you,
   running tournaments, climbing city rankings and connecting with players.

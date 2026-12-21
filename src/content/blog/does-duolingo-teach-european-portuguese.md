@@ -1,11 +1,12 @@
 ---
+seoTitle: 'Does Duolingo Have European Portuguese? The 2026 Answer'
 slug: does-duolingo-teach-european-portuguese
 title: Does Duolingo Teach European Portuguese?
 excerpt: >-
   The short answer is no, and here is what that means for anyone learning
   Portuguese for Portugal, plus what to use instead.
 author: PG App Studios
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-21'
 date: '2025-08-15'
 readTime: 6
 category: Language
@@ -17,9 +18,7 @@ tags:
   - Language Learning
 featured: false
 metaDescription: >-
-  Does Duolingo teach European Portuguese? No, its Portuguese course is
-  Brazilian only. Here is what that means for Portugal learners and what to use
-  instead.
+  No: in December 2026 Duolingo's Portuguese course is still Brazilian. See the words that differ in Portugal, and which apps do teach European Portuguese.
 metaKeywords: >-
   does duolingo teach european portuguese, duolingo portuguese brazilian or
   european, duolingo portugal, european portuguese app, duolingo portuguese
@@ -48,11 +47,25 @@ None of this is a knock on Duolingo. As a tool it is genuinely good at building 
 If your goal is Portugal, learning from Brazilian material creates real friction that shows up later, when it is harder to unlearn.
 
 - **The accent will not match.** European Portuguese reduces vowels and softens the final s into a sh sound. Train your ear on Brazilian audio and Lisbon speech will hit you like a wall.
-- **Some vocabulary will be wrong.** You will learn "trem" for train instead of "comboio," "onibus" for bus instead of "autocarro," "banheiro" for bathroom instead of "casa de banho." In Portugal these can cause blank stares or genuine misunderstanding.
-- **The grammar will steer you wrong.** Duolingo will teach you "estou fazendo" for I am doing, while Portugal uses "estou a fazer." It leans on "voce," while Portugal uses "tu" with its own conjugations you will never practice.
-- **The citizenship test uses European Portuguese.** If you are on the path to Portuguese citizenship, the A2 language exam is based on the Portugal variety. Brazilian training leaves you underprepared for the exact thing you need.
+- **Some vocabulary will be wrong.** You will learn "trem" for train instead of "comboio," "ônibus" for bus instead of "autocarro," "banheiro" for bathroom instead of "casa de banho." In Portugal these can cause blank stares or genuine misunderstanding.
+- **The grammar will steer you wrong.** Duolingo will teach you "estou fazendo" for I am doing, while Portugal uses "estou a fazer." It leans on "você," while Portugal uses "tu" with its own conjugations you will never practice.
+- **The citizenship test uses European Portuguese.** If you are on the path to Portuguese citizenship, the [A2 language exam](/blog/a2-portuguese-citizenship-test-guide) is based on the Portugal variety. Brazilian training leaves you underprepared for the exact thing you need.
 
 To be clear, a learner is not ruined by starting with Duolingo. Plenty of vocabulary and structure overlaps, and the habit-building is valuable. But you will spend energy later correcting accent and word choices that a Portugal-specific course would have taught you right the first time.
+
+### Brazilian vs European: words you would learn differently
+
+| English | Duolingo (Brazil) | Portugal |
+|---------|-------------------|----------|
+| train | trem | comboio |
+| bus | ônibus | autocarro |
+| bathroom | banheiro | casa de banho |
+| breakfast | café da manhã | pequeno-almoço |
+| mobile phone | celular | telemóvel |
+| ice cream | sorvete | gelado |
+| I am eating | estou comendo | estou a comer |
+
+There is a longer list in our guide to [European vs Brazilian Portuguese](/blog/european-vs-brazilian-portuguese-differences).
 
 ## What to Use Instead
 
@@ -70,7 +83,7 @@ Duolingo is a solid app, and if you are learning Portuguese for Brazil it is a p
 
 ### Is Duolingo Portuguese Brazilian or European?
 
-Its Portuguese course is based on Brazilian Portuguese, as explained above. That can change, so check the course description in the app.
+Brazilian. We checked again in December 2026 and found no European Portuguese course on Duolingo. That can change, so look at the course description in the app.
 
 ### Can I use Duolingo if I'm moving to Portugal?
 
@@ -82,5 +95,6 @@ Look for apps that state clearly that they teach European Portuguese, with audio
 
 ## Keep reading
 
+- [Our European Portuguese apps, compared](/apps-for/learning-portuguese-and-spanish)
 - [European vs Brazilian Portuguese](/blog/european-vs-brazilian-portuguese-differences)
 - [How to learn European Portuguese in 2026](/blog/learn-european-portuguese-beginners-guide)

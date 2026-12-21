@@ -18,7 +18,7 @@ tags:
   - D8
   - Immigration
   - Digital Nomad
-featured: false
+featured: true
 metaDescription: >-
   Portugal D7 vs D8 vs D2 visa: passive income, remote work or your own
   business. Income needed in 2026 and 2027, who each one suits, and how to
@@ -131,7 +131,7 @@ If your situation is mixed (say, a small pension plus freelance work), talk to a
 
 ## Don't forget the language requirement
 
-Whichever visa you choose, both lead toward the same long-term milestones — renewing residency, and eventually the possibility of permanent residency or citizenship. And citizenship in Portugal requires demonstrating Portuguese at the **A2 level**. That is a basic but genuine standard, and it is far easier to reach if you start early rather than cramming years later.
+Whichever visa you choose, both lead toward the same long-term milestones — renewing residency, and eventually the possibility of permanent residency or citizenship. And citizenship in Portugal requires demonstrating Portuguese at the [A2 level](/blog/a2-portuguese-citizenship-test-guide). That is a basic but genuine standard, and it is far easier to reach if you start early rather than cramming years later.
 
 There is a common trap here: most language apps teach **Brazilian Portuguese** by default, which has a different accent and vocabulary from the **European Portuguese** you need in Portugal. Learning the wrong variety means relearning later.
 
@@ -169,5 +169,6 @@ The D7 is designed around passive income. If your main income is remote work, th
 
 - [How to get a NIF in Portugal](/blog/how-to-get-nif-portugal)
 - [AIMA appointment guide](/blog/aima-appointment-guide-portugal)
+- [Cost of living in Portugal, with rents by city](/blog/cost-of-living-portugal-2026)
 - [Moving to Portugal hub](/moving-to-portugal)
 - [Compare our European Portuguese apps](/apps-for/learning-portuguese-and-spanish)
