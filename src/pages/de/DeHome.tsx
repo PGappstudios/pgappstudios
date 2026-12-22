@@ -100,7 +100,7 @@ const DeHome = () => {
           <p className="eyebrow">Über uns</p>
           <h2 className="mt-5 text-display-sm font-semibold">Ein kleines Studio an der Algarve</h2>
           <p className="mt-3 leading-relaxed text-fg-2">
-            PG App Studios ist ein unabhängiges App-Studio, gegründet und geführt von Pedro Gregório. Jede App beginnt mit
+            PG App Studios ist ein unabhängiges App-Studio, gegründet und geführt von Pedro. Jede App beginnt mit
             einem Problem aus dem Alltag und versucht, genau dieses eine Problem gut zu lösen.
           </p>
           <a href="mailto:pgmetastudios@gmail.com" className="btn-ghost mt-auto self-start text-sm">

@@ -18,7 +18,7 @@ const HealthGuides = () => {
   useSEO({
     title: 'Guides for Hard Weeks and Healthy Habits | PG Health',
     description:
-      'Plain, practical guides on getting through a breakup, building gentle daily habits, fasting, walking and looking after yourself. Written by Pedro Gregório.',
+      'Plain, practical guides on getting through a breakup, building gentle daily habits, fasting, walking and looking after yourself. Written by Pedro.',
     canonical: `${SITE}/health/guides`,
     jsonLd: breadcrumbLd(crumbs),
   });

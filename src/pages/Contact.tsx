@@ -12,7 +12,7 @@ const crumbs = [
 
 const Contact = () => {
   useSEO({
-    title: 'Contact PG App Studios | Get in Touch with Pedro Gregório',
+    title: 'Contact PG App Studios | Get in Touch with Pedro',
     description:
       'Questions, feedback, press or partnerships: email PG App Studios at pgmetastudios@gmail.com or find us on Instagram, TikTok, X, Threads and LinkedIn.',
     canonical: `${SITE}/contact`,

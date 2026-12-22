@@ -18,7 +18,7 @@ const About = () => {
   useSEO({
     title: 'About PG App Studios | Independent App Studio in the Algarve',
     description:
-      'PG App Studios is an independent app studio in the Algarve, Portugal, founded by Pedro Gregório. Who we are, how we work and the iPhone apps we make.',
+      'PG App Studios is an independent app studio in the Algarve, Portugal, founded by Pedro. Who we are, how we work and the iPhone apps we make.',
     canonical: `${SITE}/about`,
     jsonLd: [
       breadcrumbLd(crumbs),
@@ -34,7 +34,7 @@ const About = () => {
           logo: `${SITE}/icon-512.png`,
           image: `${SITE}/brand/portrait-800.webp`,
           foundingLocation: { '@type': 'Place', name: 'Algarve, Portugal' },
-          founder: { '@type': 'Person', name: 'Pedro Gregório', jobTitle: 'Founder' },
+          founder: { '@type': 'Person', name: 'Pedro', jobTitle: 'Founder' },
           email: 'pgmetastudios@gmail.com',
           sameAs: [DEVELOPER_URL, ...SOCIALS.map((s) => s.href)],
         },
@@ -63,14 +63,14 @@ const About = () => {
               sizes="(min-width: 1024px) 480px, 100vw"
               width={800}
               height={874}
-              alt="The PG App Studios logo: a portrait of founder Pedro Gregório drawn in points of light"
+              alt="The PG App Studios logo: a portrait of founder Pedro drawn in points of light"
               className="block h-auto w-full"
             />
             <figcaption className="px-6 pb-6 pt-2 sm:absolute sm:inset-x-0 sm:bottom-0 sm:bg-gradient-to-t sm:from-ink-950 sm:via-ink-950/80 sm:to-transparent sm:pt-20">
               <p className="text-2xl font-semibold tracking-[-0.03em] text-fg">
                 Turning ideas into <span className="text-gradient">everyday apps.</span>
               </p>
-              <p className="mt-2 text-sm text-fg-2">Pedro Gregório, founder · Made in the Algarve</p>
+              <p className="mt-2 text-sm text-fg-2">Pedro, founder · Made in the Algarve</p>
             </figcaption>
           </figure>
           <div className="surface mt-6 grid grid-cols-5 gap-3 p-5" data-reveal="scale">
@@ -97,7 +97,7 @@ const About = () => {
 
         <div className="space-y-6 text-lg leading-[1.8] text-fg-2">
           <p className="text-xl leading-[1.7] text-fg" data-reveal>
-            PG App Studios is an independent app studio in the Algarve, in the south of Portugal, founded and run by Pedro Gregório. We
+            PG App Studios is an independent app studio in the Algarve, in the south of Portugal, founded and run by Pedro. We
             design and build iPhone apps for people who find their apps in the App Store, not on developer forums.
           </p>
           <p data-reveal>

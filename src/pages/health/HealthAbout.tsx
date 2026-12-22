@@ -15,9 +15,9 @@ const crumbs = [
 
 const HealthAbout = () => {
   useSEO({
-    title: 'About PG Health and Pedro Gregório',
+    title: 'About PG Health and Pedro',
     description:
-      'Who builds these health apps, why they exist, and what they will never try to be. PG Health is made by Pedro Gregório in the Algarve, Portugal.',
+      'Who builds these health apps, why they exist, and what they will never try to be. PG Health is made by Pedro in the Algarve, Portugal.',
     canonical: `${SITE}/health/about`,
     jsonLd: [
       {
@@ -27,7 +27,7 @@ const HealthAbout = () => {
         url: `${SITE}/health/about`,
         mainEntity: {
           '@type': 'Person',
-          name: 'Pedro Gregório',
+          name: 'Pedro',
           jobTitle: 'Founder, PG App Studios',
           email: 'pgmetastudios@gmail.com',
           url: `${SITE}/health/about`,
@@ -48,9 +48,9 @@ const HealthAbout = () => {
             <Words text="About" now /> <Words text="*PG Health*" now delay={120} accentClass="serif-accent text-calm pr-[0.06em]" />
           </h1>
           <div className="mt-10 flex items-center gap-4">
-            <BrandMark size={64} alt="Pedro Gregório" />
+            <BrandMark size={64} alt="Pedro" />
             <div>
-              <p className="text-lg font-semibold">Pedro Gregório</p>
+              <p className="text-lg font-semibold">Pedro</p>
               <p className="text-[15px] text-fg-2">Founder, PG App Studios. Algarve, Portugal.</p>
             </div>
           </div>
@@ -60,7 +60,7 @@ const HealthAbout = () => {
       <section className="container max-w-3xl pb-12">
         <div className="prose-pg is-first max-w-none">
           <p>
-            I am Pedro Gregório. I build small iOS apps on my own from the Algarve, and PG Health is the part of that work
+            I am Pedro. I build small iOS apps on my own from the Algarve, and PG Health is the part of that work
             that deals with the harder things: grief, breakups, starting to move again, drinking enough water, showing up when you
             do not feel like it.
           </p>

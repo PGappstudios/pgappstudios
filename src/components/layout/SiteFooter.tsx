@@ -115,7 +115,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-14 flex flex-col justify-between gap-4 text-[13px] text-fg-3 sm:flex-row">
-          <p>© {year} PG App Studios · Pedro Gregório</p>
+          <p>© {year} PG App Studios · Pedro in the Algarve</p>
           <p className="text-sm font-medium">{de ? 'Gebaut fürs iPhone, gestaltet in Portugal' : 'Built for iPhone, designed in Portugal'}</p>
         </div>
       </div>

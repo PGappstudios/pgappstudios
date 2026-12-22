@@ -74,7 +74,7 @@ export function llmsTxt(): string {
 
   return `# PG App Studios
 
-> PG App Studios (also searched as PG Apps or PG Studios) is an independent app studio founded by Pedro Gregório in the Algarve, Portugal. It makes ${products.filter(isStoreApp).length} apps for everyday smartphone users: language learning, wellbeing, family, sport, games and small tools.
+> PG App Studios (also searched as PG Apps or PG Studios) is an independent app studio founded by Pedro in the Algarve, Portugal. It makes ${products.filter(isStoreApp).length} apps for everyday smartphone users: language learning, wellbeing, family, sport, games and small tools.
 
 ## Key facts
 

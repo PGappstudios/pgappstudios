@@ -46,7 +46,7 @@ function Guide({ guide }: { guide: GuideMeta }) {
         description: guide.metaDescription,
         datePublished: guide.publishedDate,
         dateModified: guide.updatedDate,
-        author: { '@type': 'Person', name: 'Pedro Gregório', url: `${SITE}/health/about` },
+        author: { '@type': 'Person', name: 'Pedro', url: `${SITE}/health/about` },
         publisher: { '@type': 'Organization', name: 'PG App Studios', logo: { '@type': 'ImageObject', url: `${SITE}/icon-512.png` } },
         mainEntityOfPage: url,
         url,
@@ -71,7 +71,7 @@ function Guide({ guide }: { guide: GuideMeta }) {
             <p className="mt-6 text-[15px] text-fg-2">
               By{' '}
               <Link to="/health/about" rel="author" className="text-fg underline decoration-calm/60 underline-offset-4">
-                Pedro Gregório
+                Pedro
               </Link>{' '}
               · Published <time dateTime={guide.publishedDate}>{formatDate(guide.publishedDate)}</time>
               {guide.updatedDate !== guide.publishedDate && (

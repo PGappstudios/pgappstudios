@@ -19,7 +19,7 @@ const PRINCIPLES = [
 ];
 
 const FAQS = [
-  { q: 'What is PG App Studios?', a: `PG App Studios is an independent app studio in the Algarve, Portugal, founded by Pedro Gregório. It has ${STATS.appsOnStore} iPhone apps on the App Store, for languages, health, family, sport, games and everyday tools. Some people look for us as PG Apps or PG Studios.` },
+  { q: 'What is PG App Studios?', a: `PG App Studios is an independent app studio in the Algarve, Portugal, founded by Pedro. It has ${STATS.appsOnStore} iPhone apps on the App Store, for languages, health, family, sport, games and everyday tools. Some people look for us as PG Apps or PG Studios.` },
   { q: 'Are the apps free?', a: 'Every app is free to download. Some are free to use at their core, like DinkUp and Cyclebuddy. Others need a subscription or a one time purchase, and the app shows the price before you pay.' },
   { q: 'Do the apps work on Android?', a: 'Our apps are made for iPhone. Learn European Portuguese Pro is also on Google Play, and Nuke Globe runs in any browser.' },
   { q: 'Which apps work without internet?', a: 'Many of them, including TideHook, Kids Science Explorer, DocyScan, Mega Converter, Brain Parkour and Expats In Portugal. Each app page says what needs a connection.' },
@@ -92,7 +92,7 @@ const Index = () => {
               src="/brand/portrait-800.webp"
               srcSet="/brand/portrait-500.webp 500w, /brand/portrait-800.webp 800w"
               sizes="(min-width: 1024px) 460px, 92vw"
-              alt="Light-drawn portrait of Pedro Gregório, founder of PG App Studios"
+              alt="Light-drawn portrait of Pedro, founder of PG App Studios"
               width={800}
               height={874}
               loading="lazy"
@@ -103,7 +103,7 @@ const Index = () => {
           <div>
             <Words as="h2" text="A small studio by the sea" className="text-display-lg font-extrabold" />
             <p className="mt-6 max-w-[60ch] text-lg leading-relaxed text-fg-2 sm:text-xl" data-reveal>
-              I'm Pedro Gregório. I design, build and look after all {STATS.appsOnStore} apps from the Algarve, in the south of Portugal. If one of them
+              I'm Pedro. I design, build and look after all {STATS.appsOnStore} apps from the Algarve, in the south of Portugal. If one of them
               gets something wrong, tell me and I will fix it.
             </p>
             <dl className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2">

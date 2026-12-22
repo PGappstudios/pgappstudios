@@ -9,7 +9,7 @@ const Privacy = () => (
     updated="28 October 2026"
   >
     <p>
-      PG App Studios is an independent app studio in the Algarve, Portugal, run by Pedro Gregório. This policy covers this
+      PG App Studios is an independent app studio in the Algarve, Portugal, run by Pedro. This policy covers this
       website and the internal tools the studio uses to run its own accounts. Each of our apps has its own privacy policy,
       linked from its App Store or Google Play listing, and that policy is the one that applies inside the app.
     </p>

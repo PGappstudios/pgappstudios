@@ -17,7 +17,7 @@ const Terms = () => (
 
     <h2>Who we are</h2>
     <p>
-      PG App Studios is an independent app studio in the Algarve, Portugal, run by Pedro Gregório. Contact:{' '}
+      PG App Studios is an independent app studio in the Algarve, Portugal, run by Pedro. Contact:{' '}
       <a href="mailto:pgmetastudios@gmail.com">pgmetastudios@gmail.com</a>.
     </p>
 

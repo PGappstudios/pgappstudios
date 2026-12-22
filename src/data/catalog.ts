@@ -13,7 +13,7 @@ import colors from './appColors.json';
 import counts from './screenCounts.json';
 
 export const SITE = 'https://www.pgappstudios.com';
-export const DEVELOPER_URL = 'https://apps.apple.com/developer/pedro-gregorio/id1779930740';
+export const DEVELOPER_URL = 'https://apps.apple.com/developer/id1779930740';
 
 export type GroupId = 'language' | 'health' | 'family' | 'sport' | 'games' | 'tools';
 
